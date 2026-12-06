@@ -155,7 +155,7 @@ They engaged in more dominant, aggressive behavior. Pushing, claiming, refusing,
 
 They also engaged in fewer communal behaviors. Less generosity, less trust-building, less of the ordinary decency that makes people want to work with you. That predicted lower power. It measurably costs.
 
-The two effects were roughly equal, so they cancelled. Net zero. A decade or more of being difficult, for nothing.
+The two effects were roughly equal, so they canceled. Net zero. A decade or more of being difficult, for nothing.
 
 Read that again. This is a story about assholes running a strategy that genuinely works, and then handing the entire gain back through a second behavior they never had to bundle with it.
 

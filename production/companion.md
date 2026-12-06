@@ -194,7 +194,7 @@ For the ask that lands while you are mid-task. Two sentences, ends in a question
 
 Setting 1, Rung 1. Dial up, Setting 2: ask for the order. “That’s the third one this week. Can we do a quick pass on the order?” Dial down, still Setting 1: drop the question. “Can’t get to it today. I’ll pick it up Thursday.”
 
-Two. The trade-off. “Happy to take it. Right now I’ve got the migration cleanup and the forecast due a week Monday. If the pre-read is the priority, I’d push the forecast to the twenty-fourth. Does that work, or would you rather I hold the forecast date?”
+Two. The trade-off. “Happy to take it. Right now I’ve got the migration cleanup and the forecast due a week from Monday. If the pre-read is the priority, I’d push the forecast to the twenty-fourth. Does that work, or would you rather I hold the forecast date?”
 
 The chapter’s core move. Accept, two commitments with dates, the collision, the recommendation, the question.
 
@@ -220,11 +220,11 @@ Both of those are true at once. The second one does not contaminate the first. A
 
 **Calibration Check**
 
-Setting 3, Rung 2. Dial up, Setting 3, Rung 3: copy the person downstream of the deliverable that moves. Dial down, Setting 2: say it at the end of your next one-to-one instead of writing it.
+Setting 3, Rung 2. Dial up, Setting 3, Rung 3: copy the person downstream of the deliverable that moves. Dial down, Setting 2: say it at the end of your next one-on-one instead of writing it.
 
-Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put urgent in it and I’ll jump.”
+Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put “urgent” in it and I’ll jump.”
 
-Performance framing, describes behavior already in place, and hands back a mechanism. If the evening messages keep coming after this conversation, that is a pattern, and it goes in your one-to-one notes.
+It is framed on performance, it describes behavior already in place, and it hands back a mechanism. If the evening messages keep coming after this conversation, that is a pattern, and it goes in your one-on-one notes.
 
 **Calibration Check**
 
@@ -234,13 +234,13 @@ Setting 2, Rung 1. Dial up: none. Nothing firmer belongs at Rung 1. Dial down, S
 
 Six, in the order you will need them, most frequent first. Every one is written to be said in a corridor by somebody slightly nervous, or typed into a message box in under thirty seconds.
 
-One. The frictionless decline. “Can’t take that on right now. Try Priya, she owns the pricing model end to end.” Two clauses. No reason given, because a reason can be argued with and you do not owe one. Name a person or a channel or it does not work.
+One. The frictionless decline. “Can’t take that on right now. Try Priya. She owns the pricing model end to end.” Two clauses. No reason given, because a reason can be argued with and you do not owe one. Name a person or a channel or it does not work.
 
 **Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: add the ownership question. “Can’t take that on. Try Priya. That’s the third one of these this month. Is the ownership still with us?” Dial down, still Setting 1: add one small thing. “Can’t take it on this week. Try Priya, and send me what she comes back with if it looks off.”
 
-Two. Teach, do not do. “Here’s the doc that covers this end to end. If you’re still stuck after a run through, grab fifteen minutes on my calendar.”
+Two. Teach, do not do. “Here’s the doc that covers this end to end. If you’re still stuck after a run-through, grab fifteen minutes on my calendar.”
 
 The most valuable line in the chapter. It ends by offering time, so nobody can characterize it as a refusal, and the offer is almost never taken up, because the document usually works.
 
@@ -250,17 +250,17 @@ Setting 1, Rung 1. Dial up, Setting 2: send the document to the whole group, so 
 
 Three. The conditional yes. “I can’t do the full analysis. I can give you thirty minutes on Thursday to walk through your draft. Would that help?”
 
-Ends in a question, like everything in Chapter 4 did, and for the same reason. The question makes the other person the one who decides.
+It ends in a question, like every move in Chapter 4, and for the same reason. The question makes the other person the one who decides.
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a price: “Thirty minutes Thursday, if you can take the reconciliation off me this week.” Dial down, Setting 1: drop the limit and keep the date. “Yes, Friday.”
 
-Four. The named boundary. “I’ve been picking these up ad hoc for a while and it’s crowding out the things I’m actually measured on, so from now on they go through the request channel. That applies across the board, it isn’t about this one.”
+Four. The named boundary. “I’ve been picking these up ad hoc for a while and it’s crowding out the things I’m actually measured on, so from now on they go through the request channel. That applies across the board. It isn’t about this one.”
 
 For the fourth or fifth request from the same source, once the frictionless version has stopped holding.
 
-The last clause is the important one and it is the one to watch. It converts a personal decision into a policy, and a policy cannot be taken personally. It is also one adjustment away from becoming an apology. Say it flatly. If it comes out sounding like reassurance, cut it and let the first sentence stand alone.
+The last sentence is the important one, and it is the one to watch. It converts a personal decision into a policy, and a policy cannot be taken personally. It is also one adjustment away from becoming an apology. Say it flatly. If it comes out sounding like reassurance, cut it and let the first sentence stand alone.
 
 **Calibration Check**
 
@@ -274,7 +274,7 @@ Three parts, and it fails without all three.
 
 Name the thing without apologizing for having done it. You did somebody a favor for the better part of a year. There is nothing there to be sorry about, and an apology invites a conversation about whether you are being difficult.
 
-Name a date. A handback without a date is a complaint, it will be received as one, and in six weeks you will still own the tracker.
+Name a date. A handback without a date is a complaint and will be received as one, and in six weeks you will still own the tracker.
 
 Bring the transition plan with you, because the transition plan is the entire difference between a handback and a walkout. You are giving back work three teams rely on. Doing that carelessly damages people who did nothing wrong. The Code’s third rule is minimum force and it governs how you leave work as much as how you refuse it.
 
@@ -284,7 +284,7 @@ Setting 2, Rung 1. Dial up, Setting 3, Rung 2: if the first conversation produce
 
 Six. The scope conversation. “Over the last two quarters I’ve picked up the deadline tracker for three departments and about eleven cross-team requests, which is somewhere around four hours a week that isn’t in my objectives. I’m glad some of it’s mine. I need us to either make it official or move it. Can we work out which?”
 
-For your manager, in a one-to-one, once, when the volume has become structural. Ends in a question. Offers both outcomes rather than demanding one. Contains no adjectives about how you feel and three numbers about how the week goes, because Chapter 4 established which of those moves a conversation.
+For your manager, in a one-on-one, once, when the volume has become structural. It ends in a question. It offers both outcomes rather than demanding one. It contains no adjectives about how you feel and three numbers about how the week goes, because Chapter 4 established which of those moves a conversation.
 
 **Calibration Check**
 
@@ -292,9 +292,9 @@ Setting 2, Rung 1. Dial up, Setting 3: follow it with a written summary, dates i
 
 ### Chapter 6: The Meeting Wars
 
-Six, most frequent first. The first five are written to be typed into a message box in under thirty seconds by somebody who is slightly nervous about sending it. The last one is written to be said out loud in three seconds by somebody whose pulse is already up, and it reads differently on purpose. It carries two rounds under a single Calibration Check, because it is spoken rather than typed and both rounds have to be judged together. Chapter 7’s broken record technique will inherit this same structure, and it is worth establishing it here on purpose rather than improvising it later.
+Six, most frequent first. The first five are written to be typed into a message box in under thirty seconds by somebody who is slightly nervous about sending it. The last one is written to be said out loud in three seconds by somebody whose pulse is already up, and it reads differently on purpose. It carries two rounds under a single Calibration Check, because it is spoken rather than typed and both rounds have to be judged together. Chapter 7’s broken-record technique will inherit this same structure, and it is worth establishing it here on purpose rather than improvising it later.
 
-One. The single decline. For an invitation that falls in the learn category, where a recording and a summary will get you everything the room would have.
+One. The single decline. For an invitation that falls in the “learn” category, where a recording and a summary will get you everything the room would have.
 
 “I don’t think I’m needed for this one. I’ll read the notes and flag anything from my side by end of day, and add me back if that changes.”
 
@@ -302,7 +302,7 @@ One. The single decline. For an invitation that falls in the learn category, whe
 
 Setting 1, Rung 1. Dial up, Setting 2: add the pattern and an ask. “I don’t think I’m needed for this one, and it’s the third of these this month. Worth checking who actually needs to be in the room.” Dial down, still Setting 1: offer to skim live rather than read after the fact. “I’ll keep it open in the background and jump in if my name comes up.”
 
-Two. The pre-decline, the focus block. For the calendar hold that has to survive somebody trying to book over it. “That’s blocked for the Q3 model, due Friday. Free after 2:00 if it’s urgent before then.”
+Two. The pre-decline, the focus block. For the calendar hold that has to survive somebody trying to book over it. “That’s blocked for the Q3 model, due Friday. If it’s urgent before then, I’m free after 2:00.”
 
 **Calibration Check**
 
@@ -340,7 +340,7 @@ Round one, said while you are being talked over: “Let me finish this, then you
 
 Round two, on the second offense, calm and with the count attached: “Second time. I’ll finish, then it’s yours.”
 
-Neither opens with an apology, a just, or a question mark. Say both out loud at speaking speed before you need them. If either one takes longer than three seconds to say, it is too long.
+Neither opens with an apology, a “just,” or a question mark. Say both out loud at speaking speed before you need them. If either one takes longer than three seconds to say, it is too long.
 
 **Calibration Check**
 
@@ -358,7 +358,7 @@ Round one: “That’s not mine to build. Marketing keeps the current version.�
 
 Round two: “That’s the same answer I gave you Monday. Marketing keeps the current version.”
 
-Round three: “Third time asking. The answer’s still marketing, and I won’t be building this one.”
+Round three: “Third time asking. The answer’s still Marketing, and I won’t be building this one.”
 
 **Calibration Check**
 
@@ -412,7 +412,7 @@ Third instance: “That’s the third comment like that this week. What’s actu
 
 **Calibration Check**
 
-Setting 1, rising to Setting 4 at the third instance, Rung 1. Dial up, Setting 4, Rung 2: have the third-instance conversation in a booked one-to-one and send a short written note afterward. Dial down, Setting 1 for longer: wait for a fourth instance before naming it, if the relationship is otherwise strong.
+Setting 1, rising to Setting 4 at the third instance, Rung 1. Dial up, Setting 4, Rung 2: have the third-instance conversation in a booked one-on-one and send a short written note afterward. Dial down, Setting 1 for longer: wait for a fourth instance before naming it, if the relationship is otherwise strong.
 
 ### Chapter 8: The Credit Thief
 

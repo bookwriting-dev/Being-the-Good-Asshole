@@ -18,7 +18,7 @@ So Sarah runs the move. Properly, in order, the way she has learned it.
 
 “Happy to look at it. I’ve got the contract summary Friday and the Q4 planning input on the eleventh. If this is ahead of the planning input, I’d push that to Tuesday. Does that work?”
 
-It is a clean execution. Accept first, two commitments with dates, the collision, the recommendation, the question. If she had said it to Marcus he would have stopped walking.
+It is a clean execution. Accept first, two commitments with dates, the collision, the recommendation, the question. If she had said it to Marcus, he would have stopped walking.
 
 Owen says: “Oh, no, don’t move anything. It’s literally ten minutes.”
 
@@ -30,9 +30,9 @@ Sarah says sure. The exchange takes fifty seconds.
 
 The file has four tabs and takes an hour and ten minutes.
 
-Now the part that has been sitting in front of you since Chapter 1. The spreadsheet. Three tabs, color-coded by deadline, permanently open on Sarah’s second monitor. She built it because the official tracker has been wrong since March. Three departments read it, and two of them are not hers. Somebody in Finance messages her when a date looks off, and she checks and fixes it, twenty minutes a time, two or three times a week. Keeping the whole thing running costs about three and a half hours a week. Every week, since March.
+Now the part that has been sitting in front of you since Chapter 1. The spreadsheet. Three tabs, color-coded by deadline, permanently open on Sarah’s second monitor. She built it because the official tracker has been wrong since March. Three departments read it, and two of them are not hers. Somebody in Finance messages her when a date looks off, and she checks and fixes it, twenty minutes each time, two or three times a week. Keeping the whole thing running costs about three and a half hours a week. Every week, since March.
 
-Nobody assigned it to her. There is no ticket, no line in her objectives, no meeting where it was decided. It exists because the official tracker broke, and she built herself a replacement one Tuesday afternoon, and showed it to one person who found it useful.
+Nobody assigned it to her. There is no ticket, no line in her objectives, no meeting where it was decided. It exists because the official tracker broke, and she built a replacement one Tuesday afternoon and showed it to one person, who found it useful.
 
 Here is the whole chapter in one fact. Two months ago Sarah gave Marcus a complete and honest account of her capacity, and she left the spreadsheet out. Not deliberately. She listed the migration cleanup and the forecast, because those are the things that are hers.
 
@@ -64,7 +64,7 @@ A favor creates a debt. It does not create affection. Those feel like one transa
 
 Your working theory has been that if you help enough people it comes back to you. Regan says the first half is true. Every one of the eleven things Sarah absorbed created a real obligation in a real person.
 
-He says nothing about the second half. The debt is real and it does not collect itself. You have spent five years extending interest-free credit to an entire building without once presenting an invoice, and it feels like generosity rather than like an error because nobody sends you a statement.
+He says nothing about the second half. The debt is real and it does not collect itself. You have spent five years extending interest-free credit to an entire building without once presenting an invoice, and it feels like generosity rather than an error because nobody sends you a statement.
 
 ### Why it spread
 
@@ -72,25 +72,27 @@ Now the harder finding.
 
 Your account of how you got here involves specific people taking advantage. Owen, and before him somebody in Finance, and before that somebody in Marketing who has since left. You could probably rank them by what each one cost you.
 
-Jonathan Freedman and Scott Fraser went door to door in a California town. Some residents were asked to display a three-inch paper sign reading Be a safe driver in a window. Two weeks later a different researcher, who did not know which houses had been visited or why, asked residents to install an enormous ugly Drive Carefully billboard on their front lawn, obscuring the house, with men coming to dig it in. Of the people who had taken the little sign, seventy-six percent said yes to the billboard. Of the controls, under seventeen percent.
+Jonathan Freedman and Scott Fraser went door to door in a California town. Some residents were asked to display a three-inch paper sign reading “Be a safe driver” in a window. Two weeks later a different researcher, who did not know which houses had been visited or why, asked residents to install an enormous, ugly “Drive Carefully” billboard on their front lawn, obscuring the house, with men coming to dig it in. Of the people who had taken the little sign, seventy-six percent said yes to the billboard. Of the controls, under seventeen percent.
 
 Then the finding that reorganizes this chapter. They ran three other versions: a first request about a different issue, a different kind of action (signing a petition rather than displaying a sign), and one different on both counts, a petition about keeping California beautiful.
 
-All three still ran at about forty-seven percent. Different topic, different task, different person asking, two weeks apart.
+All three still got about forty-seven percent to say yes. Different topic, different task, different person asking, two weeks apart.
 
 Freedman and Fraser’s own explanation is the one that should worry you. After you agree to something, they wrote, you may become, in your own eyes, the kind of person who does this sort of thing.
 
-That study is sixty years old, involved a hundred and twelve residents of one town, and tested a gap of two weeks, not five years of a career. Take it as a mechanism, not a measurement of your office. Here is the inference, and it changes who you are angry at. The eleven people who asked Sarah for things do not know each other. Compliance generalized across requester, topic and task inside a fortnight, so the pattern needs no conspiracy and nobody noticing anything. You did not get targeted. You got legible. At some point you became a person who says yes, that became visible from outside, and everything since has been ordinary people making ordinary routing decisions on good information.
+That study is sixty years old, involved a hundred and twelve residents of one town, and tested a gap of two weeks, not five years of a career. Take it as a mechanism, not a measurement of your office.
+
+Here is the inference, and it changes who you are angry at. The eleven people who asked Sarah for things do not know each other. Compliance generalized across requester, topic, and task within two weeks, so the pattern needs no conspiracy, and nobody has to notice anything. You did not get targeted. You got legible. At some point you became a person who says yes, that became visible from outside, and everything since has been ordinary people making ordinary routing decisions on good information.
 
 That is less satisfying than a villain. It is also much better news, because you cannot fix a villain and you can absolutely fix a default.
 
-The arithmetic nobody does
+### The arithmetic nobody does
 
 **Corporate Translation: “Can you just take a quick look at this?”**
 
 Translation: I would like you to do this, and I have priced it at zero, so that declining makes you the person making a fuss about ten minutes.
 
-Owen was not lying. Ten minutes is an honest estimate of the thing he pictured. It is also irrelevant, because the ten minutes was the ask. The work was an hour and ten, plus the context switch either side, plus Thursday’s follow-up question, plus the fact that he will be back in three weeks because the file changed and you are now the person who knows it.
+Owen was not lying. Ten minutes is an honest estimate of the thing he pictured. It is also irrelevant, because the ten minutes was the ask. The work was an hour and ten, plus the context switch on either side, plus Thursday’s follow-up question, plus the fact that he will be back in three weeks because the file changed and you are now the person who knows it.
 
 The ask costs him eleven seconds, and those eleven seconds are the only part of the transaction either of you can see at the time.
 
@@ -100,7 +102,7 @@ Every yes to somebody else’s job is a no to your own. You are just not writing
 
 On paper, for the last month: what you did for other people, and what other people did for you.
 
-Once. Do not turn it into an ongoing administrative chore. If you get halfway through the list and the pattern is obvious, stopping mid-tally is completely legitimate. The goal is a diagnostic snapshot, not a moral grade.
+Once. Do not turn it into an ongoing administrative chore. If you get halfway through the list and the pattern is obvious, you can stop there. The goal is a diagnostic snapshot, not a moral grade.
 
 If the numbers come back roughly even, you have an active, functioning peer currency. If they come back lopsided, do not turn the deficit into self-blame. Treat the number as a concrete receipt. It points you directly to the job-charter exercise and the scope conversation, where that ledger converts into official scope or gets quietly retired.
 
@@ -120,7 +122,7 @@ That is why the eleventh ask arrives without a conversation. There is no convers
 
 ## Section 5.3: Your Charter
 
-Write down, in one paragraph, what you are actually paid to do. Send it to your manager. Agree it in a one-to-one.
+Write down, in one paragraph, what you are actually paid to do. Send it to your manager. Agree on it in a one-on-one.
 
 That is the whole instrument. It takes twenty minutes and you touch it once a quarter.
 
@@ -138,11 +140,11 @@ A boundary that lives in your personality has to be defended every time. A bound
 
 Five or six lines. Longer is worse.
 
-Three to five things you own, written as outcomes rather than as activities so it survives a reorganization.
+Three to five things you own, written as outcomes rather than activities, so the list survives a reorganization.
 
 One line on what you explicitly do not own. People leave this line out and it is the line that does the work. Name the two or three things that keep landing on you and belong to somebody else, by name.
 
-One line on how exceptions get made, which is what stops the document reading as a wall. Anything outside this comes through your manager and gets traded against what is in it.
+One line on how exceptions get made, which stops the document from reading as a wall: anything outside this comes through your manager and gets traded against what is in it.
 
 Then send it. “I wrote down how I understand my scope this quarter so we’re working from the same page. Anything look wrong?”
 
@@ -172,33 +174,33 @@ This is the move you will run most, so it has to be the cheapest thing in the bo
 
 Four versions, in ascending order of cost.
 
-One. Route it to the owner Send the request to the person whose job it actually is. Helpfully, once, with a name attached.
+One. Route it to the owner. Send the request to the person whose job it actually is. Helpfully, once, with a name attached.
 
-The name is the entire move. “That’s not really my area” is a dead end with manners on, and the requester leaves holding the same problem plus a small resentment. “That’s Priya’s, she owns the pricing model end to end” costs the same breath and solves their problem better than you would have.
+The name is the entire move. “That’s not really my area” is a dead end with manners on, and the requester leaves holding the same problem plus a small resentment. “That’s Priya’s. She owns the pricing model end to end” costs the same breath and solves their problem better than you would have.
 
 A redirect without a name in it is a decline wearing a costume, and people can tell.
 
 This is also why Nadia’s note is still four lines long this quarter. She sends people elsewhere roughly six times a day and none of it goes in the note, because a redirect is not a decline. Nothing was refused. The work is getting done, by the right person, faster.
 
-Two. Teach, do not do When the ask is for knowledge rather than labor, answer with the document. “Here’s the doc that covers this end to end.”
+Two. Teach, do not do. When the ask is for knowledge rather than labor, answer with the document. “Here’s the doc that covers this end to end.”
 
 The second person to ask gets the answer you gave the first. By the fourth, the document exists because you wrote it after the third, and you are the person who solved it for the company rather than the person who solves it privately every time. This line converts a recurring cost into a one-time cost, and it is more generous than doing the work, because they leave able to do it themselves. It is also the easiest line here to say out loud.
 
-Three. The manager filter For anything large or cross-team.
+Three. The manager filter. For anything large or cross-team.
 
 “If you can get it prioritized with Marcus, I’m glad to do it.”
 
 You are not the no. The process is the no, and the process has no feelings, cannot be worn down, and will not be at the coffee machine tomorrow.
 
-Say it warmly and mean it. If the request survives contact with your manager it is real work and you will do it properly, with time allocated. If it does not survive, it was never worth your evenings, and you found that out without either of you passing judgment.
+Say it warmly and mean it. If the request survives contact with your manager, it is real work and you will do it properly, with time allocated. If it does not survive, it was never worth your evenings, and you found that out without either of you passing judgment.
 
-Four. Do the favor on purpose Here is where the diagnosis tells you to do the thing you have been doing wrong. Some favors are the best investment available to you. The colleague who will be in the room when your project needs support. The person in a function you will need next quarter. The new starter who will remember for three years that you were the one who helped.
+Four. Do the favor on purpose. Here is where the diagnosis tells you to do the thing you have been doing wrong. Some favors are the best investment available to you. The colleague who will be in the room when your project needs support. The person in a function you will need next quarter. The new hire who will remember for three years that you were the one who helped.
 
 Do those. Do them well, do them visibly, and do them knowing why.
 
 The difference between the strategist and the doormat is not what they do. It is whether they chose. Chapter 2 put it as deliberate against reflexive, and this is the sharpest place in the book to see it, because the two behaviors are physically identical and produce opposite careers.
 
-The test takes a second and a half, which is a duration you know. Would I have picked this? Not whether you can, and not whether it is reasonable. Whether, if it had arrived as an option on a list rather than as a person at your desk, you would have chosen it.
+The test takes a second and a half, which is a duration you know. “Would I have picked this?” Not whether you can, and not whether it is reasonable. Whether, if it had arrived as an option on a list rather than as a person at your desk, you would have chosen it.
 
 ### What is actually stopping you
 
@@ -206,7 +208,7 @@ Almost nobody fails to understand this section. They fail to use it, and the rea
 
 That belief has been measured and it is wrong by a wide margin.
 
-Francis Flynn and Vanessa Lake sent people out to ask strangers for small things: borrow a phone, fill in a questionnaire, walk two blocks to the campus gym. Beforehand, each person estimated how many strangers they would need to approach. They overestimated by about fifty percent, across every kind of request. Volunteers raising real money for charity made the same error by the same amount.
+Francis Flynn and Vanessa Lake sent people out to ask strangers for small things: borrow a phone, fill out a questionnaire, walk two blocks to the campus gym. Beforehand, each person estimated how many strangers they would need to approach. They overestimated by about fifty percent, across every kind of request. Volunteers raising real money for charity made the same error by the same amount.
 
 The mechanism is why this study belongs here.
 
@@ -218,9 +220,9 @@ Read that from where you are standing. Owen was not calculating that Sarah would
 
 Flynn and Lake found one more thing, and it explains the geography of your problem. Askers believed a softer approach, a flyer or an email people could ignore, would work better than asking directly. The people being asked reported the opposite. A direct, face-to-face request was much harder to refuse.
 
-So the corridor ask is not a strategy. It is the format that works, arrived at by trial and error by people who do not know why it works. The ones who asked you in person got a yes and did it again.
+So the corridor ask is not a strategy. It is the format that works, arrived at through trial and error by people who do not know why it works. The ones who asked you in person got a yes and did it again.
 
-And that is what the redirect is for. It converts a face-to-face request back into a channel, and a channel can be told no by nobody in particular, on a Tuesday, with nobody’s feelings in the transaction.
+And that is what the redirect is for. It converts a face-to-face request back into a channel, and in a channel the no comes from nobody in particular, on a Tuesday, with nobody’s feelings in the transaction.
 
 ### The exception, and it is a big one
 
@@ -228,7 +230,7 @@ Chapter 4 conceded that some jobs really are on call. The version of that conces
 
 For a great many people, being the person who helps is the job.
 
-Operations. IT. HR. Executive assistants. Anyone in a support function, anyone in their first two years, anyone whose review form contains the word partnership. If that is you, “that’s not my lane” is a resignation letter with extra steps. Two things remain true. The volume is real and it is eating you. And being routed to is still a property of your position, not a fact about your worth. The redirect is the wrong tool for a job defined by receiving requests. Terms are the right one, and they are next.
+Operations. IT. HR. Executive assistants. Anyone in a support function, anyone in their first two years, anyone whose review form contains the word “partnership.” If that is you, “that’s not my lane” is a resignation letter with extra steps. Two things remain true. The volume is real and it is eating you. And being routed to is still a property of your position, not a fact about your worth. The redirect is the wrong tool for a job defined by receiving requests. Terms are the right one, and they are next.
 
 **Calibration Check**
 
@@ -242,7 +244,7 @@ Yes, with terms attached. Scope, timing, or a trade.
 
 ### What the terms tell you
 
-Worth doing even when you would have said yes anyway, because of what happens in the four seconds after.
+Terms are worth attaching even when you would have said yes anyway, because of what happens in the four seconds after.
 
 A real need survives conditions. If the thing matters, the requester takes Thursday, or negotiates, or explains why Thursday is too late, and you learn something true about their situation.
 
@@ -258,11 +260,11 @@ Half an hour on their draft instead of writing the section. A fifteen-minute cal
 
 Notice what this preserves. You are still helpful, they still leave with something real, and no relationship takes damage. It protects your volume without ever declining anything, which is why it is the move for readers whose job is to help.
 
-The swap “Yes, if you can take the Thursday reconciliation off me this week.”
+The swap. “Yes, if you can take the Thursday reconciliation off me this week.”
 
 Favors become trades, and a trade is the only transaction here where the favor deficit stops growing.
 
-Be honest about where this works. Sideways, with people at your level who have their own version of the problem, it works well and builds something. Upward it lands badly and reads as a negotiation you were not invited to open. Save it for peers.
+Be honest about where this works. Sideways, with people at your level who have their own version of the problem, it works well and builds something. Upward, it lands badly and reads as a negotiation you were not invited to open. Save it for peers.
 
 **Calibration Check**
 
@@ -304,13 +306,13 @@ The script is in the next section.
 
 Six, in the order you will need them, most frequent first. Every one is written to be said in a corridor by somebody slightly nervous, or typed into a message box in under thirty seconds.
 
-One. The frictionless decline. “Can’t take that on right now. Try Priya, she owns the pricing model end to end.” Two clauses. No reason given, because a reason can be argued with and you do not owe one. Name a person or a channel or it does not work.
+One. The frictionless decline. “Can’t take that on right now. Try Priya. She owns the pricing model end to end.” Two clauses. No reason given, because a reason can be argued with and you do not owe one. Name a person or a channel or it does not work.
 
 **Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: add the ownership question. “Can’t take that on. Try Priya. That’s the third one of these this month. Is the ownership still with us?” Dial down, still Setting 1: add one small thing. “Can’t take it on this week. Try Priya, and send me what she comes back with if it looks off.”
 
-Two. Teach, do not do. “Here’s the doc that covers this end to end. If you’re still stuck after a run through, grab fifteen minutes on my calendar.”
+Two. Teach, do not do. “Here’s the doc that covers this end to end. If you’re still stuck after a run-through, grab fifteen minutes on my calendar.”
 
 The most valuable line in the chapter. It ends by offering time, so nobody can characterize it as a refusal, and the offer is almost never taken up, because the document usually works.
 
@@ -320,17 +322,17 @@ Setting 1, Rung 1. Dial up, Setting 2: send the document to the whole group, so 
 
 Three. The conditional yes. “I can’t do the full analysis. I can give you thirty minutes on Thursday to walk through your draft. Would that help?”
 
-Ends in a question, like everything in Chapter 4 did, and for the same reason. The question makes the other person the one who decides.
+It ends in a question, like every move in Chapter 4, and for the same reason. The question makes the other person the one who decides.
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a price: “Thirty minutes Thursday, if you can take the reconciliation off me this week.” Dial down, Setting 1: drop the limit and keep the date. “Yes, Friday.”
 
-Four. The named boundary. “I’ve been picking these up ad hoc for a while and it’s crowding out the things I’m actually measured on, so from now on they go through the request channel. That applies across the board, it isn’t about this one.”
+Four. The named boundary. “I’ve been picking these up ad hoc for a while and it’s crowding out the things I’m actually measured on, so from now on they go through the request channel. That applies across the board. It isn’t about this one.”
 
 For the fourth or fifth request from the same source, once the frictionless version has stopped holding.
 
-The last clause is the important one and it is the one to watch. It converts a personal decision into a policy, and a policy cannot be taken personally. It is also one adjustment away from becoming an apology. Say it flatly. If it comes out sounding like reassurance, cut it and let the first sentence stand alone.
+The last sentence is the important one, and it is the one to watch. It converts a personal decision into a policy, and a policy cannot be taken personally. It is also one adjustment away from becoming an apology. Say it flatly. If it comes out sounding like reassurance, cut it and let the first sentence stand alone.
 
 **Calibration Check**
 
@@ -344,7 +346,7 @@ Three parts, and it fails without all three.
 
 Name the thing without apologizing for having done it. You did somebody a favor for the better part of a year. There is nothing there to be sorry about, and an apology invites a conversation about whether you are being difficult.
 
-Name a date. A handback without a date is a complaint, it will be received as one, and in six weeks you will still own the tracker.
+Name a date. A handback without a date is a complaint and will be received as one, and in six weeks you will still own the tracker.
 
 Bring the transition plan with you, because the transition plan is the entire difference between a handback and a walkout. You are giving back work three teams rely on. Doing that carelessly damages people who did nothing wrong. The Code’s third rule is minimum force and it governs how you leave work as much as how you refuse it.
 
@@ -354,7 +356,7 @@ Setting 2, Rung 1. Dial up, Setting 3, Rung 2: if the first conversation produce
 
 Six. The scope conversation. “Over the last two quarters I’ve picked up the deadline tracker for three departments and about eleven cross-team requests, which is somewhere around four hours a week that isn’t in my objectives. I’m glad some of it’s mine. I need us to either make it official or move it. Can we work out which?”
 
-For your manager, in a one-to-one, once, when the volume has become structural. Ends in a question. Offers both outcomes rather than demanding one. Contains no adjectives about how you feel and three numbers about how the week goes, because Chapter 4 established which of those moves a conversation.
+For your manager, in a one-on-one, once, when the volume has become structural. It ends in a question. It offers both outcomes rather than demanding one. It contains no adjectives about how you feel and three numbers about how the week goes, because Chapter 4 established which of those moves a conversation.
 
 **Calibration Check**
 
@@ -364,9 +366,11 @@ Setting 2, Rung 1. Dial up, Setting 3: follow it with a written summary, dates i
 
 ### Dial down for
 
-A genuine emergency. Somebody’s system is down, or their child is in hospital and their deck is due at nine. Help them. A framework that cannot tell an emergency from a Tuesday is not worth carrying.
+A genuine emergency. Somebody’s system is down, or their child is in the hospital and their deck is due at nine. Help them. A framework that cannot tell an emergency from a Tuesday is not worth carrying.
 
-Somebody new. A person in their third week does not know the channels, and routing them to a process they have never heard of is correct and useless. Help once, and tell them where it goes next time. The second clause is the whole move. People whose support you will need. Deliberately and visibly, because the goal was never to help less.
+Somebody new. A person in their third week does not know the channels, and routing them to a process they have never heard of is correct and useless. Help once, and tell them where it goes next time. The second clause is the whole move.
+
+People whose support you will need. Deliberately and visibly, because the goal was never to help less.
 
 ### Dial up for
 
@@ -386,7 +390,7 @@ The guilty over-explain.
 
 “Sorry, I’d love to but I’ve got so much on and I promised Marcus the planning input and honestly I’m a bit underwater, sorry, normally I’d totally take this.”
 
-Chapter 4 established that every apology is a handle. This version offers four of them plus three separate reasons, each independently defeatable. “I’m busy this week” invites “next week then?” You have declined nothing. You have opened a negotiation and handed over the agenda.
+Chapter 4 established that every apology is a handle. This version offers four of them plus three separate reasons, each independently defeatable. “I’m busy this week” invites “Next week, then?” You have declined nothing. You have opened a negotiation and handed over the agenda.
 
 The secret yes.
 
@@ -394,7 +398,7 @@ You say you cannot take it. Then you do it anyway, quietly, at nine in the eveni
 
 This is the worst failure in the chapter and nobody warns you about it, because it feels like the kind, low-conflict solution and it is a catastrophe on every axis at once.
 
-You did the work, so you paid full price. The requester learned your no means yes if they wait, so the precedent reset to zero and the next ask arrives more confident. And nobody anywhere knows any of it happened, so it can never appear in a review, a case, or a conversation.
+You did the work, so you paid full price. The requester learned that your no means yes if they wait, so the precedent reset to zero and the next ask arrives more confident. And nobody anywhere knows any of it happened, so it can never appear in a review, a case, or a conversation.
 
 You paid for the boundary and the favor at the same time and received neither.
 
