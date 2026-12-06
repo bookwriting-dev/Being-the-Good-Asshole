@@ -8,7 +8,7 @@ If nothing here has actually changed yet, that is often because the triggering m
 
 Keep this book where you can reach for it when a specific conversation is on the calendar. These pages were built as a working reference rather than a story you read once.
 
-One more thing, plainly, before you close the cover. Everything in this book is slower than you want it to be. The gap in Chapter 1 took five years to open and did not close in a week. Sarah spent six years becoming someone whose yes and no both meant something, drawn from real composite histories observed across years of corporate life, and for most of that time nothing dramatic was happening on the page. That is not a flaw in the story. It is an honest baseline for the reality you are about to navigate.
+One more thing, plainly, before you close the cover. Everything in this book is slower than you want it to be. The gap in Chapter 1 took five years to open and did not close in a week. Sarah spent six years becoming someone whose yes and no both meant something, and for most of that time nothing dramatic was happening on the page. That is not a flaw in the story. It is an honest baseline for the reality you are about to navigate.
 
 Your decency was what an unpriced system was consuming for free. You do not need to become someone else to use any of this. You needed your agreeableness priced correctly, not amputated. Keep every ounce of the decency that got you this far. Spend it on purpose from here.
 

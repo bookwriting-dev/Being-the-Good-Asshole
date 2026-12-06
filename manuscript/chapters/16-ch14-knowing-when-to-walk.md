@@ -82,7 +82,7 @@ Two of them have been sitting in a folder since Chapter 2, unanswered, dated, th
 
 In January, on a slow afternoon, with the January reorganization still fresh and nothing yet decided about what she is going to do with it, Sarah answers one. She does not commit to anything. She replies, briefly, that she would be open to a conversation if the role is still live. It costs her fifteen minutes and produces, two weeks later, a short call that does not go anywhere in particular that month, and a recruiter who now has an accurate sense of what she does and what she is worth, which is worth more to her than the call itself. Nobody on that call knows about the deferral, the criteria list, or the reorganization. They know what she has built and what she is asking for, which is exactly the file the last five chapters exist to produce. In Chapter 2 she did not answer either email. Nothing about that was a mistake; a reader with no file, no market number, and no sense yet of what she was actually worth had nothing useful to say back to a stranger on the phone. Answering one now is not a change of heart about the company she works for. It is the market-awareness habit finally executed on material that has been sitting there the whole time, four years old and still accurate enough to be worth a reply. The other email stays unanswered. One conversation is what market awareness costs. A second one, run the same month, would start to look like something else.
 
-The transition carries its own friction when the process turns into an offer in February. The new company opens its offer at a hundred and twenty-four thousand, below her target, and Marcus’s reference check is politely measured rather than enthusiastic, reflecting the quiet chill left by the skip-level. She negotiates the base to about a hundred and thirty thousand using the package script from Chapter 12 and lets Marcus’s reference stand for what it was: an honest confirmation that she was capable, disciplined, and impossible to underprice.
+The transition carries its own friction. In February the process turns into an offer, and the new company opens at a hundred and twenty-four thousand, below her target. She negotiates the base to about a hundred and thirty thousand using the package script from Chapter 12. Nobody calls Marcus. A current manager is not a reference while the search is still private, and Sarah has no intention of making it public before the terms are in writing.
 
 ### The ethics line
 
@@ -130,7 +130,7 @@ Play the card only if you would be happy with either answer. A bluff you will no
 
 ## Section 14.5: The Good Asshole’s Exit The offer
 
-In March, one year to the month after Marcus delivered the hundred and twelve exactly as he promised, Sarah gets an offer. About a hundred and thirty, roughly the market figure Chapter 12 already fixed for the work she actually does, from the recruiter conversation that started with the email she answered in January. She reads it twice, the same way she read the compensation form in March of last year, checking for a catch that is not there. There is no catch. There is a number, a start date, and a role that is different from her current one in scope and reporting line rather than merely in name, at a company that is not hers, offering to pay her what her own company has spent a year telling her, politely and in writing, that her title does not permit.
+In March, one year to the month after Marcus delivered the hundred and twelve exactly as he promised, the final offer arrives in writing. About a hundred and thirty, roughly the market figure Chapter 12 already fixed for the work she actually does, from the recruiter conversation that started with the email she answered in January. She reads it twice, the same way she read the compensation form in March of last year, checking for a catch that is not there. There is no catch. There is a number, a start date, and a role that is different from her current one in scope and reporting line rather than merely in name, at a company that is not hers, offering to pay her what her own company has spent a year telling her, politely and in writing, that her title does not permit.
 
 It is not a fantasy number. Scott is at a hundred and eighty this year, and nothing in this offer closes that gap. What it closes is most of the distance she never knew she was behind until she pointed a spreadsheet at herself for the first time, back in Chapter 2, and found a hundred and eighteen thousand and a sentence she rewrote four times and never said. She takes the offer, and she does not get to have the four years back. They are spent, the way Chapter 12’s compounding math said they would be, and the honest accounting of this chapter is that closing most of a gap is not the same thing as never having opened it.
 
@@ -160,7 +160,7 @@ He asks her, on her second-to-last day, why she is bothering, since none of it w
 
 ### Alumni leverage
 
-Mark Granovetter’s classic argument is that the job information that actually moves you is carried along the ties you do not maintain closely, not the ones you see every day. A large recent test of the claim, run at scale rather than in theory, finds the effect is real though not simply a matter of weaker being better across the board; what moves people is a particular kind of loosely kept connection, not distance for its own sake. Former colleagues become clients, referrals, sponsors, and hiring managers precisely because you left the door open on your way out rather than slammed it, which is why Code rule four, leave exits open, was never sentiment. It was strategy the entire time.
+Mark Granovetter’s classic argument is that the job information that actually moves you is carried along the ties you do not maintain closely, not the ones you see every day. In 2022, Karthik Rajkumar and colleagues published a test of the claim in Science, run on LinkedIn data covering about twenty million people. The effect is real, but it is not simply a matter of weaker being better. Moderately weak ties helped most, more than either the closest connections or the most distant ones. What moves people is a particular kind of loosely kept connection, not distance for its own sake. Former colleagues become clients, referrals, sponsors, and hiring managers precisely because you left the door open on your way out rather than slammed it, which is why Code rule four, leave exits open, was never sentiment. It was strategy the entire time.
 
 The VP agrees to be a reference before Sarah has even finished asking. She has watched a year of Sarah’s line in the shared status document, spoken for her once in a room Sarah was not in, and argued nothing on Sarah’s behalf that she did not already believe. That is the relationship map’s final return, and it required nothing invented to arrive.
 
@@ -176,7 +176,7 @@ One. The market-check outreach For the recruiter email you finally answer, or th
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1, peacetime. Dial up: nothing needed; this is the floor of the dial and stays there by design. Dial down: decline politely and ask to be kept in mind for the future. “Not the right time for me. I’d appreciate staying on your radar for anything similar down the line.”
+Setting 1, Rung 1. Dial up: none. This is the floor of the dial and stays there by design. Dial down, still Setting 1: decline politely and ask to be kept in mind. “Not the right time for me. I’d appreciate staying on your radar for anything similar down the line.”
 
 Two. The resignation For the conversation itself, once the decision is actually made rather than while you are still making it.
 
@@ -184,7 +184,7 @@ Two. The resignation For the conversation itself, once the decision is actually 
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: offer a longer notice period than required, if the relationship and the work merit it. “I can stay through [longer date] if that helps with the transition.” Dial down: if pressed for a reason beyond the plain fact, decline gently rather than opening the case. “I’d rather keep this simple. It’s a personal decision and I’ve made it.”
+Setting 2, Rung 1. Dial up, still Setting 2, more generous: offer a longer notice period, if the relationship and the work merit it. “I can stay through [longer date] if that helps with the transition.” Dial down, Setting 1: if pressed for a reason, decline to open the case. “I’d rather keep this simple. It’s a personal decision and I’ve made it.”
 
 Three. The counter-offer decline For the moment right after they name a number, before the silence has a chance to talk you into reopening something you already closed.
 
@@ -192,7 +192,7 @@ Three. The counter-offer decline For the moment right after they name a number, 
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1, dialing to Setting 3 only if pressed a second time after the first decline. Dial up: if pushed again, restate once, flatly, with no new information added. “I understand, and my answer is the same. I’d like to focus on the handover now.” Dial down: thank them for the specific effort the counter represents, if it was a real one, before declining. “I can see you put real thought into this, and I mean it when I say thank you. My decision is still to leave.”
+Setting 2, Rung 1. Dial up, still Setting 2, repeated: if pushed again, restate once, flatly, with nothing new added. “I understand, and my answer is the same. I’d like to focus on the handover now.” Dial down, still Setting 2, warmer: if the counter was a real effort, thank them for it before declining. “I can see you put real thought into this, and I mean it when I say thank you. My decision is still to leave.”
 
 Four. The counter-offer acceptance, with eyes open For the narrow case, named in the counter-offer analysis, where the terms genuinely changed and staying is the right call rather than the flattered one.
 
@@ -200,7 +200,7 @@ Four. The counter-offer acceptance, with eyes open For the narrow case, named in
 
 **CALIBRATION CHECK**
 
-Setting 3, rung 2. Rung two because the entire move is documentation, not confrontation; nothing here is an escalation, only a record. Dial up: set a date by which the written terms need to arrive. “I’d like this in writing by [date], since I’m making my decision based on it.” Dial down: accept verbally first and follow up in writing within the day rather than asking for it in the room. “This sounds right to me. I’ll follow up by email today so we both have it in writing.”
+Setting 2, Rung 1. Dial up, still Setting 2, with a deadline: “I’d like this in writing by [date], since I’m making my decision based on it.” Dial down, Setting 1: accept verbally first and follow up in writing the same day. “This sounds right to me. I’ll follow up by email today so we both have it in writing.”
 
 Five. The exit interview posture For the room that asks you a genuinely open question with a genuinely limited amount riding on your answer, and deserves the factual version rather than either silence or the whole file.
 
@@ -208,13 +208,13 @@ Five. The exit interview posture For the room that asks you a genuinely open que
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 2, since it is on somebody’s record by design rather than delivered to change an outcome. Dial up: attach the specific dates and documents rather than describing them generally. “This is dated from April, and here’s the confirmation email from November.” Dial down: decline to elaborate beyond the minimum, if the exit interview is not one you trust to be confidential. “I’d rather keep this brief. I’ve already said what I need to say to the people who needed to hear it.”
+Setting 2, Rung 1. Dial up, still Setting 2, with the documents: name the specific dates and records rather than describing them. “This is dated from April, and here’s the confirmation email from November.” Dial down, Setting 1: keep it to the minimum, if you do not trust the interview to stay confidential. “I’d rather keep this brief. I’ve already said what I need to say to the people who needed to hear it.”
 
 Six. The reference-preserving goodbye For whoever you actually want in your corner five years from now, said on your way out the door rather than saved for a message you never quite get around to sending. “It’s meant a lot working with you these past six years. I hope we stay in touch, and please don’t hesitate to reach out if there’s ever anything I can do.”
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: nothing needed; this is the last script in the book and it should be the warmest thing in it. Dial down: keep it to one sentence if the relationship does not call for more. “Thank you for everything. I hope our paths cross again.”
+Setting 1, Rung 1. Dial up: none. This is the last script in the book, and it should be the warmest thing in it. Dial down, still Setting 1: keep it to one sentence. “Thank you for everything. I hope our paths cross again.”
 
 ## Section 14.7: Calibration Check and Failure Modes
 
