@@ -72,7 +72,7 @@ The producer guide tells the narrator to read checks in this form, so every chec
 
 All 68 checks were extracted and compared with §2–§4. The checks below change; all others stay as they are.
 
-**Status:** relabels and the spoken format are applied for Chapters 3–7 (Phase 2a) and Chapters 8–14 (Phase 2b). Phase 2b also resolved ranges the table above did not list: Ch8 Three (S2, R1); Ch9 Three (S4, R1), Six (S5, R4, held in reserve); Ch10 Four (S2, R1); Ch11 Four (S1 → S2, an ask); Ch14 Three (S2, R1, no rise to S3), Five (R2 → R1, non-dispute). Ch12 Six is labelled S5 as recommended; it changes if Dustin decides offer leverage leaves Setting 5.
+**Status:** relabels and the spoken format are applied for Chapters 3–7 (Phase 2a) and Chapters 8–14 (Phase 2b). Phase 2b also resolved ranges the table above did not list: Ch8 Three (S2, R1); Ch9 Three (S4, R1), Six (S5, R4, held in reserve); Ch10 Four (S2, R1); Ch11 Four (S1 → S2, an ask); Ch14 Three (S2, R1, no rise to S3), Five (R2 → R1, non-dispute). Ch12 Six is labelled S5; Dustin confirmed on 6 Dec 2026 that offer leverage stays in Setting 5.
 
 | Ch | Script | Current | Proposed | Why |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@ All 68 checks were extracted and compared with §2–§4. The checks below chang
 | 12 | Two. Raise ask | S3, R1 ("documented pushback") | **S2, R1** | Stating your price plainly is Setting 2. It is the third of Scott's three behaviors in Ch1. |
 | 12 | Three. Roadmap extraction | S3, R2 | **S2, R1** | A non-dispute ask with a written confirmation. |
 | 12 | Five. Offer negotiation | S3, R1 | **S2, R1** | A negotiation with a prospective employer, not a challenge. |
-| 12 | Six. Honest competing anchor | S3, R1 | **S5, R1** | Ch3 lists "leverage from an offer in hand" under Setting 5, and Ch14's "one-time card" treats it with Setting 5 gravity. **Decision for Dustin:** keep this, or move offer leverage out of Setting 5 in Ch3. |
+| 12 | Six. Honest competing anchor | S3, R1 | **S5, R1** | Ch3 lists "leverage from an offer in hand" under Setting 5, and Ch14's "one-time card" treats it with Setting 5 gravity. **Decided (Dustin, 6 Dec 2026):** keep it at Setting 5. |
 | 13 | Three. Case memo cover note | S3, R2 | **S2, R1** | A non-dispute submission. |
 | 13 | Four. "Not ready" response | S3, R1 | **S2, R1** | Spoken questions. |
 | 13 | Five. Second-vague-no | S3, R2 | **S4, R2** | It names a two-cycle pattern in writing. Dial down to S2 (ask about next-cycle milestones only). Move the gating criteria into the prose. |
