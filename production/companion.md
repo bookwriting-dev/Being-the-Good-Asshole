@@ -132,11 +132,11 @@ ______________________________________________
 
 Three inputs, and you need all three, because each one answers a different objection.
 
-Market data answers is this a real number. Comparable postings with bands, recruiter conversations, published salary data for your title in your city. This is a few hours of work once a year.
+Market data answers “Is this a real number?” Comparable postings with bands, recruiter conversations, published salary data for your title in your city. This is a few hours of work once a year.
 
-The brag document delta answers what changed. This is what Chapter 11 was for, and it is the input almost nobody has. Not what you have done, which is a career summary. What has changed since your last adjustment, which is a business case. New scope, new outcomes, new dependencies on you that did not exist when the current number was set.
+The brag document delta answers “What changed?” This is what Chapter 11 was for, and it is the input almost nobody has. Not what you have done, which is a career summary. What has changed since your last adjustment, which is a business case. New scope, new outcomes, new dependencies on you that did not exist when the current number was set.
 
-Internal equity answers is this consistent, and it is the input most likely to blow up in your hands. The fatal version names a colleague. The moment you say “Ryan is making more than me,” the conversation is about Ryan, or how you know, and no longer about you. The careful version names the range. “My understanding is the market range for this work runs to about a hundred and thirty. I’m at a hundred and two.” Same argument, still pointed at you.
+Internal equity answers “Is this consistent?” and it is the input most likely to blow up in your hands. The fatal version names a colleague. The moment you say “Ryan is making more than me,” the conversation is about Ryan, or how you know, and no longer about you. The careful version names the range. “My understanding is the market range for this work runs to about a hundred and thirty. I’m at a hundred and two.” Same argument, still pointed at you.
 
 Keep the two kinds of range separate, because the difference is about to matter. What the market pays for the work is one number. What your employer’s band permits at your level is another, usually lower, and the gap between them is not a budget problem.
 
@@ -161,7 +161,11 @@ ______________________________________________
 ### The Criteria Decode
 *From Chapter 13: The Promotion Conversation*
 
-Get the rubric in writing. Every organization that promotes people has one, even if it lives in a spreadsheet nobody has shown you, and asking for it by name is the highest-leverage question in this chapter. If the answer comes back vague, that is itself the finding, and the follow-up becomes “what would you need to see to be able to argue this for me?” Once you have it, map your file against it line by line and read the gaps honestly. A gap is not a verdict. It is the plan. A good rubric reads less like a scorecard than a short list of behaviors: owns work that spans more than one team without being told to, makes decisions at a certain scale without asking permission, is trusted by people above their manager, can be named when the room asks who handled something difficult. None of that is mysterious once it is written down. What is mysterious is trying to hit a target nobody will describe.
+Get the rubric in writing. Every organization that promotes people has one, even if it lives in a spreadsheet nobody has shown you, and asking for it by name is the highest-leverage question in this chapter. If the answer comes back vague, that is itself the finding, and the follow-up becomes “What would you need to see to be able to argue this for me?”
+
+Once you have it, map your file against it line by line and read the gaps honestly. A gap is not a verdict. It is the plan.
+
+A good rubric reads less like a scorecard than a short list of behaviors: owns work that spans more than one team without being told to, makes decisions at a certain scale without asking permission, is trusted by people above their manager, can be named when the room asks who handled something difficult. None of that is mysterious once it is written down. What is mysterious is trying to hit a target nobody will describe.
 
 Your notes:
 
@@ -172,9 +176,9 @@ ______________________________________________
 ### The Recount
 *From Chapter 14: Knowing When to Walk*
 
-Go back to the number you wrote down at the end of Chapter 1. Open your sent mail, your chat history, your calendar, the same last fourteen days you used the first time, and count the same way. Reflexive yeses, the ones that dissolve on contact with the question what did this buy me.
+Go back to the number you wrote down at the end of Chapter 1. Open your sent mail, your chat history, your calendar, the same last fourteen days you used the first time, and count the same way. Reflexive yeses, the ones that dissolve on contact with the question “What did this buy me?”
 
-This chapter is not going to tell you what number you should get, because there is no number that proves the book worked. A good outcome here is not zero. Some of what you count should still be a yes, the strategic kind, the ones that build something you actually want, and a reader who counts zero reflexive yeses either read this book with unusual discipline or is not counting honestly. If your number came down, you have spent fourteen chapters becoming harder to overcharge for your own agreeableness, and the number is the evidence. If your number did not move much, that is not a failure either. It is information, the same kind this chapter has been asking you to collect the entire time, and the honest next step is the same one Chapter 1 gave you at the start: pick one script from this book you have been avoiding, and run it, this week, before you count again.
+This chapter is not going to tell you what number you should get, because there is no number that proves the book worked. A good outcome here is not zero. Some of what you count should still be a yes, the strategic kind, the ones that build something you actually want, and a reader who counts zero reflexive yeses either read this book with unusual discipline or is not counting honestly. If your number came down, you have spent fourteen chapters becoming harder to overcharge for your own agreeableness, and the number is the evidence. If your number did not move much, that is not a failure either. It is information, the same kind this chapter has been asking you to collect the entire time, and the honest next step is simple: pick one script from this book you have been avoiding, and run it, this week, before you count again.
 
 Your notes:
 
@@ -610,17 +614,21 @@ Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask a specific person b
 
 ### Chapter 12: The Money Conversations
 
-One. The pre-ask “Could we use part of Thursday’s one-on-one to talk about my compensation? I’d like to make a case and I’d rather you had a week to look into what’s possible than have me spring it on you.”
+One. The pre-ask.
 
-Sent by message, a week out, containing the actual word. The second sentence is what turns it from an ambush into a favor. What you cannot leave out is the word compensation itself, because a vague heads-up buys you nothing.
+“Could we use part of Thursday’s one-on-one to talk about my compensation? I’d like to make a case and I’d rather you had a week to look into what’s possible than have me spring it on you.”
+
+Sent by message, a week out, containing the actual word. The second sentence is what turns it from an ambush into a favor. What you cannot leave out is the word “compensation” itself, because a vague heads-up buys you nothing.
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the shape of the ask, so they can pre-clear it: “I’ll be asking about a move to the top of the band.” Dial down, still Setting 2, plainer: keep the word and drop the framing. “I’d like to put compensation on Thursday’s agenda.”
 
-Two. The raise ask, followed by silence “I’d like to move to a hundred and eighteen thousand.
+Two. The raise ask, followed by silence.
 
-Since March I’ve maintained the deadline tracker three departments run on, about three and a half hours a week, and the cross-team handoff proposal I wrote is on next quarter’s steering agenda. Both of those sit outside what I was hired to do. My understanding is the market range for this work runs to about a hundred and thirty, and I’m at a hundred and two.”
+“I’d like to move to a hundred and eighteen thousand.
+
+“Since March I’ve maintained the deadline tracker three departments run on, about three and a half hours a week, and the cross-team handoff proposal I wrote is on next quarter’s steering agenda. Both of those sit outside what I was hired to do. My understanding is the market range for this work runs to about a hundred and thirty, and I’m at a hundred and two.”
 
 Then nothing. Count to five.
 
@@ -632,9 +640,9 @@ If you mention outside interest, say it once, only if it is true, and only if yo
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the market named once: “I want to be straightforward that I’ve started getting approached, and I’d rather solve this here.” Dial down, still Setting 2, warmer: “I’ve been thinking about this for a while and I want to put it on the table properly.”
 
-Three. The roadmap extraction “That’s fair, and I’d like to understand the path. What would need to be true for this to happen? And by when? What’s the number at that point?
+Three. The roadmap extraction.
 
-Could you send me a note confirming that, or I’m happy to write up what we agreed and send it to you?”
+“That’s fair, and I’d like to understand the path. What would need to be true for this to happen? And by when? What’s the number at that point? Could you send me a note confirming that, or I’m happy to write up what we agreed and send it to you?”
 
 Four questions, asked in order, warmly, in the same tone you would use to plan any other piece of work. If they won’t write it, write it yourself. You still get the written record, and nobody had to agree to produce a document.
 
@@ -642,7 +650,9 @@ Four questions, asked in order, warmly, in the same tone you would use to plan a
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a checkpoint: “Can we look at this again in six weeks to make sure I’m tracking?” Dial down, Setting 1: drop the request for their note and send your own summary. “I’ll send you a short recap so we’re aligned.”
 
-Four. The offer-stage hold “That’s genuinely exciting, thank you. I want to give this the attention it deserves rather than answer off the top of my head. When do you need to hear from me?”
+Four. The offer-stage hold.
+
+“That’s genuinely exciting, thank you. I want to give this the attention it deserves rather than answer off the top of my head. When do you need to hear from me?”
 
 Warm, unhurried, and it buys you a day or two without spending a thing. Ask when they need an answer rather than announcing when you will give one. There is no version of this that includes accepting on the call.
 
@@ -650,17 +660,21 @@ Warm, unhurried, and it buys you a day or two without spending a thing. Ask when
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the ask named: “I’m very interested. I do want to talk about the base, and I’ll come back tomorrow with something specific.” Dial down, Setting 1: pure warmth and a timeline. “I’m thrilled. Can I come back to you Thursday?”
 
-Five. The offer negotiation “I’d like to make this work and I’m at ninety-five percent. If we can get the base to a hundred and thirty, I’m ready to sign today.
+Five. The offer negotiation.
 
-If the base is fixed, I’d want to look at the signing bonus and the title instead.” The second sentence is the one most people leave out. It hands a recruiter who cannot move the first thing a second route to yes, instead of forcing a refusal. A question is weaker than a proposal here, because a question invites yes or no and a proposal invites a counter.
+“I’d like to make this work and I’m at ninety-five percent. If we can get the base to a hundred and thirty, I’m ready to sign today. If the base is fixed, I’d want to look at the signing bonus and the title instead.”
+
+The last sentence is the one most people leave out. It hands a recruiter who cannot move the first thing a second route to yes, instead of forcing a refusal. A question is weaker than a proposal here, because a question invites yes or no and a proposal invites a counter.
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a close: “With that number I’ll accept today and we can stop the other conversations.” Dial down, Setting 1: ask rather than propose. “Is there any flexibility on the base?”
 
-Six. The honest competing anchor “I should be straightforward with you. I’m in a final-stage process elsewhere and I expect a number this week. I’d rather be here, and I’d rather not make this decision on the basis of a gap I didn’t try to close.”
+Six. The honest competing anchor.
 
-Every clause is checkable. Final stage means final stage. Expect a number means you expect a number.
+“I should be straightforward with you. I’m in a final-stage process elsewhere and I expect a number this week. I’d rather be here, and I’d rather not make this decision on the basis of a gap I didn’t try to close.”
+
+Every clause is checkable. “Final stage” means final stage. “Expect a number” means you expect a number.
 
 If you have no process, this script is not available to you, and no version of it is. What is available: “I’ve had approaches I haven’t pursued, and I’d like to not have a reason to.” That is weaker and it is true, and true and weaker beats strong and inventable every time.
 
@@ -674,31 +688,41 @@ Setting 5, Rung 1. Dial up, still Setting 5, with the figure, once you actually 
 
 Five scripts, each with a Calibration Check.
 
-One. The criteria ask “Before I put together a real case for this, I want to make sure I understand exactly what the room is looking for. Is there a written rubric or set of criteria for this level? If there isn’t one, I’d like to build one with you that I can work against for the year.”
+One. The criteria ask.
+
+“Before I put together a real case for this, I want to make sure I understand exactly what the room is looking for. Is there a written rubric or set of criteria for this level? If there isn’t one, I’d like to build one with you that I can work against for the year.”
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a date: “I’d like to have this in writing by the end of the month, since I’m planning around it starting now.” Dial down, Setting 1: ask out of pure curiosity. “What does the room actually look for at the next level, out of interest?”
 
-Two. The quarterly check-in “Quick update on where things stand against what we agreed in April. The cross-team ownership is live and going well, here’s what shipped this quarter. Still tracking toward the case in October. Anything you’re seeing that I should be doing differently before then?”
+Two. The quarterly check-in.
+
+“Quick update on where things stand against what we agreed in April. The cross-team ownership is live and going well. Here’s what shipped this quarter. Still tracking toward the case in October. Anything you’re seeing that I should be doing differently before then?”
 
 **Calibration Check**
 
-Setting 2, Rung 1. Dial up: none. This script recurs rather than escalates. Dial down, Setting 1: skip a quarter if nothing has changed, and say so. “Nothing new to report against the plan this quarter, still on track for October.”
+Setting 2, Rung 1. Dial up: none. This script recurs rather than escalates. Dial down, Setting 1: skip a quarter if nothing has changed, and say so. “Nothing new to report against the plan this quarter. Still on track for October.”
 
-Three. The case memo cover note “Attached is the case for the next level, mapped against the criteria we agreed on in April with evidence linked to each line. [Names] have agreed to speak to the cross-team work if useful. I’d like this considered for the [cycle] round.”
+Three. The case memo cover note.
+
+“Attached is the case for the next level, mapped against the criteria we agreed on in April with evidence linked to each line. [Names] have agreed to speak to the cross-team work if useful. I’d like this considered for the [cycle] round.”
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the ask named outright: “I’m asking to be considered for the next level in this round, on the basis of what’s attached.” Dial down, Setting 1: frame it as a check-in, but only if the criteria conversation itself was informal. “Wanted to share where this stands before the cycle, in case it’s useful going in.”
 
-Four. The “not ready” response “I appreciate that. Can you help me understand specifically what wasn’t there. Is that on the criteria list we put together, or is it something new? And what would need to be true for the answer to be different next time?”
+Four. The “not ready” response.
+
+“I appreciate that. Can you help me understand specifically what wasn’t there? Is that on the criteria list we put together, or is it something new? And what would need to be true for the answer to be different next time?”
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask for it in the same conversation. “Can we put what you just told me in writing, so I have it to work against?” Dial down, Setting 1: split it across two conversations if the first answer is too raw to press. “Let’s find some time next week to go through this properly.”
 
-Five. The second-vague-no response “I want to name something directly. This is the second consecutive cycle where promotion stalled: last cycle without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
+Five. The second-vague-no response.
+
+“I want to name something directly. This is the second consecutive cycle where promotion stalled: last cycle without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
 
 Name the pattern like this only if three things hold. You are prepared to leave if the answer is more deflection. You have outside options or enough runway. And you have checked that this is a barrier in your organization rather than a company-wide freeze. Without all three, naming it can cost you the relationship with your manager before your runway is built. If you face a steeper backlash penalty, send it in writing as a career-planning question rather than saying it across a table.
 
@@ -712,13 +736,15 @@ Six scripts, each with a Calibration Check. State the principle behind all six o
 
 The dial measures force applied to a counterpart, not the stakes of the conversation. A resignation is a fact, stated once and held without movement, which makes it a named boundary, not an escalation. And the ladder measures how far a dispute has traveled. A resignation is not a dispute, so its written confirmation is an administrative fact, not a documented escalation. Nothing here is louder than it needs to be, because nothing here is a fight.
 
-One. The market-check outreach For the recruiter email you finally answer, or the coffee you schedule with someone you have not talked to in a year, said with no intention of moving anywhere. “Thanks for reaching out. I’m not actively looking. I’d be open to a conversation if the timing is ever right, though. What does the role involve?”
+One. The market-check outreach. For the recruiter email you finally answer, or the coffee you schedule with someone you have not talked to in a year, said with no intention of moving anywhere.
+
+“Thanks for reaching out. I’m not actively looking. I’d be open to a conversation if the timing is ever right, though. What does the role involve?”
 
 **Calibration Check**
 
 Setting 1, Rung 1. Dial up: none. This is the floor of the dial and stays there by design. Dial down, still Setting 1: decline politely and ask to be kept in mind. “Not the right time for me. I’d appreciate staying on your radar for anything similar down the line.”
 
-Two. The resignation For the conversation itself, once the decision is actually made rather than while you are still making it.
+Two. The resignation. For the conversation itself, once the decision is actually made rather than while you are still making it.
 
 “I wanted to let you know directly that I’ve decided to leave. My last day will be [date]. I want to make the transition as clean as possible, and I already have some thoughts on the handover if it’s useful to talk through now.”
 
@@ -726,7 +752,7 @@ Two. The resignation For the conversation itself, once the decision is actually 
 
 Setting 2, Rung 1. Dial up, still Setting 2, more generous: offer a longer notice period, if the relationship and the work merit it. “I can stay through [longer date] if that helps with the transition.” Dial down, Setting 1: if pressed for a reason, decline to open the case. “I’d rather keep this simple. It’s a personal decision and I’ve made it.”
 
-Three. The counter-offer decline For the moment right after they name a number, before the silence has a chance to talk you into reopening something you already closed.
+Three. The counter-offer decline. For the moment right after they name a number, before the silence has a chance to talk you into reopening something you already closed.
 
 “I appreciate the offer, genuinely. I’ve thought about it, and I’ve decided to move forward with my plan. I’m looking forward to making the transition smooth.”
 
@@ -734,7 +760,7 @@ Three. The counter-offer decline For the moment right after they name a number, 
 
 Setting 2, Rung 1. Dial up, still Setting 2, repeated: if pushed again, restate once, flatly, with nothing new added. “I understand, and my answer is the same. I’d like to focus on the handover now.” Dial down, still Setting 2, warmer: if the counter was a real effort, thank them for it before declining. “I can see you put real thought into this, and I mean it when I say thank you. My decision is still to leave.”
 
-Four. The counter-offer acceptance, with eyes open For the narrow case, named in the counter-offer analysis, where the terms genuinely changed and staying is the right call rather than the flattered one.
+Four. The counter-offer acceptance, with eyes open. For the narrow case, named in the counter-offer analysis, where the terms genuinely changed and staying is the right call rather than the flattered one.
 
 “I’d like to accept the new terms, and I want to get everything we’ve discussed in writing before I consider this settled: the [scope, title, reporting line] changes specifically, not only the number.”
 
@@ -742,7 +768,7 @@ Four. The counter-offer acceptance, with eyes open For the narrow case, named in
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a deadline: “I’d like this in writing by [date], since I’m making my decision based on it.” Dial down, Setting 1: accept verbally first and follow up in writing the same day. “This sounds right to me. I’ll follow up by email today so we both have it in writing.”
 
-Five. The exit interview posture For the room that asks you a genuinely open question with a genuinely limited amount riding on your answer, and deserves the factual version rather than either silence or the whole file.
+Five. The exit interview posture. For the room that asks you a genuinely open question with a genuinely limited amount riding on your answer, and deserves the factual version rather than either silence or the whole file.
 
 “I want to be straightforward and specific rather than general. The main factor was [the level question / the criteria met and overridden], and everything I’m describing is already documented and was raised at the time.”
 
@@ -750,7 +776,9 @@ Five. The exit interview posture For the room that asks you a genuinely open que
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the documents: name the specific dates and records rather than describing them. “This is dated from April, and here’s the confirmation email from November.” Dial down, Setting 1: keep it to the minimum, if you do not trust the interview to stay confidential. “I’d rather keep this brief. I’ve already said what I need to say to the people who needed to hear it.”
 
-Six. The reference-preserving goodbye For whoever you actually want in your corner five years from now, said on your way out the door rather than saved for a message you never quite get around to sending. “It’s meant a lot working with you these past six years. I hope we stay in touch, and please don’t hesitate to reach out if there’s ever anything I can do.”
+Six. The reference-preserving goodbye. For whoever you actually want in your corner five years from now, said on your way out the door rather than saved for a message you never quite get around to sending.
+
+“It’s meant a lot working with you these past six years. I hope we stay in touch, and please don’t hesitate to reach out if there’s ever anything I can do.”
 
 **Calibration Check**
 
