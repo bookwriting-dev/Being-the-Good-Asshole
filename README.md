@@ -8,9 +8,16 @@ This repository holds the book's source files and the review and revision work o
 
 | Folder | What's in it |
 |---|---|
-| `manuscript/` | The manuscript. `audiobook-manuscript-v1.txt` is the studio narration manuscript as first uploaded (plain text extracted from the PDF, page headers and all). Revised chapters will be added here as they are approved. |
+| `manuscript/chapters/` | **The working text.** One Markdown file per audio track (`01-opening-credits.md` … `19-closing-credits.md`). All revisions happen here. |
+| `manuscript/story-bible.md` | Canonical timeline, people, ownership and exact quotes for the Sarah storyline. Wins over the chapters when they disagree. |
+| `manuscript/framework.md` | Canonical definitions of the dial, the three questions, the ladder and the Calibration Check format. |
+| `manuscript/audiobook-manuscript-v1.txt` | The original studio manuscript as uploaded (PDF text extraction). Kept unchanged as the baseline. |
+| `production/` | Producer and narrator guide, pronunciation glossary, track timings (not narrated). |
 | `cover/` | Cover art. `cover.svg` is the current cover (1600 x 2560). |
-| `review/` | Editorial reviews and revision plans. |
+| `review/` | Editorial review and the approved revision plan. |
+| `tools/` | `split_manuscript.py`, which produced `manuscript/chapters/` from the v1 text. |
+
+**About the chapter files.** The PDF extraction lost paragraph breaks and subheadings, so `tools/split_manuscript.py` rebuilt them. It also restored the 34 hyphens the PDF stored as control characters (e.g. "color-coded") and removed page headers. A word-level comparison against v1 shows no narrated words lost or changed. Paragraphing is reconstructed, so if an editable original (Word or Google Doc) exists, it should replace these files.
 
 ## Workflow
 
