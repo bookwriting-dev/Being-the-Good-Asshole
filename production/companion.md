@@ -4,13 +4,13 @@
 
 ## 1. The framework on one card
 
-The dial has five settings. One, the frictionless no: nothing explained. Two, the named boundary: a line, a trade or a price, said plainly. Three, the documented pushback: a contested decision put in writing. Four, the confrontation: someone’s conduct named, evidence first. Five, scorched earth: a formal process or outside leverage.
+The dial has five settings. One, the frictionless no: nothing explained. Two, the named boundary: a line, a trade, or a price, said plainly. Three, the documented pushback: a contested decision put in writing. Four, the confrontation: someone’s conduct named, evidence first. Five, scorched earth: a formal process or outside leverage.
 
 Three questions pick the setting. Does it repeat? Does it compound? Does anyone see it? The third one decides the venue, not the force.
 
 The ladder has four rungs, climbed in order: the private word, the written record, witnesses, over heads. Skip only for safety, legality, or evidence at risk.
 
-And five rules keep you good: punch sideways or up, never down; attack behavior, never people; use minimum force; leave exits open; never lie, fabricate or sabotage.
+And five rules keep you good: punch sideways or up, never down; attack behavior, never people; use minimum force; leave exits open; never lie, fabricate, or sabotage.
 
 ## 2. Worksheets
 
@@ -25,7 +25,7 @@ Strategic. It advanced something you actually want, built real credit with someo
 
 Reflexive. You said yes to end the discomfort.
 
-The difference is testable. A strategic yes survives the question what did this buy me? A reflexive one dissolves on contact with it.
+The difference is testable. A strategic yes survives the question “What did this buy me?” A reflexive one dissolves on contact with it.
 
 Count the reflexive ones.
 
@@ -50,7 +50,9 @@ Then sort every item on two axes. Was it visible, meaning did anyone who matters
 
 That gives you four quadrants. Visible work that advances your own goals is the Portfolio. Visible work that advances someone else’s is the Showroom. Invisible work that advances your goals is the Investment. And invisible work that advances someone else’s is the Donation.
 
-The Portfolio is the only quadrant that compounds. Visible work in service of your own trajectory, the thing you’ll point at in eighteen months. Most people have less here than they expect, and it’s rarely more than three or four items. The Showroom is work where you’re visibly excellent on someone else’s behalf. Reputation is real and this is where a lot of it gets built, so the quadrant earns its keep. Just be clear about whose case is being made. You are furnishing a room you don’t own.
+The Portfolio is the only quadrant that compounds. Visible work in service of your own trajectory, the thing you’ll point at in eighteen months. Most people have less here than they expect, and it’s rarely more than three or four items.
+
+The Showroom is work where you’re visibly excellent on someone else’s behalf. Reputation is real and this is where a lot of it gets built, so the quadrant earns its keep. Just be clear about whose case is being made. You are furnishing a room you don’t own.
 
 The Investment is invisible work that genuinely serves you: skills, relationships, groundwork that hasn’t surfaced yet. Slow and legitimate. The trap is that it’s indistinguishable from the fourth quadrant while you’re doing it, which is exactly how the fourth quadrant survives.
 
@@ -58,7 +60,7 @@ The Donation is invisible work advancing someone else’s goals. This is Chapter
 
 Most people finish this exercise and discover they have been running a charity with one employee, no donors, and no receipts.
 
-You have a number from Chapter 1, the reflexive yeses you counted at the end of the last chapter. This is that number with hours attached to it. The first exercise told you how often. This one tells you how much.
+You have a number from Chapter 1: the reflexive yeses you counted at the end of it. This is that number with hours attached to it. The first exercise told you how often. This one tells you how much.
 
 Your notes:
 

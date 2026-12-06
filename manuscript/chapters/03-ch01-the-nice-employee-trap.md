@@ -32,7 +32,7 @@ The reason is that over five years, Scott said no about forty times. Eight a yea
 
 Forty noes. That’s most of the trick, and the rest of it is smaller than you think.
 
-Sarah had precisely the same forty opportunities. At every one of them she was the better employee, which is what makes this a story about a system. Two people are simply where you can see it. Nothing Scott did required a skill Sarah lacks. It required a second and a half she has never once won.
+Sarah had precisely the same forty opportunities. At every one of them she was the better employee, which is what makes this a story about a system. The two of them are just where you can see it. Nothing Scott did required a skill Sarah lacks. It required a second and a half she has never once won.
 
 The corporate world preaches a comforting little fairy tale: work hard, be helpful, put the team first, and it comes back to you.
 
@@ -50,7 +50,7 @@ Then you enter the working world, and for about three years it keeps working. Ea
 
 What moves people into leadership is something else entirely. Ruthlessness about time. Clarity about priorities. The willingness to disappoint someone on purpose. The ability to say a flat, unhedged no to work that doesn’t matter.
 
-Nobody sends a memo. There is no moment where someone takes you aside and explains that the thing you were promoted for at twenty-six is the thing that will cap you at thirty-eight. And nobody has any incentive to tell you. The people best positioned to notice are the ones currently benefiting from your not knowing. So when your career stalls, you do the only reasonable thing available: you double down on what used to work. More projects. Longer hours. You organize the offsite. You try to help your way through a ceiling that helping built.
+Nobody sends a memo. There is no moment when someone takes you aside and explains that the thing you were promoted for at twenty-six is the thing that will cap you at thirty-eight. And nobody has any incentive to tell you. The people best positioned to notice are the ones currently benefiting from your not knowing. So when your career stalls, you do the only reasonable thing available: you double down on what used to work. More projects. Longer hours. You organize the offsite. You try to help your way through a ceiling that helping built.
 
 Here is the loop you’re in:
 
@@ -59,7 +59,7 @@ Step two, the reflexive yes. You agree before you have evaluated anything, becau
 Step three, the path of least resistance. Your colleagues and your management learn, without ever discussing it, that work routed to you does not come back with friction. Every organization is a routing algorithm. You have become the lowest-cost node.
 Step four, devaluation. Your yes is now guaranteed. Guaranteed things are free. Free things get consumed.
 
-The cruelty of step three is that nobody decides it. There is no meeting where four people agree to hand you the overflow. It emerges, the way water finds a channel, out of a hundred separate people each making an individually reasonable choice about who to ask. Which is also why there is nobody to be angry at, and while the company will not fix it for you, you are the one who has to reset the pricing.
+The cruelty of step three is that nobody decides it. There is no meeting where four people agree to hand you the overflow. It emerges, the way water finds a channel, out of a hundred separate people each making an individually reasonable choice about who to ask. Which is also why there is nobody to be angry at. The company will not fix it for you. Resetting the price is your job.
 
 Which brings us to the reframe this whole book is built on.
 
@@ -97,7 +97,7 @@ Gallup’s workplace research has repeatedly found managers reporting more daily
 
 Notice the pattern in both sets of numbers. The highest rates belong to the groups with the least room to decline, and the rest of this chapter shows why women so often have less of it. Hours have very little to do with it. What drives the number is how much of your week is claimed by people you can’t refuse.
 
-Here’s the part that keeps it invisible: almost nobody’s manager knows. Managers mostly do care. The obstacle is that reporting exhaustion is itself a boundary, a way of saying this is more than I can carry, and the person most likely to be exhausted is the person least able to say that sentence out loud. The condition suppresses its own symptom. Which brings us to line item two.
+Here’s the part that keeps it invisible: almost nobody’s manager knows. Managers mostly do care. The obstacle is that reporting exhaustion is itself a boundary, a way of saying this is more than I can carry, and the person most likely to be exhausted is the person least able to say that sentence out loud. The condition suppresses its own symptom.
 
 Line item two: invisible labor. The economists Linda Babcock, Maria Recalde, Lise Vesterlund and Laurie Weingart spent years measuring a specific category of work they call non-promotable tasks: work that is genuinely valuable to the organization and worth nothing to the person who does it. Taking the notes. Onboarding the new hire. Sitting on the committee. Organizing the thing nobody wants to organize.
 
@@ -107,9 +107,9 @@ Every organization runs on non-promotable work. It has to. The only open questio
 
 Line item three: typecasting. Reliability is a trap with a very long fuse. Be excellent at absorbing work for long enough and the organization stops trying to move you at all. It protects you into the role instead. The person who quietly holds three departments together is the last person a promotion committee wants to touch, because moving them breaks three departments.
 
-The question those rooms actually ask is what happens if this person leaves. “Everything would fall apart” sounds like a case for promotion. It describes a load-bearing wall, and nobody promotes a load-bearing wall. They promote whoever already looked like they were doing the next job.
+The question those rooms actually ask is what happens if this person leaves. “Everything would fall apart” sounds like a case for promotion. It describes a load-bearing wall, and nobody promotes a load-bearing wall. They promote whoever already looks like they are doing the next job.
 
-There is a compliment that signals this has already happened to you, and it is worth learning to hear correctly.
+There is a compliment that signals this has already happened to you, and you should learn to recognize it.
 
 **Corporate Translation: “Honestly, you’re the glue around here.”**
 
@@ -117,13 +117,17 @@ Translation: we have identified you as structural, and we will be pricing you ac
 
 Executors get more execution. Call it inventory management.
 
-Line item four: the trust paradox. Here is the part that runs against instinct. Researchers Silvia Bellezza, Neeru Paharia and Anat Keinan found that visible busyness reads as high status. The mechanism they identified is the useful part: busyness signals status because it implies the person is scarce and in demand. Scarcity is what gets read. The effort barely registers. Their study is about people who signal busyness. Let me draw the inference they didn’t, because it’s the one that should worry you: if scarcity is the signal, what exactly are you signaling? If you reply in ninety seconds at eleven at night, every night, you are broadcasting availability at a volume no genuinely busy person could sustain. You are advertising that you are unlimited. Nothing unlimited carries a price. Here’s the bill.
+Line item four: the trust paradox. Here is the part that runs against instinct. Researchers Silvia Bellezza, Neeru Paharia and Anat Keinan found that visible busyness reads as high status. The mechanism they identified is the useful part: busyness signals status because it implies the person is scarce and in demand. Scarcity is what gets read. The effort barely registers.
+
+Their study is about people who signal busyness. Let me draw the inference they didn’t, because it’s the one that should worry you: if scarcity is the signal, what exactly are you signaling? If you reply in ninety seconds at eleven at night, every night, you are broadcasting availability at a volume no genuinely busy person could sustain. You are advertising that you are unlimited. Nothing unlimited carries a price.
+
+Here’s the bill.
 
 Line one, the burnout tax: the hours you would have spent on work with your name on it. Line two, invisible labor: work consumed on delivery and gone by review time. Line three, the executor typecast: one title, possibly two. Line four, the trust paradox: availability read as abundance, and abundance is cheap. Total due: seventy-eight thousand dollars a year, and compounding.
 
-The invoice doesn’t balance in any single currency, which is precisely why it never gets audited. Hours, a title, and a number are not addable, so nobody adds them.
+The invoice doesn’t balance in any single currency, which is precisely why it never gets audited. Hours, a title, and a salary don’t fit in one column, so nobody adds them up.
 
-But that last figure is simple arithmetic. It’s Scott’s salary minus Sarah’s at year five, on a gap that did not exist at year zero. As a composite model, it illustrates how cumulative career drift compounds: raises are calculated as percentages of a number set by the last negotiation, and neither of them is going to have a different conversation next year than they had this one.
+But that last figure is simple arithmetic. It’s Scott’s salary minus Sarah’s at year five, on a gap that did not exist at year zero. It is a composite, but it shows how career drift compounds: each raise is a percentage of a number set by the last negotiation, and neither of them is going to have a different conversation next year than they had this one.
 
 Sarah is the better employee. She has been outperforming Scott for five consecutive years. She is being outearned by seventy-eight thousand dollars, and in this model most of that difference traces back to a decision she makes for about a second and a half at a time.
 
@@ -131,11 +135,13 @@ Sarah is the better employee. She has been outperforming Scott for five consecut
 
 Now the part that turns your stomach. The disagreeable people in your building appear to be winning.
 
-You’ve watched it happen. The colleague who interrupts and gets called decisive. The one who ships adequate work and describes it like a moon landing. The one who refuses things you would never dare refuse and suffers nothing for it. Every rung of your career has offered evidence that being difficult pays, and popular business writing has spent twenty years confirming it, usually by pointing at Timothy Judge’s research, which tracked roughly ten thousand workers over two decades and found that less agreeable men out-earned agreeable ones by about eighteen percent. The lesson everyone drew from that was simple, and wrong: to win, become a jerk. Here’s what the better data says.
+You’ve watched it happen. The colleague who interrupts and gets called decisive. The one who ships adequate work and describes it like a moon landing. The one who refuses things you would never dare refuse and suffers nothing for it. Every step of your career has offered evidence that being difficult pays, and popular business writing has spent twenty years confirming it. The usual exhibit is Timothy Judge’s research, which tracked roughly ten thousand workers over two decades and found that less agreeable men out-earned agreeable ones by about eighteen percent. The lesson everyone drew from that was simple, and wrong: to win, become a jerk. Here’s what the better data says.
 
-Cameron Anderson, a psychologist at Berkeley, ran the research that ought to have ended this conversation. He and his colleagues ran two studies of people whose personalities had been measured at university, before their careers began, and checked where they had landed about fourteen years later. The question was blunt: do disagreeable people actually end up with more power at work?
+Cameron Anderson, a psychologist at Berkeley, did the research that ought to have ended this conversation. He and his colleagues ran two studies of people whose personalities had been measured at university, before their careers began, and checked where they had landed about fourteen years later. The question was blunt: do disagreeable people actually end up with more power at work?
 
-They don’t. Disagreeableness had no relationship to power attainment whatsoever. The selfish, combative, manipulative people in the sample landed in positions of authority at exactly the same rate as the generous and trustworthy ones. Your instinct right now is to argue, and you should. You have a name in your head. A specific person, at a specific company, who is exactly as unpleasant as I’m describing and who is doing extremely well, and no fourteen-year longitudinal study is going to talk you out of someone you have watched with your own eyes.
+They don’t. Disagreeableness had no relationship to power attainment whatsoever. The selfish, combative, manipulative people in the sample landed in positions of authority at exactly the same rate as the generous and trustworthy ones.
+
+Your instinct right now is to argue, and you should. You have a name in your head. A specific person, at a specific company, who is exactly as unpleasant as I’m describing and who is doing extremely well, and no fourteen-year longitudinal study is going to talk you out of someone you have watched with your own eyes.
 
 So let’s take the objection seriously, because it has a real answer.
 
@@ -157,11 +163,15 @@ The asshole is winning despite being an asshole, and only up to the exact line w
 
 Call that what it is. An arbitrage.
 
-The two behaviors are separable. Nothing in the mechanics of guarding your time requires cruelty. Nothing about stating your price plainly demands that you humiliate anyone. Take the dominance, keep the decency, and you are running a strategy that neither group in Anderson’s sample was running, with a ceiling higher than either. The other half of the proof arrives from the opposite direction. Adam Grant, at Wharton, spent a book’s worth of research sorting people into givers, takers, and matchers, and found something that looks at first like a contradiction. Givers cluster at the bottom of the success distribution. Givers also cluster at the top. Takers and matchers fill the middle.
+The two behaviors are separable. Nothing in the mechanics of guarding your time requires cruelty. Nothing about stating your price plainly demands that you humiliate anyone. Take the dominance, keep the decency, and you are running a strategy that neither group in Anderson’s sample was running, with a ceiling higher than either.
+
+The other half of the proof arrives from the opposite direction. Adam Grant, at Wharton, spent a book’s worth of research sorting people into givers, takers, and matchers, and found something that looks at first like a contradiction. Givers cluster at the bottom of the success distribution. Givers also cluster at the top. Takers and matchers fill the middle.
 
 The difference between those two populations of givers is the entire game. The ones at the bottom are what Grant calls selfless: they give without regard to their own interests, until there is nothing left to give with. The ones at the top are “otherish,” generous with their own interests fully in play. Same generosity. One version protects its source.
 
-Put Grant and Anderson side by side and the picture completes itself. Pure niceness loses. Pure aggression nets zero. Assertive and decent at the same time, on purpose, is the only quadrant with anyone winning in it, and it is conspicuously underpopulated. If you’re tempted to think the toxic route is at least survivable, the ledger is worse than it looks. Michael Housman and Dylan Minor, working with data on more than fifty-eight thousand workers, calculated what a toxic employee costs an organization. Avoiding one was worth about twelve thousand five hundred dollars in turnover costs alone, more than twice the roughly five thousand three hundred that hiring a top one percent superstar adds. Their definition of toxic was narrow and specific: people terminated for misconduct such as harassment, fraud, and falsifying records. Merely abrasive people weren’t in the sample.
+Put Grant and Anderson side by side and the picture completes itself. Pure niceness loses. Pure aggression nets zero. Assertive and decent at the same time, on purpose, is the only quadrant with anyone winning in it, and it is conspicuously underpopulated.
+
+If you’re tempted to think the toxic route is at least survivable, the ledger is worse than it looks. Michael Housman and Dylan Minor, working with data on more than fifty-eight thousand workers, calculated what a toxic employee costs an organization. Avoiding one was worth about twelve thousand five hundred dollars in turnover costs alone, more than twice the roughly five thousand three hundred that hiring a top one percent superstar adds. Their definition of toxic was narrow and specific: people terminated for misconduct such as harassment, fraud, and falsifying records. Merely abrasive people weren’t in the sample.
 
 So the study says nothing about unpleasant colleagues getting fired. What it maps is where the road ends. Toxicity is a liability organizations will eventually pay real money to remove, and Scott is walking in that direction with no particular urgency. He is an unexercised option.
 
@@ -181,7 +191,7 @@ That’s the book. The remaining thirteen chapters are about the precision.
 
 Thursday, staff meeting, nine people in the room.
 
-The VP is looking for someone to own cleanup on a migration that has been slipping for a month. It’s real work, it’s a month of evenings, and it will be invisible to everyone above her.
+The VP is looking for someone to own cleanup on a migration that has been slipping for a month. It’s real work, it’s a month of evenings, and it will be invisible to everyone above whoever takes it.
 
 “Sarah, you’ve got the bandwidth, right?”
 
@@ -193,11 +203,13 @@ Run it again with Scott in the chair. Scott says, “That’s not my problem,”
 
 Now run it with Nadia.
 
-Nadia keeps a running note of everything she has declined and why. It’s four lines long this quarter. She brings it to her performance review, which is a thing you’ll do in Chapter 11, and which her manager has come to expect.
+Nadia keeps a running note of everything she has declined and why. It’s four lines long this quarter. She brings it to her performance review, which is something you’ll learn to do in Chapter 11, and which her manager has come to expect.
 
 She doesn’t flinch and she doesn’t apologize. She says:
 
-“I can take it. Which of the two things you gave me last month should I drop?” Eight seconds. She hasn’t refused anything. She’s agreed, out loud, in front of everyone, and handed the arithmetic back to the person who generated it. Nobody in the room thinks she was difficult, because nobody in the room can point to the moment she said no. The VP now has to answer a question about her own priorities in front of her own team. She does. The answer turns out to be that the migration can wait two weeks, which is a thing that was always true and that nobody had been forced to say.
+“I can take it. Which of the two things you gave me last month should I drop?”
+
+Eight seconds. She hasn’t refused anything. She’s agreed, out loud, in front of everyone, and handed the arithmetic back to the person who generated it. Nobody in the room thinks she was difficult, because nobody in the room can point to the moment she said no. The VP now has to answer a question about her own priorities in front of her own team. She does. The answer turns out to be that the migration can wait two weeks, which was always true and which nobody had been forced to say.
 
 Nadia made the cost visible to the person generating it and let arithmetic do the rest. That’s the whole book in one sentence, and it’s why “asshole” arrives in the title with a qualifier attached.
 
@@ -221,7 +233,7 @@ That restraint is economics. Every increment of force you use costs something: g
 
 What this book won’t do.
 
-It won’t teach you to lie, manipulate, sabotage a colleague, or aim any of this downward at someone with less power than you. Read that as strategy. Cruelty leaves evidence, converts temporary opponents into permanent enemies, and gets you removed the moment the org chart shifts. Aggression works only while it stays legible as reasonable to the people watching. The guardrails are the reason the method works.
+It won’t teach you to lie, manipulate, sabotage a colleague, or aim any of this downward at someone with less power than you. Read that as strategy. Cruelty leaves evidence, converts temporary opponents into permanent enemies, and gets you removed the moment the org chart shifts. Aggression works only while the people watching still read it as reasonable. The guardrails are the reason the method works.
 
 **Exercise: The Yes Audit**
 
@@ -233,7 +245,7 @@ Strategic. It advanced something you actually want, built real credit with someo
 
 Reflexive. You said yes to end the discomfort.
 
-The difference is testable. A strategic yes survives the question what did this buy me? A reflexive one dissolves on contact with it.
+The difference is testable. A strategic yes survives the question “What did this buy me?” A reflexive one dissolves on contact with it.
 
 Count the reflexive ones.
 
