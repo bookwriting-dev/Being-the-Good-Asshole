@@ -1,6 +1,6 @@
 # Revision Plan: *The Good As\*hole's Playbook*
 
-Status: **proposed, awaiting Dustin's approval.** No chapter text will change until this plan is agreed.
+Status: **approved by Dustin on 6 Dec 2026, as written.** The recommended answers to D2–D5 are adopted. D1 (title spelling) stays open until Phase 6. D5: no editable original has been provided, so the per-chapter Markdown files are the working text.
 The findings behind each item are in [`editorial-review.md`](editorial-review.md); section numbers (S1–S10) refer to it.
 
 ## Guiding principles
