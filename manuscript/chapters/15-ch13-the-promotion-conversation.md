@@ -82,7 +82,7 @@ Choosing deliberately does not mean inventing work that isn’t there. Most orga
 
 This sounds like doing a bigger job for free, and by now you have spent enough of this book learning to refuse exactly that request from exactly this kind of soft framing that the alarm going off is the correct one.
 
-Here is the distinction the chapter actually asks you to hold. Next-level scope taken on and absorbed, quietly, on top of everything you were already doing, is Chapter 5 all over again, and it ends the same way Chapter 5 warned it would: you will have proven you can do two jobs for one salary, which is evidence for keeping you exactly where you are rather than evidence for moving you. Next-level scope traded for something you hand off is a different transaction entirely. It is Chapter 4’s Trade-Off and Chapter 5’s scope conversation, run one more time, at the highest stakes either of them has been offered in this book. Sarah funds hers in April, the month after the cold open, by handing the vendor-comparison work she has been quietly absorbing since Chapter 4 to someone two levels more junior than her who is ready for exactly that kind of stretch, and telling Marcus she has done it rather than waiting for him to notice.
+Here is the distinction the chapter actually asks you to hold. Next-level scope taken on and absorbed, quietly, on top of everything you were already doing, is Chapter 5 all over again, and it ends the same way Chapter 5 warned it would: you will have proven you can do two jobs for one salary, which is evidence for keeping you exactly where you are rather than evidence for moving you. Next-level scope traded for something you hand off is a different transaction entirely. It is Chapter 4’s Trade-Off and Chapter 5’s scope conversation, run one more time, at the highest stakes either of them has been offered in this book. Sarah funds hers in April, the month after the cold open, by handing the monthly refresh of the vendor comparison, which has quietly been hers since she built the first one in Chapter 4, to someone two levels more junior than her who is ready for exactly that kind of stretch, and telling Marcus she has done it rather than waiting for him to notice.
 
 Next-level scope you added is a bigger job for free. Next-level scope you traded for is the case.
 
@@ -164,31 +164,33 @@ One. The criteria ask “Before I put together a real case for this, I want to m
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: attach a specific timeline. “I’d like to have this in writing by the end of the month, since I’m planning around it starting now.” Dial down: drop the framing entirely and ask as pure curiosity. “What does the room actually look for at the next level, out of interest?”
+Setting 2, Rung 1. Dial up, still Setting 2, with a date: “I’d like to have this in writing by the end of the month, since I’m planning around it starting now.” Dial down, Setting 1: ask out of pure curiosity. “What does the room actually look for at the next level, out of interest?”
 
 Two. The quarterly check-in “Quick update on where things stand against what we agreed in April. The cross-team ownership is live and going well, here’s what shipped this quarter. Still tracking toward the case in October. Anything you’re seeing that I should be doing differently before then?”
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: none needed. This script is not one that escalates; it is one that recurs, and its Calibration Check varies in frequency rather than in volume, the way Chapter 11’s Friday entry template varied in fullness rather than in delivery. Dial down: skip a quarter if genuinely nothing has changed, and say so rather than manufacturing an update. “Nothing new to report against the plan this quarter, still on track for October.”
+Setting 2, Rung 1. Dial up: none. This script recurs rather than escalates. Dial down, Setting 1: skip a quarter if nothing has changed, and say so. “Nothing new to report against the plan this quarter, still on track for October.”
 
 Three. The case memo cover note “Attached is the case for the next level, mapped against the criteria we agreed on in April with evidence linked to each line. [Names] have agreed to speak to the cross-team work if useful. I’d like this considered for the [cycle] round.”
 
 **CALIBRATION CHECK**
 
-Setting 3, rung 2. It sits at rung two because the memo is documented and on the record, the same reasoning Chapter 12’s roadmap-extraction script used for the same rung. Dial up: name the specific ask explicitly rather than leaving it implicit. “I’m asking to be considered for [level] in the [cycle] round, on the basis of what’s attached.” Dial down: frame it as a check-in rather than a submission, useful only if the criteria conversation itself was informal. “Wanted to share where this stands before the cycle, in case it’s useful going in.”
+Setting 2, Rung 1. Dial up, still Setting 2, with the ask named outright: “I’m asking to be considered for the next level in this round, on the basis of what’s attached.” Dial down, Setting 1: frame it as a check-in, but only if the criteria conversation itself was informal. “Wanted to share where this stands before the cycle, in case it’s useful going in.”
 
 Four. The “not ready” response “I appreciate that. Can you help me understand specifically what wasn’t there. Is that on the criteria list we put together, or is it something new? And what would need to be true for the answer to be different next time?”
 
 **CALIBRATION CHECK**
 
-Setting 3, rung 1. Dial up: add the fourth follow-up in the same conversation rather than waiting. “Can we put what you just told me in writing, so I have it to work against?” Dial down: split the extraction across two conversations if the first answer is too raw or too vague to press further in the moment. “Let’s find some time next week to go through this properly.”
+Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask for it in the same conversation. “Can we put what you just told me in writing, so I have it to work against?” Dial down, Setting 1: split it across two conversations if the first answer is too raw to press. “Let’s find some time next week to go through this properly.”
 
 Five. The second-vague-no response “I want to name something directly. This is the second consecutive cycle where promotion stalled: last cycle without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
 
+Name the pattern like this only if three things hold. You are prepared to leave if the answer is more deflection. You have outside options or enough runway. And you have checked that this is a barrier in your organization rather than a company-wide freeze. Without all three, naming it can cost you the relationship with your manager before your runway is built. If you face a steeper backlash penalty, send it in writing as a career-planning question rather than saying it across a table.
+
 **CALIBRATION CHECK**
 
-Setting 3, rung 2. Setting 4 gating criteria: Setting 4 delivery (naming the pattern out loud as an existential fork) is appropriate only if three conditions hold: first, you are prepared to leave if the answer is further deflection; second, you have active outside options or sufficient runway; and third, you have verified this is an organizational barrier rather than a company-wide freeze. If delivered without those conditions met, Setting 4 destroys your managerial relationship before your exit runway is built. For readers facing heightened backlash penalties, delivering this as a verbal confrontation carries severe status-violation risk; keep it at Setting 3 in writing as a disciplined career planning inquiry. Dial up: name the multi-cycle pattern explicitly in a written recap, as the script above does. Dial down: address only the current cycle’s deferral timeline without naming the multi-cycle pattern. “I want to understand how our agreed milestones carry into the next cycle, and whether that date can be committed in writing.”
+Setting 4, Rung 2. Dial up: none. Past this point the conversation becomes a decision about leaving, which is Chapter 14. Dial down, Setting 2: ask only about the next cycle. “I want to understand how our agreed milestones carry into the next cycle, and whether that date can be committed in writing.”
 
 ## Section 13.7: Calibration Check and Failure Modes
 

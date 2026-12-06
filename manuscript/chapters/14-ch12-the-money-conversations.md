@@ -10,13 +10,13 @@ Two weeks after the review, a Sunday in December, and Sarah has the spreadsheet 
 
 It is the same spreadsheet. Three tabs, color-coded, built for three departments that still run on it, and for five years it has pointed outward at everybody else’s deadlines. Tonight it is pointed at her, which has happened exactly once before.
 
-That once was before any of this, and she remembers exactly what it produced. Three years of comparable postings, two recruiter emails she never answered, and a number at the bottom of a column: a hundred and eighteen thousand. She wrote a sentence on a legal pad to go with it. She rewrote the sentence four times, each version softer than the last, and the version she said out loud at 2:00 that afternoon did not contain the word compensation at all. It asked how the promotion cycle usually works. Her manager answered the question she asked. At 2:30 the meeting ended and nothing bad happened to her at all.
+That once was in the spring, and she remembers exactly what it produced. Three years of comparable postings, two recruiter emails she never answered, and a number at the bottom of a column: a hundred and eighteen thousand. She wrote a sentence on a legal pad to go with it. She rewrote the sentence four times, each version softer than the last, and the version she said out loud at 2:00 that afternoon did not contain the word compensation at all. It asked how the promotion cycle usually works. Her manager answered the question she asked. At 2:30 the meeting ended and nothing bad happened to her at all.
 
 Tonight she builds a second column, and this is the one she has never built. She puts her salary in the first row. A hundred and two. Then the number she never said, a hundred and eighteen, and the difference between them, and then she does the thing that takes ninety seconds and that almost nobody does, which is drag the formula down.
 
 Because the gap does not sit still. Next year’s raise is a percentage of this year’s base, and so is the year after that, which means a number that started as sixteen thousand dollars does not stay sixteen thousand dollars. It grows at whatever rate her raises grow. Four years of it are already behind her, spent, unrecoverable, and sitting in the cell at the bottom of the column is what the next ten will cost if she keeps not asking. She looks at it for a while.
 
-In a building she has never worked in, Scott is a Director making a hundred and eighty thousand dollars, and the difference between them is seventy-eight thousand dollars a year and compounding. That figure was on the invoice in the first pages of this book. What the second column shows her is that “and compounding” was never a rhetorical flourish. It was the entire finding, and she has been reading past it for five years.
+Two floors up, in a division she has never worked in, Scott is a Director making a hundred and eighty thousand dollars, and the difference between them is seventy-eight thousand dollars a year and compounding. That figure was on the invoice in the first pages of this book. What the second column shows her is that “and compounding” was never a rhetorical flourish. It was the entire finding, and she has been reading past it for five years.
 
 Here is the objection, and it arrives fast enough that it deserves answering before the chapter asks you to do anything.
 
@@ -72,7 +72,7 @@ Keep the two kinds of range separate, because the difference is about to matter.
 
 Sarah has the second input for the first time in her life, and it is worth watching her assemble it, because the raw material has been accumulating in front of you since Chapter 5.
 
-She has a deadline tracker that three departments run on, which she built herself, which has cost her about three and a half hours a week since March, and which exists because the official one broke and nobody replaced it. She has eleven cross-team requests absorbed in five months before she learned to stop. She has an exceptions queue that was costing her team three or four hours a week until she got the ownership question settled. She has a cross-team handoff proposal on next quarter’s steering agenda, which exists because she noticed a structural gap nobody had named and then spent four attempts getting it in front of someone who could act on it. Chapter 11 turned that into a file. Now it turns into a sentence with a number at the end of it.
+She has a deadline tracker that three departments run on, which she built herself, which has cost her about three and a half hours a week since March, and which exists because the official one broke and nobody replaced it. She has eleven cross-team requests absorbed in five months before she learned to stop. She has an exceptions queue that was costing her three or four hours a week until she got the ownership question settled. She has a cross-team handoff proposal on next quarter’s steering agenda, which exists because she noticed a structural gap nobody had named and then spent four attempts getting it in front of someone who could act on it. Chapter 11 turned that into a file. Now it turns into a sentence with a number at the end of it.
 
 The translation, and this is the whole discipline: three and a half hours a week is not an argument. Three and a half hours a week at her salary is about nine thousand dollars a year of her time, spent maintaining infrastructure for three departments, in a role whose description does not mention it. The eleven requests are not an argument either. Put them next to the forecast that went four days late in the spring, the one specific thing Marcus remembered unprompted in November, and they stop being a list of favors and start being an account of what absorbing other people’s work displaces. Same facts. One version invites sympathy and one invites a conversation about the org chart.
 
@@ -246,11 +246,11 @@ The offer window is the only stretch of this relationship where the leverage is 
 
 One. The pre-ask “Could we use part of Thursday’s one-on-one to talk about my compensation? I’d like to make a case and I’d rather you had a week to look into what’s possible than have me spring it on you.”
 
-Sent by message, a week out, containing the actual word. The second sentence is what turns it from an ambush into a favor.
+Sent by message, a week out, containing the actual word. The second sentence is what turns it from an ambush into a favor. What you cannot leave out is the word compensation itself, because a vague heads-up buys you nothing.
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. A named topic with a named date, nothing asserted yet. Dial up: add the shape of the ask so they can pre-clear it. “I’ll be asking about a move to the top of the band.” Dial down: keep the word compensation and drop the framing. “I’d like to put compensation on Thursday’s agenda.” What you cannot dial down is the word itself, because a vague heads-up buys you nothing.
+Setting 2, Rung 1. Dial up, still Setting 2, with the shape of the ask, so they can pre-clear it: “I’ll be asking about a move to the top of the band.” Dial down, still Setting 2, plainer: keep the word and drop the framing. “I’d like to put compensation on Thursday’s agenda.”
 
 Two. The raise ask, followed by silence “I’d like to move to a hundred and eighteen thousand.
 
@@ -260,35 +260,37 @@ Then nothing. Count to five.
 
 The number is the first thing out of your mouth. There is no preamble, no apology, no “I wanted to see whether there might be room,” and no version of this script that opens by acknowledging how busy they are.
 
+If you mention outside interest, say it once, only if it is true, and only if you would be content with either outcome. If you want a warmer delivery, adjust the warmth and nothing else: never the number, and never the silence. For readers facing a steeper backlash penalty, a communal frame keeps the same number and the same silence and changes only the bridge to it: “To keep leading this scope effectively and keep our deliverables stable, I’m asking for a base adjustment to a hundred and eighteen thousand.”
+
 **CALIBRATION CHECK**
 
-Setting 3, rung 1. Documented pushback, delivered privately, first time of asking. Dial up: name the alternative, once, without threatening. “I want to be straightforward that I’ve started getting approached, and I’d rather solve this here.” Only say that if it is true, per the Code, and only if you would be content with either outcome. Dial down: soften the delivery and change nothing else. “I’ve been thinking about this for a while and I want to put it on the table properly.” The dial-down adjusts the warmth. It never adjusts the number, and it never fills the silence. Communal variant: for readers facing elevated backlash risk, frame the ask around team continuity and organizational impact: “To keep leading this scope effectively and ensure long-term stability across our deliverables, I’m asking for a base adjustment to a hundred and eighteen thousand.” The communal frame adjusts the relational bridge without altering the number or filling the silence.
+Setting 2, Rung 1. Dial up, still Setting 2, with the market named once: “I want to be straightforward that I’ve started getting approached, and I’d rather solve this here.” Dial down, still Setting 2, warmer: “I’ve been thinking about this for a while and I want to put it on the table properly.”
 
 Three. The roadmap extraction “That’s fair, and I’d like to understand the path. What would need to be true for this to happen? And by when? What’s the number at that point?
 
 Could you send me a note confirming that, or I’m happy to write up what we agreed and send it to you?”
 
-Four questions, asked in order, warmly, in the same tone you would use to plan any other piece of work.
+Four questions, asked in order, warmly, in the same tone you would use to plan any other piece of work. If they won’t write it, write it yourself. You still get the written record, and nobody had to agree to produce a document.
 
 **CALIBRATION CHECK**
 
-Setting 3, rung 2. The rung moves because the fourth question puts it in writing, and writing is what rung 2 means. Dial up: attach a checkpoint rather than waiting for the date. “Can we look at this again in six weeks to make sure I’m tracking?” Dial down: drop the request for their note and send your own summary instead. “I’ll send you a short recap so we’re aligned.” You still get the written record, and nobody had to agree to produce a document.
+Setting 2, Rung 1. Dial up, still Setting 2, with a checkpoint: “Can we look at this again in six weeks to make sure I’m tracking?” Dial down, Setting 1: drop the request for their note and send your own summary. “I’ll send you a short recap so we’re aligned.”
 
 Four. The offer-stage hold “That’s genuinely exciting, thank you. I want to give this the attention it deserves rather than answer off the top of my head. When do you need to hear from me?”
 
-Warm, unhurried, and it buys you a day or two without spending a thing. Ask when they need an answer rather than announcing when you will give one.
+Warm, unhurried, and it buys you a day or two without spending a thing. Ask when they need an answer rather than announcing when you will give one. There is no version of this that includes accepting on the call.
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Nothing has been contested. Dial up: name the ask now so their internal conversation can start. “I’m very interested. I do want to talk about the base, and I’ll come back tomorrow with something specific.” Dial down: pure warmth and a timeline. “I’m thrilled. Can I come back to you Thursday?” There is no dial-down that includes accepting on the call.
+Setting 2, Rung 1. Dial up, still Setting 2, with the ask named: “I’m very interested. I do want to talk about the base, and I’ll come back tomorrow with something specific.” Dial down, Setting 1: pure warmth and a timeline. “I’m thrilled. Can I come back to you Thursday?”
 
 Five. The offer negotiation “I’d like to make this work and I’m at ninety-five percent. If we can get the base to a hundred and thirty, I’m ready to sign today.
 
-If the base is fixed, I’d want to look at the signing bonus and the title instead.” The second sentence is the one most people leave out, and it is why negotiations stall. You have named a number and simultaneously handed them a second route to yes, so a recruiter who cannot move the first thing has somewhere to go rather than having to refuse you.
+If the base is fixed, I’d want to look at the signing bonus and the title instead.” The second sentence is the one most people leave out, and it is why negotiations stall. You have named a number and simultaneously handed them a second route to yes, so a recruiter who cannot move the first thing has somewhere to go rather than having to refuse you. If you would rather ask than propose, know that the question is markedly weaker, because a question invites a yes or no and a proposal invites a counter-proposal.
 
 **CALIBRATION CHECK**
 
-Setting 3, rung 1. Dial up: make the close explicit and time-bound. “With that number I’ll accept today and we can stop the other conversations.” Dial down: ask rather than propose. “Is there any flexibility on the base?” Be aware that the dial-down is markedly weaker, because a question invites a yes-or-no and a proposal invites a counter-proposal.
+Setting 2, Rung 1. Dial up, still Setting 2, with a close: “With that number I’ll accept today and we can stop the other conversations.” Dial down, Setting 1: ask rather than propose. “Is there any flexibility on the base?”
 
 Six. The honest competing anchor “I should be straightforward with you. I’m in a final-stage process elsewhere and I expect a number this week. I’d rather be here, and I’d rather not make this decision on the basis of a gap I didn’t try to close.”
 
@@ -296,9 +298,11 @@ Every clause is checkable. Final stage means final stage. Expect a number means 
 
 If you have no process, this script is not available to you, and no version of it is. What is available: “I’ve had approaches I haven’t pursued, and I’d like to not have a reason to.” That is weaker and it is true, and true and weaker beats strong and inventable every time.
 
+The dial has no setting at which you may describe an offer you do not have. That is not a calibration question. It is outside the instrument. And be clear about the price of the true version. Disclosing an outside process signals flight risk, and even if your manager matches, leadership may quietly start succession planning or open a backfill. Never use this script unless you are fully prepared to take the outside job.
+
 **CALIBRATION CHECK**
 
-Setting 3, rung 1. Dial up: name the figure once you actually hold it. “The other offer is at a hundred and thirty-five. I’d take a hundred and thirty here.” Dial down: signal the market without the process. “I’m aware of what this role pays elsewhere and I’d rather solve it here.” The dial has no setting at which you may describe an offer you do not have. That is not a calibration question. It is outside the instrument. Risk warning: disclosing an outside process or competing offer inevitably signals flight risk. Even if your manager matches, leadership may quietly initiate succession planning or open a backfill. Never deploy this script unless you are fully prepared to take the outside job, strictly obeying the rule that you must be content with either answer before speaking.
+Setting 5, Rung 1. Dial up, still Setting 5, with the figure, once you actually hold it: “The other offer is at a hundred and thirty-five. I’d take a hundred and thirty here.” Dial down, Setting 2: signal the market without the process. “I’m aware of what this role pays elsewhere, and I’d rather solve it here.”
 
 ## Section 12.7: Calibration Check and Failure Modes
 
@@ -334,7 +338,7 @@ Sarah has a confirmation email, a date in March, a figure attached to it, and a 
 
 What she has is that the conversation happened. Four years of rewriting a sentence into something that could be answered without anybody having to say no, and this time she said the number and then said nothing, and the silence lasted about four seconds and nothing bad happened to her at all.
 
-That last clause is the same one that ended Chapter 2. It meant something different there.
+That last clause is the same one from Chapter 2. It meant something different there.
 
 The rest of the distance is not a money problem, and Marcus has already said so. Some part of what you are worth is set by what you are paid, and the rest is set by what level the organization believes you operate at, which is a different conversation with a different calendar and a committee you will never meet in a room you will never enter.
 

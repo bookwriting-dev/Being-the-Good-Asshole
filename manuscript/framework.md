@@ -72,7 +72,7 @@ The producer guide tells the narrator to read checks in this form, so every chec
 
 All 68 checks were extracted and compared with §2–§4. The checks below change; all others stay as they are.
 
-**Status:** relabels and the spoken format are applied for Chapters 3–7 (Phase 2a). Chapters 8–14 follow in Phase 2b.
+**Status:** relabels and the spoken format are applied for Chapters 3–7 (Phase 2a) and Chapters 8–14 (Phase 2b). Phase 2b also resolved ranges the table above did not list: Ch8 Three (S2, R1); Ch9 Three (S4, R1), Six (S5, R4, held in reserve); Ch10 Four (S2, R1); Ch11 Four (S1 → S2, an ask); Ch14 Three (S2, R1, no rise to S3), Five (R2 → R1, non-dispute). Ch12 Six is labelled S5 as recommended; it changes if Dustin decides offer leverage leaves Setting 5.
 
 | Ch | Script | Current | Proposed | Why |
 |---|---|---|---|---|
