@@ -15,7 +15,7 @@ Year labels: **Y0** is the year before the book opens, **Y1** is the main story 
 | **Nadia** | Peer of Sarah's on a sibling team | Model of the calibrated employee; ally | Keeps a running four-line note of what she declined and why. Canonical line below. |
 | **Marcus** | Sarah's manager for two years | Manager | Decent and overloaded: four workstreams, an open headcount req, and an inherited migration. Has kids and writes email at 11 pm. Fought for Sarah's title change in calibration in **November Y0 and lost**, and told her so. |
 | **The VP** | Runs the Thursday staff meeting (nine people) and owns the migration | Skip-level | Never named. Economical register. Reads a weekly shared status document. |
-| **Ryan** | Leads an adjacent team | Takes the reporting workstream (Ch3); claims Sarah's rebuild (Ch8) | Pre-cleared the takeover with Priya. |
+| **Ryan** | Leads an adjacent team | Takes the reporting workstream (Ch3); claims Sarah's rebuild (Ch8), repeats it in writing, corrected after Sarah escalates to Marcus (Ch8) | Pre-cleared the takeover with Priya. |
 | **Priya** | Senior analytics and pricing lead; owns the pricing model end to end | Named in Ryan's post (Ch3) and as a redirect owner (Ch5) | Same person in both places. |
 | **Owen** | Revenue Operations | Ten-minute favor (Ch5) | — |
 | **Derek** | Client Success | Meridian renewal; four visits in five days (Ch7) | Told his manager Sarah was helping. |
@@ -47,8 +47,9 @@ Year labels: **Y0** is the year before the book opens, **Y1** is the main story 
 | Y1, July | Ch6 | "Two weeks in early July" (as written) and the autopsy in mid-to-late July. |
 | Y1, early August | Ch7 | Derek. **[FIX] Ch7.8:** Sarah protects "the Q4 forecast", not the Q3 forecast, which shipped in the spring. |
 | Y1, early September | Ch7.8 | The second autopsy only. |
-| Y1, mid-September (Thursday) | Ch8 | "Five weeks after Derek", **mid-Q3**. **[FIX]:** "early in Q3" becomes "late in Q3". |
-| Y1, late September | Ch9 | Elena, "still the same Q3" (as written). The queue settles with CDO in early October. |
+| Y1, mid-September (Thursday) | Ch8 | "Five weeks after Derek", **mid-Q3**. **[FIX]:** "early in Q3" becomes "late in Q3". Private warning the following Monday. |
+| Y1, late September | Ch8 (D4) | Eight days after the warning, Ryan's Q3 renewal-risk summary to the VP's list captions the regional model "rebuilt by the reporting team". That Thursday (last week of Q3) Sarah escalates to Marcus with the version history, her confirmation email and page two. Marcus sends a correction to the VP's list. Cost: Marcus annoyed ("loop me in before it goes out"); Ryan stops copying her on reporting drafts. |
+| Y1, last days of September | Ch9 | Elena call is the Monday after the escalation, "in the last days of Q3". The queue settles with CDO in early October. |
 | Y1, October | Ch10 | The proposal stalls with Marcus (four reads over several weeks). The status-document sentences start in **September** (**[FIX] Ch11:** "starting in October" becomes "starting in September"). Skip-level mid-October; steering agenda set. |
 | Y1, late November | Ch11 | Review: "Reliable." / "Dependable under pressure." About six weeks after the steering decision. |
 | Y1, December | Ch12 | Raise ask. The cycle closed in October; budget-no with a level-no inside it; $112k promised for March. Scope written into her role description in January. |
