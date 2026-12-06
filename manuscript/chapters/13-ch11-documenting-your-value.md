@@ -42,7 +42,7 @@ So the fix is not a better manager, and not a better self-assessment written on 
 
 ## Section 11.2: The Brag Document
 
-**[EXERCISE] THE BRAG DOCUMENT**
+**Exercise: The Brag Document**
 
 One document. Fifteen minutes, once a week, and Friday is the obvious slot only because the week is still legible on a Friday and is entirely gone by Monday. Four questions per entry, and the crudeness is deliberate:
 
@@ -55,8 +55,6 @@ Your review. The version of Sarah with a running document walks into that Novemb
 Your promotion case. Chapter 13 is going to ask you to map your work against an actual rubric, line by line, with evidence attached to each line. That exercise takes an afternoon if the file exists and cannot honestly be done at all if it doesn’t, because the parts you’d need are the parts memory drops first: the dates, the durations, the numbers, and the things that went right quietly.
 
 Your resume and your exit. Chapter 14’s argument is that leverage comes from having verified options, and options start with being able to describe what you have done to somebody who has never watched you do it. A resume assembled from memory in the week after a bad conversation is a worse resume, written under worse conditions, than one assembled from a document that has been accumulating for two years.
-
-Fifteen minutes on a Friday, paid three times: your review, your promotion, and your exit.
 
 That is the actual argument for the weeks when nothing is happening, and those weeks are most of them.
 
@@ -198,7 +196,7 @@ Week of [date].
 
 Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who benefited: [named person or team]. Declined or absorbed: [what, why, and what it cost]. Each line is either specific or blank. A blank line is honest and takes no time. A line saying various ongoing work is worse, because in November it will read as busy and nothing more. It is Setting 1 on Rung 1, a private act with nobody on the other end, and the thin entry made every week beats the complete one made twice a year.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, still Setting 1, fuller: every claim carries a link, and every number its source and range. Keep this version in the six months before a promotion cycle. Dial down, still Setting 1: two lines, shipped and declined, on a week with no fifteen minutes to spare.
 
@@ -208,7 +206,7 @@ Q4 forecast build. One number: exceptions queue rework is down from about three 
 
 Sent on a schedule, with no preamble asking whether it is useful and no apology for the length. If it goes to the skip-level too, it goes to both at once and openly, because a version your manager discovers later is a very different document from one he was copied on. It is a named, visible claim, so Setting 2, and it escalates nothing, so Rung 1. Whatever the cadence, keep the number.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3: the same five bullets, with the blocked line naming what the block has cost so far in hours or dates, which turns an update into a documented request. Dial down, still Setting 2, lighter: manager only, three bullets instead of five, every six weeks instead of monthly.
 
@@ -218,7 +216,7 @@ Three. The review prep memo. Sent a week before the review, unrequested.
 
 The last clause does real work. This is not a demand about how you are assessed. It is source material for somebody who would otherwise write about you from memory, and framing it that way is both accurate and the reason it gets used. As written it is Setting 2. It becomes Setting 3 only when you send it into a cycle you already know will be contested, or after a review that erased a year of your work.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the ask: add the rating, scope, or title you are making the case for at the end. That is Chapter 13’s territory. Dial down, Setting 1: three items instead of four, no declined-work section and no ask, sent as a note in the calendar invite.
 
@@ -228,7 +226,7 @@ This is the lowest-friction script in the chapter and the one most readers will 
 
 Say why you are asking. The honesty is not a courtesy, it is what keeps the move inside the Code, and a request that hides its purpose is one you would not want described back to the person accurately.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask a specific person by message and offer to draft the line for them to correct, as long as they are genuinely free to rewrite it. Dial down, Setting 1: skip the ask and log their reaction with a date and a name. “Ops lead said in the Thursday sync that the reconciliation step is gone.”
 

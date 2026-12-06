@@ -141,7 +141,6 @@ No research citations. The composite disclosure for Sarah, Scott, Nadia and the 
 
 ---
 
-## Still to add to the PDF companion (Phase 5)
-- Exercise worksheets: the Yes Audit, the Energy Ledger, the Quarterly Recalibration, the calendar autopsy, the Friday entry.
-- The full script library, grouped by chapter, with each Calibration Check.
-- The framework summary card (the five settings, three questions, four rungs and five Code rules).
+## PDF companion
+
+Built in Phase 5: `production/companion.md` holds the framework card, the eight worksheets and the full script library with every Calibration Check. These notes form its final section.

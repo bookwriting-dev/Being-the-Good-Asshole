@@ -74,7 +74,7 @@ The Monday alignment call with no traceable owner, the one from the top of this 
 
 This is Setting 2, Rung 1.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the pattern attached: “This is the third standing meeting I’ve stepped back from this year, all for the same reason.” Dial down, still Setting 2, lighter: offer a lighter cadence rather than leaving outright. “I’ll join monthly instead of weekly and read the notes in between.”
 
@@ -82,7 +82,7 @@ The charter does real work here. “Marcus and I scoped my quarter around three 
 
 Four. The pre-decline, which is what a focus block actually is. Named on the calendar as the deliverable rather than as heads-down time, so it reads as work rather than as an absence. Q3 model on the calendar beats focus on the calendar, every time, because one of those is legible from outside and the other one is a closed door. This is a decline sent before the invitation exists, which is a different order of operations from the first three moves and is why it belongs at the end of the list rather than at the start. You are not responding to a request. You are pre-empting one, and the entire move rests on whether the label you chose tells a passing colleague what you are protecting or simply that you are unavailable to them, which reads as the same thing Scott does for free.
 
-The condition on all four moves, and it is not optional. Protected time only reads as scarcity if something visibly ships out of it. Without output it reads as unavailability, and there is a live example of exactly that sitting in this book already. Scott. “Unavailable,” one word, no apology attached, has been on the page since the first chapter, and this is the only chapter where it is actually on topic. So price it properly.
+The condition on all four moves, and it is not optional. Protected time only reads as scarcity if something visibly ships out of it. Without output it reads as unavailability, and there is a live example of exactly that sitting in this book already. Scott. “Unavailable,” one word, no apology attached, has been in this book since the first chapter, and this is the only chapter where it is actually on topic. So price it properly.
 
 The honest reading is that the word works. It costs him nothing. Nobody has ever escalated it. He has more uninterrupted time than anyone else in the building, and in five years not one person has challenged him on it.
 
@@ -132,7 +132,7 @@ The ally protocol, arranged in advance with Nadia. “I’d like to hear the res
 
 Prepare one sentence before the meeting starts rather than waiting for a natural gap that may not arrive. And make the entry a flat declarative rather than a question, because a question hands the floor straight back to whoever is willing to take it.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 4: name the pattern to the room. “That’s the second time this meeting someone’s been talked over. Let’s hear the rest of it.” Dial down, Setting 1: wait for the natural pause and reclaim the point without naming anything. “Going back to the point before that.”
 
@@ -144,13 +144,13 @@ One. The single decline. For an invitation that falls in the learn category, whe
 
 “I don’t think I’m needed for this one. I’ll read the notes and flag anything from my side by end of day, and add me back if that changes.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: add the pattern and an ask. “I don’t think I’m needed for this one, and it’s the third of these this month. Worth checking who actually needs to be in the room.” Dial down, still Setting 1: offer to skim live rather than read after the fact. “I’ll keep it open in the background and jump in if my name comes up.”
 
 Two. The pre-decline, the focus block. For the calendar hold that has to survive somebody trying to book over it. “That’s blocked for the Q3 model, due Friday. Free after 2:00 if it’s urgent before then.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: decline the interruption outright. “That block is the Q3 model. Can it wait until tomorrow?” Dial down, still Setting 1: offer a shorter slot. “I can give you fifteen minutes at 1:00 if that helps.”
 
@@ -158,7 +158,7 @@ Three. The delegation decline. For the room where somebody more junior would get
 
 “I’m going to send our newest analyst instead. This is exactly the room she needs to be in this quarter.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: say who benefits and why, so it reads as a decision rather than an escape. “I’m sending her deliberately. This is the best exposure she’ll get to that group all year.” Dial down, still Setting 1: attend once more while she gets oriented. “I’ll join this once alongside her, then she takes it from here.”
 
@@ -168,7 +168,7 @@ Four. The recurring-meeting exit. For the standing series you have sat in for a 
 
 Setting 2, Rung 1.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, in writing: confirm it after the conversation. “Confirming I’m stepping back from the weekly, and I’ll flag anything that needs my input directly.” Dial down, still Setting 2, lighter: reduce the cadence instead of leaving. “I’ll join monthly instead of weekly.”
 
@@ -176,7 +176,7 @@ Five. The async conversion. For the recurring meeting that has become an informa
 
 “Let’s try this async for two weeks. I’ll write the first summary and circulate it before we’d normally meet.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, in public: propose it to the group rather than the owner alone, so it becomes a shared decision rather than a private favor. Dial down, still Setting 2, lighter: offer to co-write the first summary rather than own it outright.
 
@@ -188,7 +188,7 @@ Round two, on the second offense, calm and with the count attached: “Second ti
 
 Neither opens with an apology, a just, or a question mark. Say both out loud at speaking speed before you need them. If either one takes longer than three seconds to say, it is too long.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, rising to Setting 2 by round two, Rung 1. Dial up, Setting 4: on the third offense, name it and take it outside the meeting. “This is the third time today. Let’s talk after.” Dial down, Setting 2 only: let the first offense go and answer only the second. “Second time. Let me finish.”
 

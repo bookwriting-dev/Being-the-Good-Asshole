@@ -70,8 +70,6 @@ Underminers frequently win a direct confrontation for one specific, exploitable 
 
 Daniel Ames and Abbie Wazlawek documented something they called strategic umbrage: a performance of being wounded, deployed deliberately rather than felt, that gets the other side to back down. Chapter 3 taught you never to renegotiate against a facial expression. This chapter asks you to apply the same discipline to something harder to sit through: a person calmly disagreeing with your account of events while looking entirely unbothered.
 
-Your heat is the only evidence they need.
-
 Raise your voice, get visibly frustrated, repeat yourself faster and louder, and you have handed the other person something to react to that has nothing to do with whether Monday happened. The confrontation becomes about your tone, and tone is the one thing in it that is provably yours. The structure that avoids this is Chapter 8’s private warning: evidence first, one pattern, two or three artifacts, one specific ask, delivered flat and rehearsed.
 
 Sarah asks Elena for fifteen minutes and brings the only two artifacts she has: the calendar entry for Monday’s call and Elena’s one-line chat from a minute after it ended. Neither is a note. Neither needed her to have been careful, which is the point of a record that does not depend on remembering to keep one. She has practiced the sentence twice, out loud, alone, because a sentence this flat is harder to deliver live than it looks. “On Monday you told me CDO would own the exceptions queue going forward. Friday you told the sync the opposite. I want to understand what changed.”
@@ -112,7 +110,7 @@ Six scripts, each followed by its Calibration Check in the fixed order. No multi
 
 One. The standard recap. For every consequential exchange, sent the same way regardless of who it goes to. “Following up on our call. My understanding is that CDO will take ownership of the exceptions queue starting this week. Reply if I’ve got anything wrong here.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, Rung 3: copy a third party if the topic is likely to matter beyond the two of you. Dial down, Setting 1: drop the request to confirm and simply state the understanding.
 
@@ -120,7 +118,7 @@ Two. The contradicted-agreement response, live. For the moment someone states th
 
 “That’s not what I understood from our call Monday. Let’s confirm offline and make sure the room has the right version.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the detail: state the specific fact that contradicts the claim, if you have it and it will not derail the meeting. Dial down, Setting 1: let the moment pass in the room and raise it privately afterward.
 
@@ -128,7 +126,7 @@ Three. The receipts conversation. For the private confrontation once the pattern
 
 “On Monday you told me CDO would own the exceptions queue going forward. Friday you told the sync the opposite. I want to understand what changed.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 4, Rung 1. Dial up, still Setting 4: bring the artifacts themselves rather than describing them from memory. Dial down, Setting 2: ask it as a genuine question about what changed, leaving room for a reason you have not heard yet.
 
@@ -136,7 +134,7 @@ Four. The tone-attack and memory-attack answer. For “that’s not how I rememb
 
 “That’s alright, I’ve still got your message from right after the call if it helps. Either way, let’s write down what we’re doing from here so we’re both working from the same page.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3, Rung 2: send the written version straight after the conversation, however it went. Dial down, still Setting 2: skip the offer of evidence and go straight to agreeing a written path forward.
 
@@ -144,7 +142,7 @@ Five. The upward recap. For confirming a decision with your own manager, in writ
 
 “Confirming from our one-on-one: I’ll own the client rollout and hold off on the audit until next quarter. Let me know if I’ve got that backward.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2: send it the same day, if the topic could be remembered differently later. Dial down, Setting 1: fold it into a regular update rather than sending it on its own.
 
@@ -152,7 +150,7 @@ Six. The HR-ready summary. Held in reserve, structure only, for the case that re
 
 Pattern: one sentence stating what has recurred and over what period. Evidence: dated entries from the decision log, each with the artifact it refers to. Prior attempts to resolve: what was raised, when, and with what result. Specific ask: the outcome you are requesting, stated as an action rather than as a punishment.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 5, Rung 4, held in reserve. Dial up, still Setting 5: cross-reference every dated entry to an artifact that exists independently of your account, such as an email, a document, or a calendar invite. Dial down, Setting 3: keep the summary as a private record rather than filing it, until the pattern justifies moving past Rung 2.
 

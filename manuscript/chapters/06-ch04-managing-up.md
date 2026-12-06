@@ -72,7 +72,7 @@ Does anyone see it? No. Doorway at 9:10.
 
 Two yeses, private venue. Setting 2, delivered quietly, which is what the trade-off is. Expect to be underwhelmed. Chapter 3 talked about confrontation and scorched earth, and this chapter runs almost entirely at the bottom of the dial. That is the finding. The moves that change your working life are cheap and unremarkable, you can do all of them before lunch, and nobody does them because they don’t feel like enough.
 
-**WHEN IT’S NONE OF THE THREE**
+**Sidebar: When It’s None of the Three**
 
 Some managers are not overcommitted. Some of them are taking credit, or setting you up, or asking for things they know you cannot deliver so that the record shows you failing.
 
@@ -142,7 +142,7 @@ There is no choice in it. There is no recommendation in it. It opens with but, w
 
 The tell you can check yourself against: a trade-off ends in a question your manager can answer. A complaint ends in a fact he has to respond to. If your last sentence is not a question, you have not made the move.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3: the same trade put in writing afterward, which is the capacity email in the scripts. Dial down, Setting 1: skip the commitments and ask only the question. “Happy to take it. Does it go ahead of the forecast?”
 
@@ -196,7 +196,7 @@ The same sentence is worth ten times more on Monday than it is three weeks late,
 
 That is the entire argument for the discomfort. You are not choosing between an awkward conversation and no awkward conversation. You are choosing between a cheap one now and an expensive one later, on a schedule you will not control.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3, Rung 2: make the counter-offer by email instead of in the room, once a date has already slipped. Dial down, Setting 1: accept the date and send one line naming the risk. “Taking the twelfth. Flagging that it’s tight against the forecast. I’ll tell you Thursday if it’s holding.”
 
@@ -252,7 +252,7 @@ Some jobs really are on call. Some weeks really are on fire. If you are in an in
 
 A reader who applies the latency program during an outage will damage themselves and blame the framework, and the framework will deserve it.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, delivered by behavior, Rung 1. Dial up, Setting 2: the performance-framed conversation in Script Five, once the behavior has been noticed. Dial down, still Setting 1: keep the latency and add one line of cover in your next one-to-one. “I’ve been picking up evening stuff first thing in the morning. Shout if anything ever needs same-night and I’ll jump.”
 
@@ -264,7 +264,7 @@ One. The in-the-moment deflection. “Can’t give that the attention it needs t
 
 For the ask that lands while you are mid-task. Two sentences, ends in a question, and note that it does not refuse anything.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: ask for the order. “That’s the third one this week. Can we do a quick pass on the order?” Dial down, still Setting 1: drop the question. “Can’t get to it today. I’ll pick it up Thursday.”
 
@@ -272,7 +272,7 @@ Two. The trade-off. “Happy to take it. Right now I’ve got the migration clea
 
 The chapter’s core move. Accept, two commitments with dates, the collision, the recommendation, the question.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3: send it as a message rather than saying it, so the trade exists in writing. Dial down, Setting 1: the question alone. “Happy to take it. Does it go ahead of the forecast?”
 
@@ -280,7 +280,7 @@ Three. The deadline reset. “I want to give you a real date rather than a hopef
 
 Scope or time. Your manager picks.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3: put it in writing and attach the record. “For reference, the last two of these ran five and six weeks.” Dial down, Setting 1: take the date and set a tripwire. “Taking the twelfth. I’ll tell you Thursday if it’s holding.”
 
@@ -292,7 +292,7 @@ It feels like building a case. It is not one. Read the message again and notice 
 
 Both of those are true at once. The second one does not contaminate the first. And if you ever find yourself copying a third person on it, you have climbed a rung, which should never be your reflex.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 3, Rung 2. Dial up, Setting 3, Rung 3: copy the person downstream of the deliverable that moves. Dial down, Setting 2: say it at the end of your next one-to-one instead of writing it.
 
@@ -300,7 +300,7 @@ Five. The after-hours conversation. “One thing I wanted to flag. I’ve been p
 
 Performance framing, describes behavior already in place, and hands back a mechanism. If the evening messages keep coming after this conversation, that is a pattern, and it goes in your one-to-one notes.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up: none. Nothing firmer belongs at Rung 1. Dial down, Setting 1: skip the conversation and let the timestamps do the work.
 

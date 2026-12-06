@@ -18,8 +18,6 @@ Every tool this book has given her assumes the other side can be moved, if you f
 
 This chapter is for the case where all of that has been tried, correctly, and the board did not move. A method that only ever produces the answer you wanted was never a method.
 
-Every script in this book assumes the other side can be moved. This chapter is for the case where you have proved it cannot.
-
 ## Section 14.2: The Unwinnable Board
 
 There are exactly five signals worth trusting here, and every one of them has already happened somewhere earlier in this book. This chapter did not invent them. It is the first one collecting them into a single question.
@@ -166,8 +164,6 @@ Mark Granovetter’s classic argument is that the job information that moves you
 
 The VP agrees to be a reference before Sarah has even finished asking. She has watched a year of Sarah’s line in the shared status document, spoken for her once in a room Sarah was not in, and argued nothing on Sarah’s behalf that she did not already believe. That is the relationship map’s final return, and it required nothing invented to arrive.
 
-Your last two weeks are the first paragraph of every reference check you will ever have.
-
 ## Section 14.6: Scripts
 
 Six scripts, each with a Calibration Check. State the principle behind all six once, here, because it explains why this is the quietest set of scripts in the book despite covering its highest-stakes conversations.
@@ -176,7 +172,7 @@ The dial measures force applied to a counterpart, not the stakes of the conversa
 
 One. The market-check outreach For the recruiter email you finally answer, or the coffee you schedule with someone you have not talked to in a year, said with no intention of moving anywhere. “Thanks for reaching out. I’m not actively looking. I’d be open to a conversation if the timing is ever right, though. What does the role involve?”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up: none. This is the floor of the dial and stays there by design. Dial down, still Setting 1: decline politely and ask to be kept in mind. “Not the right time for me. I’d appreciate staying on your radar for anything similar down the line.”
 
@@ -184,7 +180,7 @@ Two. The resignation For the conversation itself, once the decision is actually 
 
 “I wanted to let you know directly that I’ve decided to leave. My last day will be [date]. I want to make the transition as clean as possible, and I already have some thoughts on the handover if it’s useful to talk through now.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, more generous: offer a longer notice period, if the relationship and the work merit it. “I can stay through [longer date] if that helps with the transition.” Dial down, Setting 1: if pressed for a reason, decline to open the case. “I’d rather keep this simple. It’s a personal decision and I’ve made it.”
 
@@ -192,7 +188,7 @@ Three. The counter-offer decline For the moment right after they name a number, 
 
 “I appreciate the offer, genuinely. I’ve thought about it, and I’ve decided to move forward with my plan. I’m looking forward to making the transition smooth.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, repeated: if pushed again, restate once, flatly, with nothing new added. “I understand, and my answer is the same. I’d like to focus on the handover now.” Dial down, still Setting 2, warmer: if the counter was a real effort, thank them for it before declining. “I can see you put real thought into this, and I mean it when I say thank you. My decision is still to leave.”
 
@@ -200,7 +196,7 @@ Four. The counter-offer acceptance, with eyes open For the narrow case, named in
 
 “I’d like to accept the new terms, and I want to get everything we’ve discussed in writing before I consider this settled: the [scope, title, reporting line] changes specifically, not only the number.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a deadline: “I’d like this in writing by [date], since I’m making my decision based on it.” Dial down, Setting 1: accept verbally first and follow up in writing the same day. “This sounds right to me. I’ll follow up by email today so we both have it in writing.”
 
@@ -208,13 +204,13 @@ Five. The exit interview posture For the room that asks you a genuinely open que
 
 “I want to be straightforward and specific rather than general. The main factor was [the level question / the criteria met and overridden], and everything I’m describing is already documented and was raised at the time.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the documents: name the specific dates and records rather than describing them. “This is dated from April, and here’s the confirmation email from November.” Dial down, Setting 1: keep it to the minimum, if you do not trust the interview to stay confidential. “I’d rather keep this brief. I’ve already said what I need to say to the people who needed to hear it.”
 
 Six. The reference-preserving goodbye For whoever you actually want in your corner five years from now, said on your way out the door rather than saved for a message you never quite get around to sending. “It’s meant a lot working with you these past six years. I hope we stay in touch, and please don’t hesitate to reach out if there’s ever anything I can do.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up: none. This is the last script in the book, and it should be the warmest thing in it. Dial down, still Setting 1: keep it to one sentence. “Thank you for everything. I hope our paths cross again.”
 
@@ -258,9 +254,9 @@ There was a woman in Chapter 1 who kept a four-line note of what she had decline
 
 Not feared. Not a beloved doormat. Respected, which was always the actual goal this book had, stated plainly for the first time at the end rather than at the start. Her yes means something. Her no is priced. Her file is unanswerable. Her exits, now proven once, are open.
 
-**[EXERCISE] THE RECOUNT**
+**Exercise: The Recount**
 
-Go back to the margin where you wrote a number, at the end of Chapter 1. Open your sent mail, your chat history, your calendar, the same last fourteen days you used the first time, and count the same way. Reflexive yeses, the ones that dissolve on contact with the question what did this buy me.
+Go back to the number you wrote down at the end of Chapter 1. Open your sent mail, your chat history, your calendar, the same last fourteen days you used the first time, and count the same way. Reflexive yeses, the ones that dissolve on contact with the question what did this buy me.
 
 This chapter is not going to tell you what number you should get, because there is no number that proves the book worked. A good outcome here is not zero. Some of what you count should still be a yes, the strategic kind, the ones that build something you actually want, and a reader who counts zero reflexive yeses either read this book with unusual discipline or is not counting honestly. If your number came down, you have spent fourteen chapters becoming harder to overcharge for your own agreeableness, and the number is the evidence. If your number did not move much, that is not a failure either. It is information, the same kind this chapter has been asking you to collect the entire time, and the honest next step is the same one Chapter 1 gave you at the start: pick one script from this book you have been avoiding, and run it, this week, before you count again.
 

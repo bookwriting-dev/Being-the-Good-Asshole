@@ -86,7 +86,7 @@ That is less satisfying than a villain. It is also much better news, because you
 
 The arithmetic nobody does
 
-**[CORPORATE TRANSLATION] CAN YOU JUST TAKE A QUICK LOOK AT THIS?**
+**Corporate Translation: “Can you just take a quick look at this?”**
 
 Translation: I would like you to do this, and I have priced it at zero, so that declining makes you the person making a fuss about ten minutes.
 
@@ -154,7 +154,7 @@ The value is that your manager wrote half of it. The sentence you say out loud i
 
 Notice what that does. The requester cannot argue without going to Marcus, which nobody does for a ten-minute favor. And if the thing matters enough that they do, it should have gone to Marcus in the first place. Either way you were not the obstacle. It is the previous chapter’s move, relocated: a peer has no decision to hand back, so you hand it to the person who does, and the charter makes that sound like process rather than a brush-off.
 
-**[EXERCISE] DRIFT**
+**Exercise: Drift**
 
 Once a quarter, put the paragraph next to your actual calendar for the last three months.
 
@@ -230,7 +230,7 @@ For a great many people, being the person who helps is the job.
 
 Operations. IT. HR. Executive assistants. Anyone in a support function, anyone in their first two years, anyone whose review form contains the word partnership. If that is you, “that’s not my lane” is a resignation letter with extra steps. Two things remain true. The volume is real and it is eating you. And being routed to is still a property of your position, not a fact about your worth. The redirect is the wrong tool for a job defined by receiving requests. Terms are the right one, and they are next.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: ask about ownership on the way through. “That’s the third of these this month. Who owns them now?” Dial down, still Setting 1: redirect and offer one thing. “That’s Priya’s. Happy to sanity-check whatever she sends back.”
 
@@ -264,7 +264,7 @@ Favors become trades, and a trade is the only transaction here where the favor d
 
 Be honest about where this works. Sideways, with people at your level who have their own version of the problem, it works well and builds something. Upward it lands badly and reads as a negotiation you were not invited to open. Save it for peers.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, in writing: confirm the terms afterward. “Confirming: thirty minutes Thursday on the draft, and the full analysis stays with your team.” Dial down, Setting 1: accept the whole thing and attach a date. “Yes, and I’ll get to it Friday.”
 
@@ -306,7 +306,7 @@ Six, in the order you will need them, most frequent first. Every one is written 
 
 One. The frictionless decline. “Can’t take that on right now. Try Priya, she owns the pricing model end to end.” Two clauses. No reason given, because a reason can be argued with and you do not owe one. Name a person or a channel or it does not work.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: add the ownership question. “Can’t take that on. Try Priya. That’s the third one of these this month. Is the ownership still with us?” Dial down, still Setting 1: add one small thing. “Can’t take it on this week. Try Priya, and send me what she comes back with if it looks off.”
 
@@ -314,7 +314,7 @@ Two. Teach, do not do. “Here’s the doc that covers this end to end. If you�
 
 The most valuable line in the chapter. It ends by offering time, so nobody can characterize it as a refusal, and the offer is almost never taken up, because the document usually works.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: send the document to the whole group, so the answer becomes the stated route rather than a private favor. Dial down, still Setting 1: send the document and offer to walk them through it once.
 
@@ -322,7 +322,7 @@ Three. The conditional yes. “I can’t do the full analysis. I can give you th
 
 Ends in a question, like everything in Chapter 4 did, and for the same reason. The question makes the other person the one who decides.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a price: “Thirty minutes Thursday, if you can take the reconciliation off me this week.” Dial down, Setting 1: drop the limit and keep the date. “Yes, Friday.”
 
@@ -332,7 +332,7 @@ For the fourth or fifth request from the same source, once the frictionless vers
 
 The last clause is the important one and it is the one to watch. It converts a personal decision into a policy, and a policy cannot be taken personally. It is also one adjustment away from becoming an apology. Say it flatly. If it comes out sounding like reassurance, cut it and let the first sentence stand alone.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, in public: say it in the team channel rather than in a private message, so it is a stated policy rather than a rumor. Dial down, still Setting 2, but temporary: “Through end of quarter, these need to go through the channel.”
 
@@ -348,7 +348,7 @@ Name a date. A handback without a date is a complaint, it will be received as on
 
 Bring the transition plan with you, because the transition plan is the entire difference between a handback and a walkout. You are giving back work three teams rely on. Doing that carelessly damages people who did nothing wrong. The Code’s third rule is minimum force and it governs how you leave work as much as how you refuse it.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3, Rung 2: if the first conversation produced agreement and no action, send the written version with the date in it. Dial down, still Setting 2: hand back half. “I’d like to keep owning the structure and hand off the weekly updates.”
 
@@ -356,7 +356,7 @@ Six. The scope conversation. “Over the last two quarters I’ve picked up the 
 
 For your manager, in a one-to-one, once, when the volume has become structural. Ends in a question. Offers both outcomes rather than demanding one. Contains no adjectives about how you feel and three numbers about how the week goes, because Chapter 4 established which of those moves a conversation.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3: follow it with a written summary, dates included. That is Chapter 4’s capacity email pointed at scope instead of a deadline. Dial down, still Setting 2: raise it as a question rather than a position. “Can we look at whether the tracker should sit with me?”
 

@@ -54,10 +54,10 @@ Nobody sends a memo. There is no moment where someone takes you aside and explai
 
 Here is the loop you’re in:
 
-1. The request. Someone asks for a favor, a stretch, a last-minute reshuffle.
-2. The reflexive yes. You agree before you have evaluated anything, because agreeing makes the discomfort stop.
-3. The path of least resistance. Your colleagues and your management learn, without ever discussing it, that work routed to you does not come back with friction. Every organization is a routing algorithm. You have become the lowest-cost node.
-4. Devaluation. Your yes is now guaranteed. Guaranteed things are free. Free things get consumed.
+Step one, the request. Someone asks for a favor, a stretch, a last-minute reshuffle.
+Step two, the reflexive yes. You agree before you have evaluated anything, because agreeing makes the discomfort stop.
+Step three, the path of least resistance. Your colleagues and your management learn, without ever discussing it, that work routed to you does not come back with friction. Every organization is a routing algorithm. You have become the lowest-cost node.
+Step four, devaluation. Your yes is now guaranteed. Guaranteed things are free. Free things get consumed.
 
 The cruelty of step three is that nobody decides it. There is no meeting where four people agree to hand you the overflow. It emerges, the way water finds a channel, out of a hundred separate people each making an individually reasonable choice about who to ask. Which is also why there is nobody to be angry at, and while the company will not fix it for you, you are the one who has to reset the pricing.
 
@@ -69,13 +69,11 @@ Read that literally. You have a finite quantity of attention, judgment, and hour
 
 The language your employer uses for this is beautiful, and worth learning to hear properly.
 
-**[CORPORATE TRANSLATION] WE’RE LOOKING FOR A TEAM PLAYER WHO**
-
-**CAN WEAR A LOT OF HATS.**
+**Corporate Translation: “We’re looking for a team player who can wear a lot of hats.”**
 
 Translation: we have three roles and one budget, and we need someone agreeable enough to do all of them without a title change.
 
-**THE TAX IS NOT DISTRIBUTED EVENLY**
+**Sidebar: The Tax Is Not Distributed Evenly**
 
 It would be dishonest to run this argument without saying the obvious thing. The penalty for pushing back does not fall equally on everyone.
 
@@ -113,7 +111,7 @@ The question those rooms actually ask is what happens if this person leaves. “
 
 There is a compliment that signals this has already happened to you, and it is worth learning to hear correctly.
 
-**[CORPORATE TRANSLATION] HONESTLY, YOU’RE THE GLUE AROUND HERE.**
+**Corporate Translation: “Honestly, you’re the glue around here.”**
 
 Translation: we have identified you as structural, and we will be pricing you accordingly.
 
@@ -121,9 +119,9 @@ Executors get more execution. Call it inventory management.
 
 Line item four: the trust paradox. Here is the part that runs against instinct. Researchers Silvia Bellezza, Neeru Paharia and Anat Keinan found that visible busyness reads as high status. The mechanism they identified is the useful part: busyness signals status because it implies the person is scarce and in demand. Scarcity is what gets read. The effort barely registers. Their study is about people who signal busyness. Let me draw the inference they didn’t, because it’s the one that should worry you: if scarcity is the signal, what exactly are you signaling? If you reply in ninety seconds at eleven at night, every night, you are broadcasting availability at a volume no genuinely busy person could sustain. You are advertising that you are unlimited. Nothing unlimited carries a price. Here’s the bill.
 
-Line item What it costs you The burnout tax The hours you’d have spent on work with your name on it Invisible labor Work consumed on delivery, gone by review The executor typecast One title. Possibly two.
+Line one, the burnout tax: the hours you would have spent on work with your name on it. Line two, invisible labor: work consumed on delivery and gone by review time. Line three, the executor typecast: one title, possibly two. Line four, the trust paradox: availability read as abundance, and abundance is cheap. Total due: seventy-eight thousand dollars a year, and compounding.
 
-The trust paradox Availability read as abundance, and abundance is cheap Total due Seventy-eight thousand dollars a year, and compounding Note that the invoice doesn’t balance in any single currency, which is precisely why it never gets audited. Hours, a title, and a number are not addable, so nobody adds them.
+The invoice doesn’t balance in any single currency, which is precisely why it never gets audited. Hours, a title, and a number are not addable, so nobody adds them.
 
 But that last figure is simple arithmetic. It’s Scott’s salary minus Sarah’s at year five, on a gap that did not exist at year zero. As a composite model, it illustrates how cumulative career drift compounds: raises are calculated as percentages of a number set by the last negotiation, and neither of them is going to have a different conversation next year than they had this one.
 
@@ -225,7 +223,7 @@ What this book won’t do.
 
 It won’t teach you to lie, manipulate, sabotage a colleague, or aim any of this downward at someone with less power than you. Read that as strategy. Cruelty leaves evidence, converts temporary opponents into permanent enemies, and gets you removed the moment the org chart shifts. Aggression works only while it stays legible as reasonable to the people watching. The guardrails are the reason the method works.
 
-**[EXERCISE] THE YES AUDIT**
+**Exercise: The Yes Audit**
 
 Open your sent mail, your Slack or Teams history, and your calendar for the last fourteen days. Find the last ten times you said yes to a favor, an invitation, or a piece of work that wasn’t yours.
 
@@ -243,4 +241,4 @@ If you picked up this book, you will probably land at seven or higher.
 
 Treat that number as a diagnostic baseline rather than a moral verdict. It is a snapshot of the price you have been setting without noticing, on the only asset you own that doesn’t scale.
 
-Write it in the margin. In Chapter 14 you’ll count again.
+Write it down somewhere you will find it again. In Chapter 14 you’ll count again.

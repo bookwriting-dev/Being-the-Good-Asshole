@@ -36,7 +36,7 @@ Chapter 1 gave you a number: seventy-eight thousand dollars a year, and compound
 
 One thing before we go further, because this chapter is about to spend a lot of time inside your own head, and that framing has a failure mode.
 
-**THE SMALLER HALF OF THE PROBLEM**
+**Sidebar: The Smaller Half of the Problem**
 
 Benjamin Artz, Amanda Goodall and Andrew Oswald ran the first proper test of the idea that women earn less because they don’t ask. They used matched employer-employee data on roughly forty-six hundred workers across eight hundred Australian workplaces, and they found that women ask for raises exactly as often as men do. They just get them less. Men who asked succeeded twenty percent of the time; women who asked, sixteen. Same behavior, different outcome, and Goodall’s own summary of it was one word: discrimination.
 
@@ -126,11 +126,11 @@ You can allocate it deliberately. Not everything deserves the same latency: some
 
 Or you can allocate it first-come-first-served. Call that what it is: an abdication wearing generosity’s clothes. First-come-first-served means your most valuable asset goes to whoever is most comfortable interrupting you, every time, forever. It’s an allocation policy that selects for boldness and ignores urgency, importance, and consequence entirely.
 
-**[CORPORATE TRANSLATION] MY DOOR IS ALWAYS OPEN.**
+**Corporate Translation: “My door is always open.”**
 
 Translation: I have outsourced my calendar to whoever is boldest, and I have never once checked what it went for.
 
-**[CORPORATE TRANSLATION] JUST GRAB ME ANY TIME, I’M EASY.**
+**Corporate Translation: “Just grab me any time, I’m easy.”**
 
 Translation: my attention has no reserve price. And then the asymmetry you’ve been feeling for years. The people who protect their time are described as focused. You are afraid of being described as difficult. Same behavior, different narration, and as Chapter 1’s sidebar established, whose behavior gets which narration is distributed along lines that have nothing to do with the behavior.
 
@@ -150,19 +150,13 @@ Both people are generous. Both have good character. The difference is which ques
 
 So you need to move the decision somewhere slower. Start by finding out where your week actually goes.
 
-**[EXERCISE] THE ENERGY LEDGER**
+**Exercise: The Energy Ledger**
 
 Take one real week. Use last week, since a typical week is a fiction and the fictional version is always flattering. Go through your calendar and your sent messages and list what you actually spent time on. Twenty items, give or take. Paper or a notes app; you’ll want to be able to move things around.
 
 Then sort every item on two axes. Was it visible, meaning did anyone who matters to your trajectory see it? And did it advance your goals or someone else’s?
 
-That gives you four quadrants:
-
-### Advances your goals Advances someone else’s
-
-### Visible The Portfolio The Showroom
-
-### Invisible The Investment The Donation
+That gives you four quadrants. Visible work that advances your own goals is the Portfolio. Visible work that advances someone else’s is the Showroom. Invisible work that advances your goals is the Investment. And invisible work that advances someone else’s is the Donation.
 
 The Portfolio is the only quadrant that compounds. Visible work in service of your own trajectory, the thing you’ll point at in eighteen months. Most people have less here than they expect, and it’s rarely more than three or four items. The Showroom is work where you’re visibly excellent on someone else’s behalf. Reputation is real and this is where a lot of it gets built, so the quadrant earns its keep. Just be clear about whose case is being made. You are furnishing a room you don’t own.
 

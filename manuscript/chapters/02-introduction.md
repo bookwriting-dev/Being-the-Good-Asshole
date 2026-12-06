@@ -40,11 +40,11 @@ Part 1 changes how you see the problem, reframing it from a character flaw to fi
 
 Most chapters from Chapter 4 onward close with scripts: exact sentences you can say or write with almost no editing, each one paired with a short calibration note telling you when to turn the dial up and when to turn it down. Use them as written the first few times. They were built to survive real pushback, not to sound good on the page.
 
-**[EXERCISE] HOW TO READ IT**
+**How to Use This Book**
 
 Front to back is the intended order, since each part assumes you have the one before it. If you opened this book because something specific is already on fire, three chapters cover the situations people usually reach for it to solve. Turn to Chapter 4 if a manager’s requests have stopped fitting inside your actual job. Turn to Chapter 8 if credit for your own work keeps landing on somebody else. Turn to Chapter 12 if it has been longer than you would like to admit since you last asked for a raise. Read the chapter you need first if you must, then go back for the rest, because the scripts do less work on their own than they do underneath the framework that is supposed to hold them up.
 
-Keep a pen nearby. This book asks you to write things down more than once, starting near the end of Chapter 1, and it asks you to come back to what you wrote later. Treat it as a document you mark up rather than a story you read through once. A book like this one is worth a second pass after the first, months later, once a few of the scripts have actually been said out loud in a real room and not just rehearsed on the page. What you underline the second time will not be what you underlined the first.
+Keep a pen nearby. This book asks you to write things down more than once, starting near the end of Chapter 1, and it asks you to come back to what you wrote later. Treat it as a document you mark up rather than a story you read through once. A book like this one is worth a second pass after the first, months later, once a few of the scripts have actually been said out loud in a real room and not just rehearsed on the page. What stays with you the second time will not be what stayed with you the first.
 
 ### A Word Before You Start
 
@@ -62,6 +62,6 @@ What you do with the willingness this book is trying to hand back to you is your
 
 One more thing about the people you are about to meet. Sarah, Scott, Nadia and everyone around them are composites, built from patterns observed across many workplaces rather than from any one person or company. Their salaries are illustrative. The research is real, and the notes tell you where to find it.
 
-Turn the page. Sarah is up first.
+Sarah is up first.
 
-D.J. Kearney
+D. J. Kearney
