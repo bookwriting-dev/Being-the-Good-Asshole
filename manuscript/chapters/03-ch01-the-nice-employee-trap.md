@@ -22,13 +22,15 @@ Scott is not fixing anything tonight. Scott is on a rooftop somewhere with a sec
 
 Five years on, Scott is a Director making a hundred and eighty thousand dollars. Sarah is a Senior Analyst making a hundred and two.
 
+Sarah and Scott are composites, and their numbers are illustrative. You have still met them both.
+
 Here’s where you reach for the comfortable explanation, so let’s get it out of the way. Scott is a snake. Scott plays politics. Scott manages up, takes credit, golfs with the right people.
 
 Some of that is true. None of it is the reason.
 
 The reason is that over five years, Scott said no about forty times. Eight a year. Less than one a month. When a request landed at 4:45 on a Friday, he saw it Monday at 9:15. When a meeting had nothing in it for him he declined with a single word, “Unavailable,” no apology attached, and in five years not one person has challenged him on it.
 
-Forty noes. That’s the whole trick. There is no second part.
+Forty noes. That’s most of the trick, and the rest of it is smaller than you think.
 
 Sarah had precisely the same forty opportunities. At every one of them she was the better employee, which is what makes this a story about a system. Two people are simply where you can see it. Nothing Scott did required a skill Sarah lacks. It required a second and a half she has never once won.
 
@@ -79,9 +81,9 @@ It would be dishonest to run this argument without saying the obvious thing. The
 
 Decades of research, most of it traceable to Laurie Rudman and Julie Phelan at Rutgers, documents what most women in corporate environments already know from experience. Assertive, agentic behavior triggers a backlash effect: women who behave exactly as assertive men do are judged just as competent, and less likable and less hireable for it. The same boundary that makes a man “focused” makes a woman “difficult.” The penalty is real, it is measurable, and it is not in your head.
 
-And gender is only the most extensively documented axis. Intersecting research on race, accent, sexuality, and junior seniority shows similar or compounding backlash penalties for standing on boundaries.
+And gender is only the most extensively documented axis. Smaller and less settled bodies of research look at race, accent, sexuality, and seniority. Their findings are mixed, and some studies point to penalties that compound. If you sit on more than one of those axes, assume your range is narrower until your own experience tells you otherwise.
 
-Look closely at what that research actually finds, though, because the detail matters. The punishment attaches to perceived status violation, to how far a behavior reads as overstepping. Assertiveness on its own is what escapes it. That makes this a dosage problem, and dosage is controllable.
+Look closely at what that research actually finds, though, because the detail matters. The punishment attaches most strongly to perceived status violation, to how far a behavior reads as overstepping or dominating. Plain assertiveness, delivered without that dominance signal, draws much less of it. That makes this partly a dosage problem, and dosage is something you can control.
 
 So the safe range of force is narrower for some readers than others. Narrower is not zero. And the price of staying at zero is the entire rest of this chapter.
 
@@ -93,9 +95,9 @@ If you still think of your agreeableness as a harmless quirk of temperament, let
 
 Line item one: burnout. There is a gap between what you can actually do and what you have agreed to do, and it does not stay the same size. It compounds, because every yes borrows capacity from a future week that has already been spent.
 
-Gallup’s global workplace research consistently finds managers reporting higher rates of daily stress and burnout than individual contributors, the people with the least ability to refuse work from above or below. McKinsey and LeanIn, in their 2021 Women in the Workplace research, put the burnout split at forty-two percent for women against thirty-two for men.
+Gallup’s workplace research has repeatedly found managers reporting more daily stress and burnout than the individual contributors they manage. Managers sit in the middle, taking demands from above and below, with little room to refuse either. McKinsey and LeanIn, in their 2021 Women in the Workplace research, put the burnout split at forty-two percent for women against thirty-five for men.
 
-Notice that the highest rate belongs to the group with the least room to decline. Hours have very little to do with it. What drives the number is how much of your week is claimed by people you can’t refuse.
+Notice the pattern in both sets of numbers. The highest rates belong to the groups with the least room to decline, and the rest of this chapter shows why women so often have less of it. Hours have very little to do with it. What drives the number is how much of your week is claimed by people you can’t refuse.
 
 Here’s the part that keeps it invisible: almost nobody’s manager knows. Managers mostly do care. The obstacle is that reporting exhaustion is itself a boundary, a way of saying this is more than I can carry, and the person most likely to be exhausted is the person least able to say that sentence out loud. The condition suppresses its own symptom. Which brings us to line item two.
 
@@ -125,7 +127,7 @@ The trust paradox Availability read as abundance, and abundance is cheap Total d
 
 But that last figure is simple arithmetic. It’s Scott’s salary minus Sarah’s at year five, on a gap that did not exist at year zero. As a composite model, it illustrates how cumulative career drift compounds: raises are calculated as percentages of a number set by the last negotiation, and neither of them is going to have a different conversation next year than they had this one.
 
-Sarah is the better employee. She has been outperforming Scott for five consecutive years. She is being outearned by seventy-eight thousand dollars, and the entire difference traces back to a decision she makes for about a second and a half at a time.
+Sarah is the better employee. She has been outperforming Scott for five consecutive years. She is being outearned by seventy-eight thousand dollars, and in this model most of that difference traces back to a decision she makes for about a second and a half at a time.
 
 ## Section 1.4: The Asshole Premium
 
@@ -237,7 +239,7 @@ The difference is testable. A strategic yes survives the question what did this 
 
 Count the reflexive ones.
 
-Most people land at seven or higher.
+If you picked up this book, you will probably land at seven or higher.
 
 Treat that number as a diagnostic baseline rather than a moral verdict. It is a snapshot of the price you have been setting without noticing, on the only asset you own that doesn’t scale.
 

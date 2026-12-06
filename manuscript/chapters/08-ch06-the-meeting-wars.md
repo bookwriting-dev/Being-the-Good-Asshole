@@ -12,7 +12,7 @@ Most of the answers are none. A few of the answers are that she does not know, a
 
 Call this the calendar autopsy, because it needs a name and this is the only one it is getting. You will run it exactly twice in this book. Once now, and once in thirty days, and then never again. It is not a system, it is not a habit, and turning it into either one would cost you more time than it saves. It is a single hard look at where the hours actually went, taken once at the start of a change and once after the change has had a chance to hold or fail.
 
-It has been about a month since the Tuesday with Owen and the spreadsheet. The trade she made in that chapter held. The eleven cross-team asks stopped arriving, the tracker got handed off, and for two weeks in early July her week looked the way the arithmetic promised it would.
+It has been about a month since the Tuesday with Owen and the spreadsheet. The trade she made in that chapter held. The eleven cross-team asks stopped arriving, the tracker became hers on purpose instead of by accident, and for two weeks in early July her week looked the way the arithmetic promised it would.
 
 Then it filled back in. Not with favors this time. With invitations.
 
@@ -72,11 +72,11 @@ Three. Recurring-meeting divestment. Leaving a standing meeting you have sat in 
 
 The Monday alignment call with no traceable owner, the one from the top of this chapter, is the obvious candidate for most readers. Naming the exit as an audit rather than as a verdict is what keeps it from reading as a judgment on the meeting itself, or on the person who has been running it for a year without anyone asking whether it still earns its slot.
 
-This is Setting 2, rung 1, and Chapter 3 told you three chapters ago that you would see a decline described that way. This is it.
+This is Setting 2, Rung 1, and Chapter 3 told you three chapters ago that you would see a decline described that way. This is it.
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: name the pattern in the audit itself. “This is the third standing meeting I’ve stepped back from this year, all for the same reason.” Dial down: offer to attend on a lighter cadence rather than leaving outright. “I’ll join monthly instead of weekly and read the notes in between.”
+Setting 2, Rung 1. Dial up, still Setting 2, with the pattern attached: “This is the third standing meeting I’ve stepped back from this year, all for the same reason.” Dial down, still Setting 2, lighter: offer a lighter cadence rather than leaving outright. “I’ll join monthly instead of weekly and read the notes in between.”
 
 The charter does real work here. “Marcus and I scoped my quarter around three things, and this isn’t one of them” is a stronger sentence against a recurring invite than it was against anything in the previous chapter, because a meeting owner has no counterargument that is not itself a scope argument. He can argue that the meeting matters. He cannot argue that it is yours to attend.
 
@@ -116,7 +116,7 @@ In a meaningful share of organizations, attendance is genuinely scored, and runn
 
 Everything so far has been fought on a calendar, alone, in advance. What is left is fought in a room, in front of witnesses, in real time. Different skill. Same underlying question, which is whether your presence is legible, this time to the people sitting across the table from you instead of to whoever reads your calendar later. Three kinds of interrupter, and only two of them belong to this chapter. The enthusiast interrupts out of energy, not calculation, and you can usually hear it coming, because the excitement rises in his voice before the words do. Harmless, frequent, correctable with a raised hand and half a sentence.
 
-The steamroller does it to everybody, has never once been told, and would be embarrassed to hear the count out loud. The tell is that the interruption does not change with who is speaking. He does it to the VP exactly as he does it to the newest hire on the team, which is what marks it as habit rather than as targeting. Setting 2 to 3. The first move is private.
+The steamroller does it to everybody, has never once been told, and would be embarrassed to hear the count out loud. The tell is that the interruption does not change with who is speaking. He does it to the VP exactly as he does it to the newest hire on the team, which is what marks it as habit rather than as targeting. The first move is a private word that tells him the count. Because it names a pattern, that is Setting 4 by definition, but on Rung 1, to someone who will be embarrassed rather than defensive, it is about as cheap as Setting 4 ever gets.
 
 The strategic talker-over is a different animal, and this chapter refuses him rather than pretending to solve him. Somebody who cuts you off because your point threatens his is running a different play, and nothing here will touch it. He belongs to Part 3. Refusing a case out loud has worked for this book before, and it works again here.
 
@@ -138,7 +138,7 @@ Prepare one sentence before the meeting starts rather than waiting for a natural
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: name it to the room rather than just to the interrupter. “That’s the second time this meeting someone’s been talked over. Let’s hear the rest of it.” Dial down: wait for the natural pause and reclaim it without naming anything. “Going back to the point before that.”
+Setting 2, Rung 1. Dial up, Setting 4: name the pattern to the room. “That’s the second time this meeting someone’s been talked over. Let’s hear the rest of it.” Dial down, Setting 1: wait for the natural pause and reclaim the point without naming anything. “Going back to the point before that.”
 
 ## Section 6.6: Scripts
 
@@ -150,13 +150,13 @@ One. The single decline. For an invitation that falls in the learn category, whe
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: add the pattern. “I don’t think I’m needed for this one, and it’s the third of these this month. Worth checking who actually needs to be in the room.” Dial down: offer to skim live rather than read after the fact. “I’ll keep it open in the background and jump in if my name comes up.”
+Setting 1, Rung 1. Dial up, Setting 2: add the pattern and an ask. “I don’t think I’m needed for this one, and it’s the third of these this month. Worth checking who actually needs to be in the room.” Dial down, still Setting 1: offer to skim live rather than read after the fact. “I’ll keep it open in the background and jump in if my name comes up.”
 
 Two. The pre-decline, the focus block. For the calendar hold that has to survive somebody trying to book over it. “That’s blocked for the Q3 model, due Friday. Free after 2:00 if it’s urgent before then.”
 
 **CALIBRATION CHECK**
 
-Setting 1 to 2, rung 1. Dial up: decline the interruption outright. “That block is the Q3 model. Can it wait until tomorrow?” Dial down: offer a shortened version of the block. “I can give you fifteen minutes at 1:00 if that helps.”
+Setting 1, Rung 1. Dial up, Setting 2: decline the interruption outright. “That block is the Q3 model. Can it wait until tomorrow?” Dial down, still Setting 1: offer a shorter slot. “I can give you fifteen minutes at 1:00 if that helps.”
 
 Three. The delegation decline. For the room where somebody more junior would get more out of the seat than you would, and where your presence is currently the only reason nobody has thought to ask that question.
 
@@ -164,17 +164,17 @@ Three. The delegation decline. For the room where somebody more junior would get
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: say who benefits and why, so it reads as a decision rather than an escape. “I’m sending her deliberately, this is the best exposure she’ll get to that group all year.” Dial down: attend once more while she gets oriented. “I’ll join this once alongside her, then she takes it from here.”
+Setting 1, Rung 1. Dial up, Setting 2: say who benefits and why, so it reads as a decision rather than an escape. “I’m sending her deliberately. This is the best exposure she’ll get to that group all year.” Dial down, still Setting 1: attend once more while she gets oriented. “I’ll join this once alongside her, then she takes it from here.”
 
 Four. The recurring-meeting exit. For the standing series you have sat in for a year out of habit rather than out of any decision anyone can point to.
 
 “I’ve gone through my recurring meetings this quarter and this is one I don’t think I need weekly anymore. I’ll watch the notes and jump back in for anything that touches my scope.”
 
-Setting 2, rung 1, and the promise made three chapters ago is now paid.
+Setting 2, Rung 1, and the promise made three chapters ago is now paid.
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: put it in writing after the conversation. “Confirming I’m stepping back from the weekly, and I’ll flag anything that needs my input directly.” Dial down: reduce the cadence instead of leaving. “I’ll join monthly instead of weekly.”
+Setting 2, Rung 1. Dial up, still Setting 2, in writing: confirm it after the conversation. “Confirming I’m stepping back from the weekly, and I’ll flag anything that needs my input directly.” Dial down, still Setting 2, lighter: reduce the cadence instead of leaving. “I’ll join monthly instead of weekly.”
 
 Five. The async conversion. For the recurring meeting that has become an information relay rather than a decision, said to the person who owns it.
 
@@ -182,7 +182,7 @@ Five. The async conversion. For the recurring meeting that has become an informa
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: propose it to the group rather than the owner alone, so it becomes a shared decision rather than a private favor. Dial down: offer to co-write the first summary rather than own it outright.
+Setting 2, Rung 1. Dial up, still Setting 2, in public: propose it to the group rather than the owner alone, so it becomes a shared decision rather than a private favor. Dial down, still Setting 2, lighter: offer to co-write the first summary rather than own it outright.
 
 Six. The interrupter, two rounds. For the steamroller, live, in the room, where you have about three seconds and a raised pulse and neither one is an excuse for a weak line.
 
@@ -194,7 +194,7 @@ Neither opens with an apology, a just, or a question mark. Say both out loud at 
 
 **CALIBRATION CHECK**
 
-Setting 1 rising to Setting 2 or 3, rung 1. Dial up: on the third offense, take it outside the meeting. “This is the third time today. Let’s talk after.” Dial down: let the first offense go and only name the second. “Second time interrupting me on this, let me finish.”
+Setting 1, rising to Setting 2 by round two, Rung 1. Dial up, Setting 4: on the third offense, name it and take it outside the meeting. “This is the third time today. Let’s talk after.” Dial down, Setting 2 only: let the first offense go and answer only the second. “Second time. Let me finish.”
 
 ## Section 6.7: Calibration Check and Failure Modes
 
