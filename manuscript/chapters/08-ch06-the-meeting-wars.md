@@ -8,11 +8,11 @@ Chapter promise: You’ll reclaim hours a week and hold the floor when you do sh
 
 Wednesday, 7:52 in the morning, and Sarah is at her desk forty minutes before her first meeting, which turns out to be the only true blank stretch she can find anywhere in the week ahead. She has exported the calendar. Four weeks of it, every block, and she is going down the list asking one question of each entry: what decision did my presence change?
 
-Most of the answers are none. A few of the answers are that she does not know, and that is its own finding.
+Most of the answers are “none.” A few of the answers are that she does not know, and that is its own finding.
 
 Call this the calendar autopsy, because it needs a name and this is the only one it is getting. You will run it exactly twice in this book. Once now, and once in thirty days, and then never again. It is not a system, it is not a habit, and turning it into either one would cost you more time than it saves. It is a single hard look at where the hours actually went, taken once at the start of a change and once after the change has had a chance to hold or fail.
 
-It has been about a month since the Tuesday with Owen and the spreadsheet. The trade she made in that chapter held. The eleven cross-team asks stopped arriving, the tracker became hers on purpose instead of by accident, and for two weeks in early July her week looked the way the arithmetic promised it would.
+It has been about a month since the Tuesday with Owen and the spreadsheet. The changes she made after that held. The eleven cross-team asks stopped arriving, the tracker became hers on purpose instead of by accident, and for two weeks in early July her week looked the way the arithmetic promised it would.
 
 Then it filled back in. Not with favors this time. With invitations.
 
@@ -22,19 +22,25 @@ Her real week now runs to about fourteen hours of meetings, against roughly seve
 
 This chapter is not a guide to declining a meeting, which you already know how to do. The decline itself is cheap. What is expensive is what it says about you when there is nobody in the room to argue with and no cost you can see land. You find out what it signaled later, from someone else, in a conversation you were not in.
 
-She declined nothing, this whole month. Not once. Every hour of the fourteen arrived as an accepted invitation, and accepting an invitation does not feel like refusing anything. It feels like being informed. Nobody stood at her desk. Nobody asked her a question she could have answered wrong. The calendar simply had a slot, and then it had her name in the slot, and she cannot now locate the moment any of it became a decision, because there wasn’t one.
+She declined nothing all month. Not once. Every hour of the fourteen arrived as an accepted invitation, and accepting an invitation does not feel like refusing anything. It feels like being informed. Nobody stood at her desk. Nobody asked her a question she could have answered wrong. The calendar simply had a slot, and then it had her name in the slot, and she cannot now locate the moment any of it became a decision, because there wasn’t one.
 
 ## Section 6.2: Why Your Calendar Fills
 
 Your private theory is that you are unusually sensitive to meetings and that everyone else in the building finds them fine. That theory is wrong, and the people who called your meetings agree with you.
 
-Leslie Perlow, Constance Noonan Hadley and Eunice Eun surveyed a group of senior managers, more than a hundred and eighty of them, across a range of industries. Sixty-five percent said meetings kept them from finishing their own work. Seventy-one percent called their meetings unproductive and inefficient. Sixty-four percent said meetings came at the expense of deep thinking, and sixty-two percent said meetings missed the chance to actually bring a team closer together. This was a survey of the people doing the inviting, not the people being invited, and it still came back that way. Start with the incentive, because the incentive explains everything downstream of it. Calling a meeting costs the caller almost nothing: a title, a list of names, a send button. Attending it costs each invitee an hour at minimum, plus the twenty minutes on either side that it takes to reload whatever they were doing before the invite landed. Any system priced that unevenly oversupplies the cheap side of the transaction. The caller is optimizing correctly for the price they can see. They are simply not the one paying it.
+Leslie Perlow, Constance Noonan Hadley, and Eunice Eun surveyed a group of senior managers, more than a hundred and eighty of them, across a range of industries. Sixty-five percent said meetings kept them from finishing their own work. Seventy-one percent called their meetings unproductive and inefficient. Sixty-four percent said meetings came at the expense of deep thinking, and sixty-two percent said meetings missed the chance to actually bring a team closer together. This was a survey of the people doing the inviting, not the people being invited, and it still came back that way.
+
+Start with the incentive, because the incentive explains everything downstream of it. Calling a meeting costs the caller almost nothing: a title, a list of names, a send button. Attending it costs each invitee an hour at minimum, plus the twenty minutes on either side that it takes to reload whatever they were doing before the invite landed. Any system priced that unevenly oversupplies the cheap side of the transaction. The caller is optimizing correctly for the price they can see. They are simply not the one paying it.
 
 So nobody has to be thoughtless for your week to fill. The person who scheduled your Tuesday stand-up is inside the same trap you are, paying a price they cannot see any more clearly than you can see the price you are charging whoever you invite to something of your own.
 
-Then why does nothing get cancelled? Because everyone believes their own meetings are the exception. Steven Rogelberg surveyed more than thirteen hundred employees at a large company and found they rated meetings they personally called as productive at seventy-nine percent, and meetings someone else called at fifty-six. Twenty-three points, running in the same direction every time: your own meeting looks fine from the inside and somebody else’s looks fine from the inside too, and nobody ever tells a meeting owner otherwise, because nobody tells meeting owners anything. This is the same error Chapter 3 found in the line crossing illusion, where people could see their own assertiveness landing softly and had no way to see how it landed on the other person. Same shape, different domain. The owner of your worst recurring meeting is not being stubborn. He has never once received evidence that it is bad.
+Then why does nothing get canceled? Because everyone believes their own meetings are the exception. Steven Rogelberg surveyed more than thirteen hundred employees at a large company and found they rated meetings they personally called as productive at seventy-nine percent, and meetings someone else called at fifty-six. Twenty-three points, running in the same direction every time: your own meeting looks fine from the inside and somebody else’s looks fine from the inside too, and nobody ever tells a meeting owner otherwise, because nobody tells meeting owners anything.
 
-There is a practical consequence hiding inside that finding, and it is worth pulling out on its own. If you have ever privately decided that a particular meeting owner is thick-skinned or careless, that is very likely wrong. He simply occupies the one seat in the room that structurally never receives the feedback everyone else is quietly generating. Nobody walks up to a meeting owner and says the hour was wasted. They complain to each other afterward, in the hallway, in a message thread he is not on, which is exactly the kind of information a room does not surface to the person calling it. Now the flip, and it is the best callback in the book. Chapter 1 cited research on conspicuous busyness, the finding that a visibly busy person reads as high status, because busyness implies the person is scarce and in demand. Chapter 1 also told you flatly that this was an inference the researchers had not drawn themselves, and that the risk cut both ways. Here is where that inference gets spent.
+This is the same blind spot Chapter 3 found with assertiveness, where people had no way to see how their own behavior landed on the other person. Same shape, different domain. The owner of your worst recurring meeting is not being stubborn. He has never once received evidence that it is bad.
+
+There is a practical consequence hiding inside that finding, and it is worth pulling out on its own. If you have ever privately decided that a particular meeting owner is thick-skinned or careless, you are very likely wrong. He simply occupies the one seat in the room that structurally never receives the feedback everyone else is quietly generating. Nobody walks up to a meeting owner and says the hour was wasted. They complain to each other afterward, in the hallway, in a message thread he is not on, which is exactly the kind of information a room does not surface to the person calling it.
+
+Now the flip side, and it calls back to Chapter 1. Chapter 1 cited research on conspicuous busyness, the finding that a visibly busy person reads as high status, because busyness implies the person is scarce and in demand. Chapter 1 also told you flatly that this was an inference the researchers had not drawn themselves, and that the risk cut both ways. Here is where that inference gets spent.
 
 Scarcity is the mechanism. A calendar that anyone in the building can book, with no friction and no gatekeeping, is the opposite of scarce. Fourteen hours of meetings a week is not a signal that you are in demand. It is a signal that you are available, and the difference between those two things is entirely a question of whether access to you is controlled or merely consumed. You have been paying for the wrong half of the equation with your week.
 
@@ -58,7 +64,9 @@ One. The single decline. State that you are not needed, offer something async, l
 
 “I don’t think I’m needed for this one. I’ll read the notes and flag anything from my side by end of day, and add me back if that changes.”
 
-The offer is the entire move. A decline with nothing attached to it is not a decline, it is an absence, and an absence is precisely the thing this chapter exists to keep you from producing. This works because it treats your attendance as a genuine question rather than as a default nobody thought to check. Most invitees never test whether an invitation was load bearing, because testing it feels like an accusation aimed at whoever sent it. It almost never is. Most invitations are defaults: a template that included you once, a series nobody has pruned, a distribution list somebody copied from an older meeting rather than building fresh. Asking the question out loud usually surprises the person who sent it as much as it relieves you.
+The offer is the entire move. A decline with nothing attached to it is not a decline. It is an absence, and an absence is precisely the thing this chapter exists to keep you from producing.
+
+This works because it treats your attendance as a genuine question rather than as a default nobody thought to check. Most invitees never test whether an invitation was load-bearing, because testing it feels like an accusation aimed at whoever sent it. It almost never is. Most invitations are defaults: a template that included you once, a series nobody has pruned, a distribution list somebody copied from an older meeting rather than building fresh. Asking the question out loud usually surprises the person who sent it as much as it relieves you.
 
 Two. The delegation decline. This is the chapter’s instance of the diagnosis telling you to do the thing you were doing wrong. Send someone else, specifically the person for whom the room is genuinely valuable, usually somebody junior who has never sat with that group before.
 
@@ -80,7 +88,9 @@ Setting 2, Rung 1. Dial up, still Setting 2, with the pattern attached: “This 
 
 The charter does real work here. “Marcus and I scoped my quarter around three things, and this isn’t one of them” is a stronger sentence against a recurring invite than it was against anything in the previous chapter, because a meeting owner has no counterargument that is not itself a scope argument. He can argue that the meeting matters. He cannot argue that it is yours to attend.
 
-Four. The pre-decline, which is what a focus block actually is. Named on the calendar as the deliverable rather than as heads-down time, so it reads as work rather than as an absence. Q3 model on the calendar beats focus on the calendar, every time, because one of those is legible from outside and the other one is a closed door. This is a decline sent before the invitation exists, which is a different order of operations from the first three moves and is why it belongs at the end of the list rather than at the start. You are not responding to a request. You are pre-empting one, and the entire move rests on whether the label you chose tells a passing colleague what you are protecting or simply that you are unavailable to them, which reads as the same thing Scott does for free.
+Four. The pre-decline, which is what a focus block actually is. Named on the calendar as the deliverable rather than as heads-down time, so it reads as work rather than as an absence. “Q3 model” on the calendar beats “focus” on the calendar, every time, because one of those is legible from outside and the other one is a closed door.
+
+This is a decline sent before the invitation exists, which is a different order of operations from the first three moves and is why it belongs at the end of the list rather than at the start. You are not responding to a request. You are pre-empting one, and the entire move rests on whether the label you chose tells a passing colleague what you are protecting or simply that you are unavailable to them, which reads as the same thing Scott does for free.
 
 The condition on all four moves, and it is not optional. Protected time only reads as scarcity if something visibly ships out of it. Without output it reads as unavailability, and there is a live example of exactly that sitting in this book already. Scott. “Unavailable,” one word, no apology attached, has been in this book since the first chapter, and this is the only chapter where it is actually on topic. So price it properly.
 
@@ -100,17 +110,21 @@ Volunteer to write the first summary. The person who offers to do the work is no
 
 Volunteering to write the summary, rather than simply proposing that somebody write one, closes off the one objection a meeting owner can raise without sounding defensive, which is that async only works if somebody actually does the work. You have answered that before it gets asked.
 
-The phrase two weeks is doing real work in that sentence too. A permanent proposal asks somebody to defend a change forever, in public, the first time it goes wrong. A two-week pilot only asks them to withhold judgment twice. Almost anybody will grant that much, and by the time the two weeks are up the meeting has usually already stopped being missed, which by then is simply a fact rather than something you have to argue for.
+The phrase “two weeks” is doing real work in that sentence too. A permanent proposal asks somebody to defend a change forever, in public, the first time it goes wrong. A two-week pilot only asks them to withhold judgment twice. Almost anybody will grant that much, and by the time the two weeks are up, nobody is missing the meeting, which is now a fact rather than something you have to argue for.
 
-A reversible proposal gets agreed to by people who would refuse a permanent one, and after two weeks almost nobody bothers to reinstate what was working fine without them in the room.
+A reversible proposal gets agreed to by people who would refuse a permanent one, and after two weeks almost nobody bothers to bring back a meeting nobody missed.
 
 What has to stay synchronous, and this is the section’s credibility, not an afterthought. Real conflict, which a comment thread only lets people avoid saying to each other’s faces. Genuine ambiguity, where nobody yet knows what the actual question is, and a document assumes a question has already been framed. Relationship repair, which a document cannot do at all. And true brainstorms, which are rarer than the calendar suggests and mostly mislabeled status updates wearing a creative hat. A reader who cannot tell these apart will run the async pitch into the ground and become an example of pushing a good tool past where it works, which is a failure mode this chapter comes back to at the end.
 
-One honest note before the exceptions. The pitch works on a meeting, not on a person. It converts a recurring hour into a document, and a document only carries a decision if somebody reads it and acts, which is a real risk the first time you try this and a solved problem by the third, once the summary has developed a reputation for actually saying what happened.
+One honest note to close. The pitch works on a meeting, not on a person. It converts a recurring hour into a document, and a document only carries a decision if somebody reads it and acts, which is a real risk the first time you try this and a solved problem by the third, once the summary has developed a reputation for actually saying what happened.
 
 ## Section 6.5: Holding the Floor
 
-Everything so far has been fought on a calendar, alone, in advance. What is left is fought in a room, in front of witnesses, in real time. Different skill. Same underlying question, which is whether your presence is legible, this time to the people sitting across the table from you instead of to whoever reads your calendar later. Three kinds of interrupter, and only two of them belong to this chapter. The enthusiast interrupts out of energy, not calculation, and you can usually hear it coming, because the excitement rises in his voice before the words do. Harmless, frequent, correctable with a raised hand and half a sentence.
+Everything so far has been fought on a calendar, alone, in advance. What is left is fought in a room, in front of witnesses, in real time. Different skill. Same underlying question, which is whether your presence is legible, this time to the people sitting across the table from you instead of to whoever reads your calendar later.
+
+Three kinds of interrupter, and only two of them belong to this chapter.
+
+The enthusiast interrupts out of energy, not calculation, and you can usually hear it coming, because the excitement rises in his voice before the words do. Harmless, frequent, correctable with a raised hand and half a sentence.
 
 The steamroller does it to everybody, has never once been told, and would be embarrassed to hear the count out loud. The tell is that the interruption does not change with who is speaking. He does it to the VP exactly as he does it to the newest hire on the team, which is what marks it as habit rather than as targeting. The first move is a private word that tells him the count. Because it names a pattern, that is Setting 4 by definition, but on Rung 1, to someone who will be embarrassed rather than defensive, it is about as cheap as Setting 4 ever gets.
 
@@ -120,15 +134,19 @@ The anchor for this section is Tonja Jacobi and Dylan Schweers, who studied who 
 
 Second payload, and it is the one that should unsettle you. Advocates arguing before the Court are forbidden by its own rules from interrupting a justice at all. Male advocates interrupted the female justices anyway. A written rule, in the single most formal speaking environment in American public life, with a published transcript and career consequences for stepping out of line, did not stop it. That is the sentence that kills any hope that being right and being polite is, on its own, a strategy.
 
-Third payload, and this is the one you can actually use. The seniority effect ran largely through the female justices learning, over years on the bench, to drop hyperpoliteness markers from their own speech. Fewer prefaces. Fewer hedges. No excuse me. No may I ask. That is the best script evidence in this entire chapter, because it means the opener most people reach for instinctively is the measurably losing one. “Sorry, can I just jump in?” is an apology, a request for permission, and a rising tone, offered to a person who is already talking. You have just asked an interrupter for permission to interrupt him.
+Third payload, and this is the one you can actually use. The seniority effect ran largely through the female justices learning, over years on the bench, to drop hyperpoliteness markers from their own speech. Fewer prefaces. Fewer hedges. No “excuse me.” No “may I ask.” That is the best script evidence in this entire chapter, because it means the opener most people reach for instinctively is the measurably losing one. “Sorry, can I just jump in?” is an apology, a request for permission, and a rising tone, offered to a person who is already talking. You have just asked an interrupter for permission to interrupt him.
 
 Be clear about what this study is before leaning on it further. Supreme Court oral argument is an extreme, highly formalized setting: nine fixed participants, rigid turn-taking, a public transcript, lifetime tenure, enormous stakes riding on every sentence. This chapter is applying it to a Tuesday stand-up, and nobody has run that study. Take the mechanism and leave the setting where it belongs.
 
-Mechanics, and they are short on purpose because you will need them at speaking speed. Keep talking through the first beat of an interruption rather than stopping and restarting from scratch. Hand up, palm out, at chest height. Name it on the second offense, calm, with a count attached, because a count is a fact and you keep interrupting me is only an adjective.
+Mechanics, and they are short on purpose because you will need them at speaking speed. Keep talking through the first beat of an interruption rather than stopping and restarting from scratch. Hand up, palm out, at chest height. Name it on the second offense, calm, with a count attached, because a count is a fact and “you keep interrupting me” is only an accusation.
 
 None of this feels natural the first time you do it. Talking through the first beat of somebody else’s interruption feels rude for about a week, right up until you notice that the room does not remember it that way. What the room remembers is who kept the thread of the point. What you remember, for a while, is your own discomfort, and the two are not the same measurement.
 
-The ally protocol, arranged in advance with Nadia. “I’d like to hear the rest of Nadia’s point.” It costs the person saying it nothing and costs the interrupter a small, public correction from someone who was not even the one interrupted. This is the book’s first coalition move, and Chapter 10 is built out of exactly this kind of arrangement. Nadia’s note is still four lines this quarter, and a declined meeting does not go in it either. A meeting you did not need to attend was never work you turned down. One paragraph for anyone who does not take the floor at all, because the tools above assume you were already speaking, and some readers are not, and their problem sits upstream of interruption entirely. Say something in the first ten minutes, since the cost of entering a conversation rises with every minute you have stayed silent in it.
+The ally protocol, arranged in advance with Nadia. “I’d like to hear the rest of Nadia’s point.” It costs the person saying it nothing and costs the interrupter a small, public correction from someone who was not even the one interrupted. This is the book’s first coalition move, and Chapter 10 is built out of exactly this kind of arrangement.
+
+Nadia’s note is still four lines this quarter, and a declined meeting does not go in it either. A meeting you did not need to attend was never work you turned down.
+
+One paragraph for anyone who does not take the floor at all, because the tools above assume you were already speaking, and some readers are not, and their problem sits upstream of interruption entirely. Say something in the first ten minutes, since the cost of entering a conversation rises with every minute you have stayed silent in it.
 
 Prepare one sentence before the meeting starts rather than waiting for a natural gap that may not arrive. And make the entry a flat declarative rather than a question, because a question hands the floor straight back to whoever is willing to take it.
 
@@ -138,9 +156,9 @@ Setting 2, Rung 1. Dial up, Setting 4: name the pattern to the room. “That’s
 
 ## Section 6.6: Scripts
 
-Six, most frequent first. The first five are written to be typed into a message box in under thirty seconds by somebody who is slightly nervous about sending it. The last one is written to be said out loud in three seconds by somebody whose pulse is already up, and it reads differently on purpose. It carries two rounds under a single Calibration Check, because it is spoken rather than typed and both rounds have to be judged together. Chapter 7’s broken record technique will inherit this same structure, and it is worth establishing it here on purpose rather than improvising it later.
+Six, most frequent first. The first five are written to be typed into a message box in under thirty seconds by somebody who is slightly nervous about sending it. The last one is written to be said out loud in three seconds by somebody whose pulse is already up, and it reads differently on purpose. It carries two rounds under a single Calibration Check, because it is spoken rather than typed and both rounds have to be judged together. Chapter 7’s broken-record technique will inherit this same structure, and it is worth establishing it here on purpose rather than improvising it later.
 
-One. The single decline. For an invitation that falls in the learn category, where a recording and a summary will get you everything the room would have.
+One. The single decline. For an invitation that falls in the “learn” category, where a recording and a summary will get you everything the room would have.
 
 “I don’t think I’m needed for this one. I’ll read the notes and flag anything from my side by end of day, and add me back if that changes.”
 
@@ -148,7 +166,7 @@ One. The single decline. For an invitation that falls in the learn category, whe
 
 Setting 1, Rung 1. Dial up, Setting 2: add the pattern and an ask. “I don’t think I’m needed for this one, and it’s the third of these this month. Worth checking who actually needs to be in the room.” Dial down, still Setting 1: offer to skim live rather than read after the fact. “I’ll keep it open in the background and jump in if my name comes up.”
 
-Two. The pre-decline, the focus block. For the calendar hold that has to survive somebody trying to book over it. “That’s blocked for the Q3 model, due Friday. Free after 2:00 if it’s urgent before then.”
+Two. The pre-decline, the focus block. For the calendar hold that has to survive somebody trying to book over it. “That’s blocked for the Q3 model, due Friday. If it’s urgent before then, I’m free after 2:00.”
 
 **Calibration Check**
 
@@ -186,7 +204,7 @@ Round one, said while you are being talked over: “Let me finish this, then you
 
 Round two, on the second offense, calm and with the count attached: “Second time. I’ll finish, then it’s yours.”
 
-Neither opens with an apology, a just, or a question mark. Say both out loud at speaking speed before you need them. If either one takes longer than three seconds to say, it is too long.
+Neither opens with an apology, a “just,” or a question mark. Say both out loud at speaking speed before you need them. If either one takes longer than three seconds to say, it is too long.
 
 **Calibration Check**
 
@@ -198,7 +216,7 @@ Setting 1, rising to Setting 2 by round two, Rung 1. Dial up, Setting 4: on the 
 
 Meetings owned by your skip-level or above. The invite is the least interesting thing happening in that room. Sarah still sits in the VP’s Thursday staff meeting, nine people, the same one that handed her the migration cleanup back in Chapter 1. It stays on her calendar this whole chapter, uncontested. Some rooms you do not get to triage your way out of, and knowing which ones is part of the skill.
 
-Your first three months anywhere. The learn category is doing real work you cannot get from a recording, because you do not yet know what to listen for in one.
+Your first three months anywhere. The “learn” category is doing real work you cannot get from a recording, because you do not yet know what to listen for in one.
 
 Cultures where face time is genuinely scored. In a meaningful share of organizations, presence counts as a signal on its own, and running this chapter’s declines at Setting 2 in your fourth month will cost you however cleanly you execute them. You are not locked out of this chapter. The move is not to leave rooms but to make what you say in them count, using the asynchronous alternative to reduce volume elsewhere and the floor-holding tools to make the rooms you do attend legible. Presence can be the strategy. It just has to be chosen rather than defaulted into.
 
@@ -208,11 +226,13 @@ Meetings that exist to diffuse accountability. The tell is that nobody in the ro
 
 The chronic interrupter, after the second public instance. Two is an occurrence. Three is a pattern, and the pattern is what you name.
 
-Standing meetings with no owner. Nobody has audited it in years because nobody is responsible for auditing it. These are the cheapest hours in this entire book to reclaim, and almost nobody tries, because an ownerless meeting feels like nobody’s fault to fix.
+Standing meetings with no owner. Nobody has audited them in years, because nobody is responsible for auditing them. These are the cheapest hours in this entire book to reclaim, and almost nobody tries, because an ownerless meeting feels like nobody’s fault to fix.
 
 ### Failure modes
 
-The ghost decline. “Can’t make this one.” No async offer, no alternative, no door left open. It costs one extra sentence to avoid and it is the entire difference between reading as focused and reading as checked out. The mechanism is identical to Chapter 5’s nameless redirect, so the point does not need repeating at length here. Winning the floor with nothing to say. You interrupt the interrupter, the room turns to you, and you restate the point you already made. This move is worth spending, maybe twice a quarter. Spend it more often than that and you have become the thing you were correcting, using the floor-holding mechanics to claim attention rather than to protect a point that was actually worth finishing.
+The ghost decline. “Can’t make this one.” No async offer, no alternative, no door left open. It costs one extra sentence to avoid and it is the entire difference between reading as focused and reading as checked out. The mechanism is identical to Chapter 5’s nameless redirect, so the point does not need repeating at length here.
+
+Winning the floor with nothing to say. You interrupt the interrupter, the room turns to you, and you restate the point you already made. This move is worth spending, maybe twice a quarter. Spend it more often than that and you have become the thing you were correcting, using the floor-holding mechanics to claim attention rather than to protect a point that was actually worth finishing.
 
 The async crusader. “Can you put your concerns in the doc so we’re all aligned?” Turning every human exchange into a shared document with a comment thread. This is the worst failure mode in the chapter and it earns the most space here, because it is the one you are most likely to commit while genuinely believing you are following the book. A colleague comes to you with something hard, a difficult conversation, a disagreement that needs two people in a room, and you convert it into a doc and tag them in a comment. Code violation, rule three, minimum force required, which governs process aggression exactly as it governs the confrontational kind. You have not been efficient. You have avoided something uncomfortable and made it everyone’s problem, in writing, permanently, where it will be read the same way months later with none of the tone you intended.
 

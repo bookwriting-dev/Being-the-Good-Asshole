@@ -2,7 +2,7 @@
 
 # Chapter 12: The Money Conversations
 
-Chapter promise: You’ll ask for money the way a Good Asshole does. Early, specific, calm, and with alternatives.
+Chapter promise: You’ll ask for money the way a Good Asshole does: early, specific, calm, and with alternatives.
 
 ## Section 12.1: The Number She Never Said Out Loud
 
@@ -10,13 +10,13 @@ Two weeks after the review, a Sunday in December, and Sarah has the spreadsheet 
 
 It is the same spreadsheet. Three tabs, color-coded, built for three departments that still run on it, and for five years it has pointed outward at everybody else’s deadlines. Tonight it is pointed at her, which has happened exactly once before.
 
-That once was in the spring, and she remembers exactly what it produced. Three years of comparable postings, two recruiter emails she never answered, and a number at the bottom of a column: a hundred and eighteen thousand. She wrote a sentence on a legal pad to go with it and rewrote it four times, each version softer. The version she said out loud at 2:00 that afternoon did not contain the word compensation. It asked how the promotion cycle usually works. Her manager answered the question she asked, and nothing bad happened to her at all.
+That once was in the spring, and she remembers exactly what it produced. Three years of comparable postings, two recruiter emails she never answered, and a number at the bottom of a column: a hundred and eighteen thousand. She wrote a sentence on a legal pad to go with it and rewrote it four times, each version softer. The version she said out loud at 2:00 that afternoon did not contain the word “compensation.” It asked how the promotion cycle usually works. Her manager answered the question she asked, and nothing bad happened to her at all.
 
-Tonight she builds a second column, and this is the one she has never built. She puts her salary in the first row. A hundred and two. Then the number she never said, a hundred and eighteen, and the difference between them, and then she does the thing that takes ninety seconds and that almost nobody does, which is drag the formula down.
+Tonight she builds a second column, and this is the one she has never built. She puts her salary in the first row. A hundred and two. Then the number she never said, a hundred and eighteen, and the difference between them, and then she does the thing that takes ninety seconds and that almost nobody does, which is to drag the formula down.
 
 Because the gap does not sit still. Next year’s raise is a percentage of this year’s base, and so is the year after, so sixteen thousand dollars does not stay sixteen thousand. Four years of it are already spent, and the cell at the bottom of the column is what the next ten will cost if she keeps not asking. She looks at it for a while.
 
-Two floors up, in a division she has never worked in, Scott is a Director making a hundred and eighty thousand dollars, seventy-eight thousand a year more than her, and compounding. That figure was on the invoice at the start of this book. The second column shows her that “and compounding” was never a flourish. It was the whole finding.
+Two floors up, in a division she has never worked in, Scott is a Director making a hundred and eighty thousand dollars, seventy-eight thousand a year more than she is, and compounding. That figure was on the invoice at the start of this book. The second column shows her that “and compounding” was never a flourish. It was the whole finding.
 
 This feels like greed. She is paid adequately. Her rent is covered, her manager is decent, and there is something a little grasping about running compound-interest math on your own life. Plenty of people have it worse. The answer is not that you deserve more. It is that you are the only cost in the building nobody reprices.
 
@@ -24,9 +24,9 @@ Your employer reprices everything else once a year as routine: software licenses
 
 Participating has a cost, and pretending otherwise would put this chapter in the same category as the advice that got you here.
 
-The economists Benjamin Artz, Amanda Goodall and Andrew Oswald looked at roughly forty-six hundred workers across eight hundred Australian workplaces and found what Chapter 2 told you: women ask for raises about as often as men. What differs is what happens next. Men who asked succeeded about twenty percent of the time; women, about sixteen. The disparity came from how employers responded, not from how often women asked.
+The economists Benjamin Artz, Amanda Goodall, and Andrew Oswald looked at roughly forty-six hundred workers across eight hundred Australian workplaces and found what Chapter 2 told you: women ask for raises about as often as men. What differs is what happens next. Men who asked succeeded about twenty percent of the time; women, about sixteen. The disparity came from how employers responded, not from how often women asked.
 
-Hannah Riley Bowles, Linda Babcock and Lei Lai ran four experiments that show the machinery underneath. Evaluators judged candidates who either accepted an offer or asked for more, and penalized women more than men for asking. When evaluators watched video, male evaluators penalized the women specifically, and female evaluators penalized everybody who asked. The penalty was not about competence. It was perceived niceness and perceived demandingness, the two dials this whole book is about. And when participants played the candidate, women facing a male evaluator were less willing to negotiate than men, with nervousness accounting for the difference. They had read the room correctly. The reluctance is not a confidence problem to fix with encouragement. It is an accurate response to a real penalty.
+Hannah Riley Bowles, Linda Babcock, and Lei Lai ran four experiments that show the machinery underneath. Evaluators judged candidates who either accepted an offer or asked for more, and penalized women more than men for asking. When evaluators watched video, male evaluators penalized the women specifically, and female evaluators penalized everybody who asked. The penalty was not about competence. It was perceived niceness and perceived demandingness, the two dials this whole book is about. And when participants played the candidate, women facing a male evaluator were less willing to negotiate than men, with nervousness accounting for the difference. They had read the room correctly. The reluctance is not a confidence problem to fix with encouragement. It is an accurate response to a real penalty.
 
 So the answer to “it feels like bragging” in Chapter 11 and “it feels like greed” here is the same. The feeling is calibrated to something real. The response is to change how the ask is delivered, not whether it happens. Calibration narrows the penalty without eliminating it, and asking at a sixteen percent success rate still beats silence at zero, because the one option that reliably costs you money is saying nothing and letting the compounding run.
 
@@ -42,7 +42,7 @@ Here is what everybody above you knows. By the time your review happens, the mon
 
 Compensation budgets get approved one to two quarters before the numbers reach you. Somebody above your manager receives a pool, it gets divided among managers, your manager divides their share, and by the time you are discussing your performance, the allocation was finalized weeks or months ago. Your review is where you are told the outcome, not where it is decided.
 
-So the question is not how do I ask well. It is when does this organization actually decide, and the answer is available. Your manager knows. Someone in finance knows. A colleague who has been there eight years knows. Ask, then work backward: the conversation goes four to eight weeks before that date, so your manager has time to act on it.
+So the question is not “How do I ask well?” It is “When does this organization actually decide?” And the answer is available. Your manager knows. Someone in finance knows. A colleague who has been there eight years knows. Ask, then work backward: the conversation goes four to eight weeks before that date, so your manager has time to act on it.
 
 Sarah is about to get this wrong, and the mistake stays in because it is instructive. It is December. Her company’s cycle closed in October. She is doing everything else in this chapter correctly, roughly two months too late.
 
@@ -52,19 +52,19 @@ The single highest-return ten seconds in this chapter is telling your manager, i
 
 Everyone’s instinct is the opposite. You want surprise, or more honestly you want to say the hard thing only once. So you book a vague thirty minutes and open with the number, and your manager, who did not know this was coming, does the only safe thing: says they will need to look into it. You have spent your one meeting getting a maybe.
 
-Give them the heads-up and they find out what is possible before they have to respond, and walk in already knowing the band, the cycle and what their own boss will say. A manager with warning becomes your advocate. A manager caught cold becomes a gatekeeper, because no is the only answer always available to someone with no information.
+Give them the heads-up and they find out what is possible before they have to respond, and walk in already knowing the band, the cycle, and what their own boss will say. A manager with warning becomes your advocate. A manager caught cold becomes a gatekeeper, because “no” is the only answer always available to someone with no information.
 
-The pre-ask is one sentence, sent a week out, and it has to contain the actual word. “I’d like to talk about my career” gets you a conversation about your career. Say compensation.
+The pre-ask is one sentence, sent a week out, and it has to contain the actual word. “I’d like to talk about my career” gets you a conversation about your career. Say “compensation.”
 
 **Exercise: Building the Number**
 
 Three inputs, and you need all three, because each one answers a different objection.
 
-Market data answers is this a real number. Comparable postings with bands, recruiter conversations, published salary data for your title in your city. This is a few hours of work once a year.
+Market data answers “Is this a real number?” Comparable postings with bands, recruiter conversations, published salary data for your title in your city. This is a few hours of work once a year.
 
-The brag document delta answers what changed. This is what Chapter 11 was for, and it is the input almost nobody has. Not what you have done, which is a career summary. What has changed since your last adjustment, which is a business case. New scope, new outcomes, new dependencies on you that did not exist when the current number was set.
+The brag document delta answers “What changed?” This is what Chapter 11 was for, and it is the input almost nobody has. Not what you have done, which is a career summary. What has changed since your last adjustment, which is a business case. New scope, new outcomes, new dependencies on you that did not exist when the current number was set.
 
-Internal equity answers is this consistent, and it is the input most likely to blow up in your hands. The fatal version names a colleague. The moment you say “Ryan is making more than me,” the conversation is about Ryan, or how you know, and no longer about you. The careful version names the range. “My understanding is the market range for this work runs to about a hundred and thirty. I’m at a hundred and two.” Same argument, still pointed at you.
+Internal equity answers “Is this consistent?” and it is the input most likely to blow up in your hands. The fatal version names a colleague. The moment you say “Ryan is making more than me,” the conversation is about Ryan, or how you know, and no longer about you. The careful version names the range. “My understanding is the market range for this work runs to about a hundred and thirty. I’m at a hundred and two.” Same argument, still pointed at you.
 
 Keep the two kinds of range separate, because the difference is about to matter. What the market pays for the work is one number. What your employer’s band permits at your level is another, usually lower, and the gap between them is not a budget problem.
 
@@ -104,13 +104,13 @@ Hold the rest. If they push, you have it. If they do not, you have not spent it.
 
 Then you stop talking.
 
-This is the hardest part of the chapter. The pause after your own number is the most uncomfortable few seconds of your professional year: the same reflexive-yes spike that opened this book, arriving in the most expensive room you will ever be in. Your nervous system reads the silence as a problem you caused and offers a fix, and the fix is always to make the number smaller. Or whatever you think is fair. I know the timing is difficult. Obviously I’m flexible. Each is a discount you volunteered before anybody asked.
+This is the hardest part of the chapter. The pause after your own number is the most uncomfortable few seconds of your professional year: the same reflexive-yes spike that opened this book, arriving in the most expensive room you will ever be in. Your nervous system reads the silence as a problem you caused and offers a fix, and the fix is always to make the number smaller. “Or whatever you think is fair.” “I know the timing is difficult.” “Obviously I’m flexible.” Each is a discount you volunteered before anybody asked.
 
 You may be thinking that deliberately staying silent to make somebody uncomfortable is a manipulation tactic. It is not what is happening. The silence is not aimed at your manager. It is a refusal to negotiate against yourself, which happens entirely inside your own head. Your manager is under no obligation to fill it. They can think. They can say they need to check. The only person harmed by three seconds of quiet is the person who cannot tolerate it, and that is a trainable skill. Count to five in your head. That is the whole method.
 
 ### On ranges, where the received wisdom is mostly wrong
 
-You have been told never to give a range, because they will hear the bottom of it. That is one third correct, and the details matter enough to get right.
+You have been told never to give a range, because they will hear the bottom of it. That is one-third correct, and the details matter enough to get right.
 
 Daniel Ames and Malia Mason ran five studies on range offers, including live negotiations, and found the answer depends entirely on where the range sits relative to the number you would otherwise have said on its own. Three shapes:
 
@@ -122,7 +122,7 @@ A bracketing range straddles your number: a hundred and fourteen to a hundred an
 
 So the rule is not “never give a range.” The rule is: say the number you would have said on its own, and let the range run upward from there. Never let the bottom of a range sit below the figure you would have named alone, because the bottom is what you have just told them your floor is.
 
-Two limits. The effect has boundaries in width and extremity, so this is not a licence for an enormous range. A hundred and eighteen to a hundred and twenty-four is a range. A hundred and eighteen to two hundred is a joke, and it will be received as one.
+The effect has limits on both width and extremity, so this is not a license for an enormous range. A hundred and eighteen to a hundred and twenty-four is a range. A hundred and eighteen to two hundred is a joke, and it will be received as one.
 
 ### Sarah asks
 
@@ -138,7 +138,7 @@ Say the number. Then stop. The first person to fill the silence is negotiating a
 
 ## Section 12.4: When They Say No
 
-Most people hear no and say thank you. The conversation was going to start about ninety seconds later.
+Most people hear “no” and say “thank you.” The conversation was going to start about ninety seconds later.
 
 ### The four follow-ups
 
@@ -150,7 +150,7 @@ Two. By when? Conditions without a date are a way of saying no politely for as l
 
 Three. What’s the number when it happens? Skipping this is how people end up hitting every condition in March and being offered three percent in April. Get the figure attached to the conditions while the conditions are being set.
 
-Four. Can we put that in writing? The one everybody skips, and the only one that makes the other three survive as evidence through a reorganization, a new manager, or an ordinary human memory. It does not need to be a formal document. It needs to be an email you send afterward saying here is what we agreed, and a reply that says yes.
+Four. Can we put that in writing? The one everybody skips, and the only one that makes the other three survive as evidence through a reorganization, a new manager, or an ordinary human memory. It does not need to be a formal document. It needs to be an email you send afterward saying, “Here is what we agreed,” and a reply that says yes.
 
 Asked warmly, it is not aggressive. It is what you would do after any meeting where two people agreed on a plan, and it is the habit from Chapters 9 and 11 pointed at the conversation where the stakes are highest.
 
@@ -170,19 +170,19 @@ The silent-no. Everything is warm, everything is agreed, nothing is written down
 
 Marcus says the cycle closed in October.
 
-He does not decorate it. The pool was allocated eight weeks ago, he has no mechanism to move base pay before the next cycle, and if he told her otherwise he would be managing her feelings instead of answering her question. She notices that this is the same man who wrote reliable in a box two weeks ago, behaving much better with information in front of him.
+He does not decorate it. The pool was allocated eight weeks ago, he has no mechanism to move base pay before the next cycle, and if he told her otherwise he would be managing her feelings instead of answering her question. She notices that this is the same man who wrote “reliable” in a box two weeks ago, behaving much better with information in front of him.
 
 Translation, and it is worth having the phrase in your pocket: “the timing is tricky this quarter” means you have arrived after the money was assigned. It is the sentence Sarah heard the last time she tried this, and treated as a door closing. It is a calendar fact, and calendar facts have next cycles.
 
 So she runs the four.
 
-What would need to be true. He tells her: the tracker and the exceptions-queue ownership written into her role description rather than living in the gap between two teams, and the handoff proposal actually delivered rather than merely agenda’d. By when. The next cycle closes in March.
+What would need to be true? He tells her: the tracker and the exceptions-queue ownership written into her role description rather than living in the gap between two teams, and the handoff proposal actually delivered rather than merely put on an agenda. By when? The next cycle closes in March.
 
-What’s the number. This is the one she nearly does not ask, and the answer is more useful than the number. The band for her level tops out at a hundred and twelve. He can take her to the top of it in March and he will. The remaining six thousand does not exist at her level at any budget, because it sits on the other side of a line the compensation structure draws.
+What’s the number? This is the one she nearly does not ask, and the answer is more useful than the number. The band for her level tops out at a hundred and twelve. He can take her to the top of it in March and he will. The remaining six thousand does not exist at her level at any budget, because it sits on the other side of a line the compensation structure draws.
 
 There it is: a budget-no on the outside with a level-no inside it, and the second is the real answer. The market pays about a hundred and thirty for the work she does. Her employer permits a hundred and twelve for what she is called. She has spent four years asking the compensation system for something only the job architecture can give, and she has found that out in December rather than next November.
 
-Can we put it in writing. He says send me what we just said and I’ll confirm it. She sends it within the hour, short and dated, he confirms it that evening, and she puts one line in her decision log. The roadmap is not a new thing to maintain. It is an email and a log entry.
+Can we put it in writing? He says, “Send me what we just said and I’ll confirm it.” She sends it within the hour, short and dated, he confirms it that evening, and she puts one line in her decision log. The roadmap is not a new thing to maintain. It is an email and a log entry.
 
 One thing moves immediately. The scope goes into her role description in January, which formalizes work she has been absorbing since March. That is the first of the three outcomes Chapter 5 offered her, executed at last, eleven chapters after she started carrying it.
 
@@ -212,7 +212,7 @@ Almost everybody spends this window saying “this sounds great,” and it is th
 
 ### Three rules
 
-Never accept in the call. Not because you are playing a game. Because enthusiasm and negotiation cannot happen in the same breath, and the call is for enthusiasm. Be delighted, ask when they need an answer, get off the phone.
+Never accept on the call. Not because you are playing a game. Because enthusiasm and negotiation cannot happen in the same breath, and the call is for enthusiasm. Be delighted, ask when they need an answer, get off the phone.
 
 Negotiate the package rather than the base alone. Base is often the most constrained number in the offer, governed by a band the recruiter cannot exceed. Sitting next to it are things with far more give: signing bonus, equity, start date, title, review timing, budget. A recruiter who cannot move base by five thousand can sometimes move the total by fifteen, and will, because their objective is your signature rather than any particular line.
 
@@ -224,7 +224,7 @@ Referencing another number is legitimate. Inventing one ends you.
 
 The whole distinction is that you may say precisely what is true. If you have an offer, you may name it or describe it. If you are in a process, you may say so. If a recruiter mentioned a band, you may say who and what.
 
-What you may not do is imply an offer you do not hold. Lying is wrong, but the practical reason is that this is a small industry and discovery does not require anybody to catch you. It requires one recruiter to know one hiring manager. A fabricated offer is a claim about a third party who exists and can be asked. When it comes apart, you do not lose that negotiation. You lose the ability to be believed in every future one.
+What you may not do is imply an offer you do not hold. Lying is wrong, but there is also a practical reason: this is a small industry, and discovery does not require anybody to catch you. It requires one recruiter to know one hiring manager. A fabricated offer is a claim about a third party who exists and can be asked. When it comes apart, you do not lose that negotiation. You lose the ability to be believed in every future one.
 
 Rule five of the Code, and this is the first time in this book it has been pointed at a stranger rather than at a colleague: never lie, never fabricate, never sabotage. It costs you a little leverage today and it is the reason anybody will take your call in six years.
 
@@ -240,17 +240,21 @@ The offer window is the only stretch of this relationship where the leverage is 
 
 ## Section 12.6: Scripts
 
-One. The pre-ask “Could we use part of Thursday’s one-on-one to talk about my compensation? I’d like to make a case and I’d rather you had a week to look into what’s possible than have me spring it on you.”
+One. The pre-ask.
 
-Sent by message, a week out, containing the actual word. The second sentence is what turns it from an ambush into a favor. What you cannot leave out is the word compensation itself, because a vague heads-up buys you nothing.
+“Could we use part of Thursday’s one-on-one to talk about my compensation? I’d like to make a case and I’d rather you had a week to look into what’s possible than have me spring it on you.”
+
+Sent by message, a week out, containing the actual word. The second sentence is what turns it from an ambush into a favor. What you cannot leave out is the word “compensation” itself, because a vague heads-up buys you nothing.
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the shape of the ask, so they can pre-clear it: “I’ll be asking about a move to the top of the band.” Dial down, still Setting 2, plainer: keep the word and drop the framing. “I’d like to put compensation on Thursday’s agenda.”
 
-Two. The raise ask, followed by silence “I’d like to move to a hundred and eighteen thousand.
+Two. The raise ask, followed by silence.
 
-Since March I’ve maintained the deadline tracker three departments run on, about three and a half hours a week, and the cross-team handoff proposal I wrote is on next quarter’s steering agenda. Both of those sit outside what I was hired to do. My understanding is the market range for this work runs to about a hundred and thirty, and I’m at a hundred and two.”
+“I’d like to move to a hundred and eighteen thousand.
+
+“Since March I’ve maintained the deadline tracker three departments run on, about three and a half hours a week, and the cross-team handoff proposal I wrote is on next quarter’s steering agenda. Both of those sit outside what I was hired to do. My understanding is the market range for this work runs to about a hundred and thirty, and I’m at a hundred and two.”
 
 Then nothing. Count to five.
 
@@ -262,9 +266,9 @@ If you mention outside interest, say it once, only if it is true, and only if yo
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the market named once: “I want to be straightforward that I’ve started getting approached, and I’d rather solve this here.” Dial down, still Setting 2, warmer: “I’ve been thinking about this for a while and I want to put it on the table properly.”
 
-Three. The roadmap extraction “That’s fair, and I’d like to understand the path. What would need to be true for this to happen? And by when? What’s the number at that point?
+Three. The roadmap extraction.
 
-Could you send me a note confirming that, or I’m happy to write up what we agreed and send it to you?”
+“That’s fair, and I’d like to understand the path. What would need to be true for this to happen? And by when? What’s the number at that point? Could you send me a note confirming that, or I’m happy to write up what we agreed and send it to you?”
 
 Four questions, asked in order, warmly, in the same tone you would use to plan any other piece of work. If they won’t write it, write it yourself. You still get the written record, and nobody had to agree to produce a document.
 
@@ -272,7 +276,9 @@ Four questions, asked in order, warmly, in the same tone you would use to plan a
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a checkpoint: “Can we look at this again in six weeks to make sure I’m tracking?” Dial down, Setting 1: drop the request for their note and send your own summary. “I’ll send you a short recap so we’re aligned.”
 
-Four. The offer-stage hold “That’s genuinely exciting, thank you. I want to give this the attention it deserves rather than answer off the top of my head. When do you need to hear from me?”
+Four. The offer-stage hold.
+
+“That’s genuinely exciting, thank you. I want to give this the attention it deserves rather than answer off the top of my head. When do you need to hear from me?”
 
 Warm, unhurried, and it buys you a day or two without spending a thing. Ask when they need an answer rather than announcing when you will give one. There is no version of this that includes accepting on the call.
 
@@ -280,17 +286,21 @@ Warm, unhurried, and it buys you a day or two without spending a thing. Ask when
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the ask named: “I’m very interested. I do want to talk about the base, and I’ll come back tomorrow with something specific.” Dial down, Setting 1: pure warmth and a timeline. “I’m thrilled. Can I come back to you Thursday?”
 
-Five. The offer negotiation “I’d like to make this work and I’m at ninety-five percent. If we can get the base to a hundred and thirty, I’m ready to sign today.
+Five. The offer negotiation.
 
-If the base is fixed, I’d want to look at the signing bonus and the title instead.” The second sentence is the one most people leave out. It hands a recruiter who cannot move the first thing a second route to yes, instead of forcing a refusal. A question is weaker than a proposal here, because a question invites yes or no and a proposal invites a counter.
+“I’d like to make this work and I’m at ninety-five percent. If we can get the base to a hundred and thirty, I’m ready to sign today. If the base is fixed, I’d want to look at the signing bonus and the title instead.”
+
+The last sentence is the one most people leave out. It hands a recruiter who cannot move the first thing a second route to yes, instead of forcing a refusal. A question is weaker than a proposal here, because a question invites yes or no and a proposal invites a counter.
 
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a close: “With that number I’ll accept today and we can stop the other conversations.” Dial down, Setting 1: ask rather than propose. “Is there any flexibility on the base?”
 
-Six. The honest competing anchor “I should be straightforward with you. I’m in a final-stage process elsewhere and I expect a number this week. I’d rather be here, and I’d rather not make this decision on the basis of a gap I didn’t try to close.”
+Six. The honest competing anchor.
 
-Every clause is checkable. Final stage means final stage. Expect a number means you expect a number.
+“I should be straightforward with you. I’m in a final-stage process elsewhere and I expect a number this week. I’d rather be here, and I’d rather not make this decision on the basis of a gap I didn’t try to close.”
+
+Every clause is checkable. “Final stage” means final stage. “Expect a number” means you expect a number.
 
 If you have no process, this script is not available to you, and no version of it is. What is available: “I’ve had approaches I haven’t pursued, and I’d like to not have a reason to.” That is weaker and it is true, and true and weaker beats strong and inventable every time.
 
@@ -308,7 +318,7 @@ A verified organization-wide freeze: announced, applied to everybody, and confir
 
 Your first six to nine months. Not because you must earn the right to ask, but because the strongest input, the delta since your last adjustment, barely exists. The exception: if your scope has visibly exploded since you started, the delta exists, so run Chapter 5’s scope conversation first and let the money follow about a month later.
 
-A new manager who has been in post under a quarter. They cannot advocate for what they have not seen. Give them the file, give them a cycle, ask after.
+A new manager who has been in the role for less than a quarter. They cannot advocate for what they have not seen. Give them the file, give them a cycle, then ask.
 
 ### Dial up for
 
@@ -328,7 +338,7 @@ The ultimatum you will not honor. Say you will leave, then do not leave, and you
 
 Filling the silence. Repeated from the silence doctrine because it costs more per second than anything else in this book.
 
-Treating the no as the end. The most common failure here by a wide margin, and the one the refusal framework exists to prevent. The conversation that produces the date, the number, and the written confirmation happens entirely after the word no, and most people are already standing up.
+Treating the no as the end. The most common failure here by a wide margin, and the one the refusal framework exists to prevent. The conversation that produces the date, the number, and the written confirmation happens entirely after the word “no,” and most people are already standing up.
 
 ### What this is for
 

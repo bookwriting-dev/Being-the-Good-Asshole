@@ -5,7 +5,7 @@
 **The Good As\*hole's Playbook: Scripts and Strategies for Workplace Survival**
 Written by D. J. Kearney. Unabridged.
 
-**Total words: 78,646. Estimated finished audio: about 8 hours 27 minutes** at 155 words per minute.
+**Total words: 78,492. Estimated finished audio: about 8 hours 26 minutes** at 155 words per minute.
 
 > Title spelling (D1, decided by Dustin on 6 Dec 2026): **As\*hole** with the asterisk on the cover, the store title, the credits text and the companion PDF. The narrator says the full word, "Asshole's".
 
@@ -121,25 +121,25 @@ Where no pronunciation is given, say the name as spelled. Three entries are mark
 | Track | Contents | Words | Est. duration |
 |---|---|---|---|
 | 01 | Opening Credits | 38 | 0:15 |
-| 02 | Introduction and front matter | 1,605 | 10:21 |
-| 03 | Part One. Chapter 1: The Nice Employee Trap | 4,380 | 28:15 |
-| 04 | Chapter 2: The Psychology of Professional Self-Defense | 3,653 | 23:34 |
-| 05 | Chapter 3: The Calibration Framework | 6,882 | 44:24 |
-| 06 | Part Two. Chapter 4: Managing Up | 5,603 | 36:09 |
-| 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,335 | 40:52 |
-| 08 | Chapter 6: The Meeting Wars | 5,539 | 35:44 |
-| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,337 | 34:26 |
-| 10 | Part Three. Chapter 8: The Credit Thief | 4,800 | 30:58 |
-| 11 | Chapter 9: The Underminer and the Gaslighter | 5,012 | 32:20 |
-| 12 | Chapter 10: Going Over Heads and Around Walls | 5,654 | 36:29 |
-| 13 | Part Four. Chapter 11: Documenting Your Value | 5,550 | 35:48 |
-| 14 | Chapter 12: The Money Conversations | 6,498 | 41:55 |
-| 15 | Chapter 13: The Promotion Conversation | 5,044 | 32:33 |
-| 16 | Chapter 14: Knowing When to Walk | 6,057 | 39:05 |
-| 17 | Afterword | 445 | 2:52 |
+| 02 | Introduction and front matter | 1,570 | 10:08 |
+| 03 | Part One. Chapter 1: The Nice Employee Trap | 4,369 | 28:11 |
+| 04 | Chapter 2: The Psychology of Professional Self-Defense | 3,659 | 23:36 |
+| 05 | Chapter 3: The Calibration Framework | 6,890 | 44:27 |
+| 06 | Part Two. Chapter 4: Managing Up | 5,592 | 36:05 |
+| 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,345 | 40:56 |
+| 08 | Chapter 6: The Meeting Wars | 5,517 | 35:36 |
+| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,319 | 34:19 |
+| 10 | Part Three. Chapter 8: The Credit Thief | 4,775 | 30:48 |
+| 11 | Chapter 9: The Underminer and the Gaslighter | 4,984 | 32:09 |
+| 12 | Chapter 10: Going Over Heads and Around Walls | 5,628 | 36:19 |
+| 13 | Part Four. Chapter 11: Documenting Your Value | 5,549 | 35:48 |
+| 14 | Chapter 12: The Money Conversations | 6,505 | 41:58 |
+| 15 | Chapter 13: The Promotion Conversation | 5,040 | 32:31 |
+| 16 | Chapter 14: Knowing When to Walk | 6,054 | 39:03 |
+| 17 | Afterword | 444 | 2:52 |
 | 18 | Acknowledgments | 154 | 1:00 |
 | 19 | Closing Credits | 60 | 0:23 |
-| **Total** | | **78,646** | **about 8 h 27 min** |
+| **Total** | | **78,492** | **about 8 h 26 min** |
 
 Word counts exclude the track markers. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
 

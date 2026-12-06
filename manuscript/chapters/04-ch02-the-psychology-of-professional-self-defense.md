@@ -12,9 +12,9 @@ She has done the work. She has three years of comparable postings, two recruiter
 
 The sentence on the legal pad has been rewritten four times.
 
-The first version was I’d like to talk about my compensation.
+The first version was “I’d like to talk about my compensation.”
 
-The second was I wanted to see whether there might be room to revisit my compensation. Softer. More reasonable. It gives him somewhere to go if the answer is no, which is considerate.
+The second was “I wanted to see whether there might be room to revisit my compensation.” Softer. More reasonable. It gives him somewhere to go if the answer is no, which is considerate.
 
 The third version doesn’t contain the word compensation at all. It asks how the promotion cycle usually works, and when the windows are, and whether there’s anything she should be doing to position herself.
 
@@ -26,11 +26,11 @@ That’s the part to notice. The ask didn’t fail. The ask was never made.
 
 Here is what happened in that room, and it’s worth being clinical about it, because it’s about to explain your entire career.
 
-The moment Sarah softened the sentence, she felt better. Immediately. The relief arrived the instant the harder version was off the table, and it was genuine. That relief is the mechanism. It is one of the most consistent findings in the research on anxiety: avoidance is maintained by the relief that follows it. The nervous system records the danger passed when I backed off, and files it away as a lesson learned.
+The moment Sarah softened the sentence, she felt better. Immediately. The relief arrived the instant the harder version was off the table, and it was genuine. That relief is the mechanism. It is one of the most consistent findings in the research on anxiety: avoidance is maintained by the relief that follows it. The nervous system records “the danger passed when I backed off” and files it away as a lesson learned.
 
 So the lesson gets stronger. Next year the third version will be where she starts. The year after that she may not book the meeting.
 
-She has now not-asked four years running.
+She has now not asked four years running.
 
 Chapter 1 gave you a number: seventy-eight thousand dollars a year, and compounding. This is where it gets made. In eleven minutes, four times, with a legal pad.
 
@@ -40,19 +40,21 @@ One thing before we go further, because this chapter is about to spend a lot of 
 
 Benjamin Artz, Amanda Goodall and Andrew Oswald ran the first proper test of the idea that women earn less because they don’t ask. They used matched employer-employee data on roughly forty-six hundred workers across eight hundred Australian workplaces, and they found that women ask for raises exactly as often as men do. They just get them less. Men who asked succeeded twenty percent of the time; women who asked, sixteen. Same behavior, different outcome, and Goodall’s own summary of it was one word: discrimination.
 
-Keep that number in view for the rest of the chapter. The barriers described here are real and they are inside you, which is what makes them addressable. They are also incomplete, and for some readers they are the smaller half of the problem. Asking is necessary. It has never been sufficient. Anyone who tells you the whole problem is your mindset is selling you something, and it isn’t this book.
+Keep that finding in view for the rest of the chapter. The barriers described here are real and they are inside you, which is what makes them addressable. They are also incomplete, and for some readers they are the smaller half of the problem. Asking is necessary. It has never been sufficient. Anyone who tells you the whole problem is your mindset is selling you something, and it isn’t this book.
 
 ## Section 2.2: Guilt Is Not Evidence
 
 You experience guilt as moral information.
 
-That’s a reasonable thing to believe. For most of your life it has been broadly accurate. You felt guilty when you were unkind, when you let someone down, when you took more than your share, and the feeling was pointing at something true. A person who never feels it is a person nobody should work with. Your guilt has kept you decent, and you are right to trust an instrument that has been that reliable for that long. Now here is the distinction that this chapter exists to deliver, and it is smaller and more disruptive than it looks.
+That’s a reasonable thing to believe. For most of your life it has been broadly accurate. You felt guilty when you were unkind, when you let someone down, when you took more than your share, and the feeling was pointing at something true. A person who never feels it is a person nobody should work with. Your guilt has kept you decent, and you are right to trust an instrument that has been that reliable for that long.
+
+Now here is the distinction that this chapter exists to deliver, and it is smaller and more disruptive than it looks.
 
 Guilt is evidence that you broke a norm. It is not evidence that you harmed a person.
 
-Those are two entirely different claims about the world. Your nervous system treats them identically. It fires the same way for I said something cruel to someone who trusted me and I declined a request from someone who expected me to accept. Same signal, same intensity, completely different underlying facts.
+Those are two entirely different claims about the world. Your nervous system treats them identically. It fires the same way for “I said something cruel to someone who trusted me” and “I declined a request from someone who expected me to accept.” Same signal, same intensity, completely different underlying facts.
 
-And a norm is an expectation held by a particular group of people, usually unstated, frequently never agreed to by you, and, this is the part that matters, set by whoever benefits from it.
+And a norm is an expectation held by a particular group of people, usually unstated, frequently never agreed to by you. And here is the part that matters: it is set by whoever benefits from it.
 
 Roy Baumeister spent a career on this, and in the early nineties he and his colleagues did something more useful than another experiment: they reviewed the whole accumulated literature on guilt and asked what it’s actually for. The conclusion reorganizes the entire feeling. Guilt turns out to be a social mechanism. It runs between people. It arises out of relationships. It’s strongest in communal ones, the kind characterized by expectations of mutual concern. Teams, for instance. And among its documented functions is this one.
 
@@ -60,7 +62,7 @@ Guilt allows less powerful partners to get their way.
 
 Guilt is an influence mechanism. Specifically, it is the one available to people who cannot simply give you an order.
 
-Your manager doesn’t need to make you feel guilty. He has a different tool: he can just tell you. The peer who needs your Thursday, the adjacent team with no budget for a contractor, the colleague who has noticed that you are the one who says yes, none of them have that tool. What they have is the ability to make declining feel like a small betrayal.
+Your manager doesn’t need to make you feel guilty. He has a different tool: he can just tell you. The peer who needs your Thursday, the adjacent team with no budget for a contractor, the colleague who has noticed that you are the one who says yes: none of them has that tool. What they have is the ability to make declining feel like a small betrayal.
 
 This does not make them villains, and the chapter falls apart if you read it that way. Most of them have no idea they’re doing it. Some know exactly what they are doing. The test is whether the behavior survives one honest conversation: the moment it does, stop spending good faith on it and start keeping records. The mechanism runs beneath intention for most people; it’s how communal groups have always redistributed effort, and it mostly works fine. But you should know what’s operating on you, and you should know that its intensity tells you nothing whatsoever about whether the request is reasonable. The guilt is measuring their expectation. It has never measured your obligation.
 
@@ -74,7 +76,7 @@ Two honest qualifications, because this book doesn’t get to promise you things
 
 The first: I can’t tell you how long it lasts. You’ll see it claimed that resistance spikes and then breaks on a predictable schedule, three weeks, ten refusals, some tidy number. The evidence for that is thinner than the confidence with which it’s usually asserted, and I’m not going to hand you a timeline you might measure yourself against and fail.
 
-The second is more useful. Reactance is conditional. The research is consistent that it scales with how starkly the freedom-removal is framed: strong when the threat to autonomy is explicit, weak or absent when it isn’t. Which means the same no, worded two ways, produces different amounts of blowback.
+The second is more useful. Reactance is conditional. The research is consistent that it scales with how starkly the loss of freedom is framed: strong when the threat to autonomy is explicit, weak or absent when it isn’t. Which means the same no, worded two ways, produces different amounts of blowback.
 
 That changes what kind of problem this is. Some of the resistance you are bracing for is a function of delivery, and delivery is yours. That is Chapter 3’s subject.
 
@@ -102,9 +104,9 @@ You answer the ping. You handle the drive-by. Someone stops at your desk with �
 
 You’re right. Here’s the research, and for one paragraph it’s going to sound like I’ve conceded the argument.
 
-Gloria Mark and her colleagues Daniela Gudith and Ulrich Klocke put people in a controlled experiment, studying knowledge workers interrupted during tasks. The interrupted work didn’t take longer. It took less time, at no measurable cost to quality. People compensated. They picked up the pace, they cut the dithering, and they delivered.
+Gloria Mark and her colleagues Daniela Gudith and Ulrich Klocke put people through a controlled experiment, interrupting them in the middle of knowledge-work tasks. The interrupted work didn’t take longer. It took less time, at no measurable cost to quality. People compensated. They picked up the pace, they cut the dithering, and they delivered.
 
-In a laboratory, that dynamic was demonstrated under clock pressure. In your career, it is your experience confirmed, and it is an expensive finding because of where the cost actually showed up.
+That was a laboratory, under clock pressure, but it matches your experience. And it is an expensive finding, because of where the cost showed up.
 
 The interrupted workers reported significantly more stress. More frustration. More time pressure. More effort.
 
@@ -116,15 +118,17 @@ And because the work ships, nobody will ever intervene on your behalf. There is 
 
 The mechanism has a name, and Sophie Leroy gave it one: attention residue. When you switch away from a task before it’s finished, part of your attention stays behind with it. You’re operating the next thing at partial capacity, because a portion of you is still running the last one. Her finding is that this measurably degrades performance on whatever you turned to, and that the effect is worst when the abandoned task was unfinished or time-pressured.
 
-Which describes every single task you have ever put down to answer “got a sec?” So that’s the effort in the research. That’s what you’re spending. It’s the cost of working with part of your attention still inside a document you closed.
+That describes every task you have ever put down to answer “got a sec?”
 
-Which reframes what an open door actually is.
+So that is the effort the research measured. That’s what you’re spending. It’s the cost of working with part of your attention still inside a document you closed.
+
+That changes what an open door is.
 
 Access is a resource with a fixed supply, and every resource with a fixed supply gets allocated somehow.
 
-You can allocate it deliberately. Not everything deserves the same latency: some things warrant an answer in ten minutes, most warrant one by end of day, and a surprising amount warrants one on Thursday, when you’re already in that part of your brain. Two hours a day where you are genuinely unreachable and everyone knows it costs an organization approximately nothing and returns you the only stretch of the week where difficult thinking is possible.
+You can allocate it deliberately. Not everything deserves the same latency: some things warrant an answer in ten minutes, most warrant one by end of day, and a surprising amount warrants one on Thursday, when you’re already in that part of your brain. Two hours a day when you are genuinely unreachable, and everyone knows it, cost an organization almost nothing and give you back the only stretch of the week when difficult thinking is possible.
 
-Or you can allocate it first-come-first-served. Call that what it is: an abdication wearing generosity’s clothes. First-come-first-served means your most valuable asset goes to whoever is most comfortable interrupting you, every time, forever. It’s an allocation policy that selects for boldness and ignores urgency, importance, and consequence entirely.
+Or you can allocate it first come, first served. Call that what it is: an abdication wearing generosity’s clothes. First come, first served means your most valuable asset goes to whoever is most comfortable interrupting you, every time, forever. It’s an allocation policy that selects for boldness and ignores urgency, importance, and consequence entirely.
 
 **Corporate Translation: “My door is always open.”**
 
@@ -132,7 +136,9 @@ Translation: I have outsourced my calendar to whoever is boldest, and I have nev
 
 **Corporate Translation: “Just grab me any time, I’m easy.”**
 
-Translation: my attention has no reserve price. And then the asymmetry you’ve been feeling for years. The people who protect their time are described as focused. You are afraid of being described as difficult. Same behavior, different narration, and as Chapter 1’s sidebar established, whose behavior gets which narration is distributed along lines that have nothing to do with the behavior.
+Translation: my attention has no reserve price.
+
+And then there is the asymmetry you’ve been feeling for years. The people who protect their time are described as focused. You are afraid of being described as difficult. Same behavior, different narration, and as Chapter 1’s sidebar established, whose behavior gets which narration is distributed along lines that have nothing to do with the behavior.
 
 But notice what the narration attaches to. It attaches to the person, and it always did. Which means the fight was never about the door.
 
@@ -142,9 +148,9 @@ An open door with nothing valuable behind it impresses no one. Depth is what get
 
 Two people get the same request. Something fires in each of them before either has consciously decided anything.
 
-The accommodator’s question is how can I help?
+The accommodator’s question is “How can I help?”
 
-The strategist’s question is what does this cost, and what does it buy?
+The strategist’s question is “What does this cost, and what does it buy?”
 
 Both people are generous. Both have good character. The difference is which question fires first, and the accommodator’s question has a fatal advantage: it’s faster. It resolves before evaluation can occur. By the time any part of you gets around to asking what the request costs, you have already answered it. That’s Chapter 1’s loop, step two, and it’s why willpower has never worked here. You can’t apply judgment to a decision that completes in a second and a half.
 
@@ -158,7 +164,9 @@ Then sort every item on two axes. Was it visible, meaning did anyone who matters
 
 That gives you four quadrants. Visible work that advances your own goals is the Portfolio. Visible work that advances someone else’s is the Showroom. Invisible work that advances your goals is the Investment. And invisible work that advances someone else’s is the Donation.
 
-The Portfolio is the only quadrant that compounds. Visible work in service of your own trajectory, the thing you’ll point at in eighteen months. Most people have less here than they expect, and it’s rarely more than three or four items. The Showroom is work where you’re visibly excellent on someone else’s behalf. Reputation is real and this is where a lot of it gets built, so the quadrant earns its keep. Just be clear about whose case is being made. You are furnishing a room you don’t own.
+The Portfolio is the only quadrant that compounds. Visible work in service of your own trajectory, the thing you’ll point at in eighteen months. Most people have less here than they expect, and it’s rarely more than three or four items.
+
+The Showroom is work where you’re visibly excellent on someone else’s behalf. Reputation is real and this is where a lot of it gets built, so the quadrant earns its keep. Just be clear about whose case is being made. You are furnishing a room you don’t own.
 
 The Investment is invisible work that genuinely serves you: skills, relationships, groundwork that hasn’t surfaced yet. Slow and legitimate. The trap is that it’s indistinguishable from the fourth quadrant while you’re doing it, which is exactly how the fourth quadrant survives.
 
@@ -166,7 +174,7 @@ The Donation is invisible work advancing someone else’s goals. This is Chapter
 
 Most people finish this exercise and discover they have been running a charity with one employee, no donors, and no receipts.
 
-You have a number from Chapter 1, the reflexive yeses you counted at the end of the last chapter. This is that number with hours attached to it. The first exercise told you how often. This one tells you how much.
+You have a number from Chapter 1: the reflexive yeses you counted at the end of it. This is that number with hours attached to it. The first exercise told you how often. This one tells you how much.
 
 ### The part where selfishness serves everyone
 
@@ -184,7 +192,9 @@ Watch what this does to the request itself. When a manager knows your yes is con
 
 ### Identity, not tactic
 
-Here’s the thing that decides whether any of this survives past next Tuesday. There’s a version of this book’s project that fails reliably, and you may have already lived it: you become someone who is trying to say no more often. That’s a person in a permanent state of effort. Every request becomes a small act of resistance requiring a small expenditure of will, and will is a consumable. It runs out on a bad week, and a bad week is precisely when you most need it. I can’t point you to a clean study of how long assertiveness training lasts once the course ends, but the pattern is familiar to anyone who has watched a resolution meet a bad week, and it may be why you’ve tried this before and quietly stopped.
+Here’s the thing that decides whether any of this survives past next Tuesday.
+
+There’s a version of this book’s project that fails reliably, and you may have already lived it: you become someone who is trying to say no more often. That’s a person in a permanent state of effort. Every request becomes a small act of resistance requiring a small expenditure of will, and will is a consumable. It runs out on a bad week, and a bad week is precisely when you most need it. I can’t point you to a clean study of how long assertiveness training lasts once the course ends, but the pattern is familiar to anyone who has watched a New Year’s resolution reach February, and it may be why you’ve tried this before and quietly stopped.
 
 The alternative is a different self-description.
 

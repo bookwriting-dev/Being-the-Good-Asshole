@@ -8,25 +8,27 @@ Chapter promise: You’ll recognize an unwinnable board, build exit leverage bef
 
 Sarah is at her desk on a Tuesday in late November, a few days after the meeting where Marcus told her the reorganization, not her file, was the reason. Nothing is happening in this scene. That is the point of it.
 
-She has the decision log open, not to add anything but to read it start to finish as a single document. April: the criteria list, four items, dated. June: the first check-in, on track. September: the second, more evidence. October: the memo, sent complete. November: the deferral, and the reason that was never on the list. Above it, the file is a record of things going right in exactly the way this book has taught her to make them go right. The tracker formalized into her role description in January. Scope traded to a junior colleague in April so the new work was funded rather than absorbed. The VP’s name, three times across the spring and summer, each time where it was supposed to be. It is the best file anyone in this book has built. Every item on the criteria was met. She built exactly the case that room is supposed to reward, and the room did something else, for a reason that had nothing to do with her.
+She has the decision log open, not to add anything but to read it start to finish as a single document. April: the criteria list, four items, dated. June: the first check-in, on track. September: the second, more evidence. October: the memo, sent complete. November: the deferral, and the reason that was never on the list. Above it, the file is a record of things going right in exactly the way this book has taught her to make them go right. The tracker formalized into her role description in January. Scope traded to a junior colleague in April so the new work was funded rather than absorbed. The VP’s name, three times across the spring and summer, each time where it was supposed to be.
 
-She is not deciding anything tonight. She notices that, and it surprises her a little, because for six years almost everything in this book has arrived as a decision to make under pressure, in a room, with somebody waiting on an answer. This is quieter than that. It is closer to reading a chart than to feeling an emotion, and the chart is telling her something she has not yet let herself say out loud.
+It is the best file anyone in this book has built. Every item on the criteria was met. She built exactly the case that room is supposed to reward, and the room did something else, for a reason that had nothing to do with her.
+
+She is not deciding anything tonight. She notices that, and it surprises her a little, because for six years almost everything at work has arrived as a decision to make under pressure, in a room, with somebody waiting on an answer. This is quieter than that. It is closer to reading a chart than to feeling an emotion, and the chart is telling her something she has not yet let herself say out loud.
 
 She closes the laptop without writing anything down. Whatever comes next, it is not coming tonight.
 
-Every tool this book has given her assumes the other side can be moved, if you find the right words, rung and setting. Chapter 4 assumed Marcus would recalibrate once she pushed back, and he did. Chapter 9 assumed Elena’s pattern would at least become visible enough to route around, and it did. Chapter 13 assumed a room would change its mind when the evidence was strong enough, and for the first time, that assumption did not hold.
+Every tool this book has given her assumes the other side can be moved, if you find the right words, the right rung, and the right setting. Chapter 4 assumed Marcus would recalibrate once she pushed back, and he did. Chapter 9 assumed Elena’s pattern would at least become visible enough to route around, and it did. Chapter 13 assumed a room would change its mind when the evidence was strong enough, and for the first time, that assumption did not hold.
 
 This chapter is for the case where all of that has been tried, correctly, and the board did not move. A method that only ever produces the answer you wanted was never a method.
 
 ## Section 14.2: The Unwinnable Board
 
-There are exactly five signals worth trusting here, and every one of them has already happened somewhere earlier in this book. This chapter did not invent them. It is the first one collecting them into a single question.
+There are exactly five signals worth trusting here, and every one of them has already happened somewhere earlier in this book. This chapter did not invent them. It is just the first to collect them into a single question.
 
 ### The five signals
 
 A documented roadmap, met and overridden, confirmed by a second independent event. One deferral can be a temporary reality: an unexpected reorg, a budget freeze, a leadership change. But when a documented plan has been met item by item and overridden, and a second independent event confirms it, such as a second stalled cycle or a refusal to commit to a date in writing, that is structural information about your ceiling.
 
-A boss who rewrites what was agreed and controls what your memory is worth on paper. Chapter 9 built an evidence-first method for the political operator who reverses an agreement under pressure. It also said that a boss who can make the rewrite stick in your review, staffing and raise is more often a Chapter 14 situation than one a better technique fixes.
+A boss who rewrites what was agreed and controls what your memory is worth on paper. Chapter 9 built an evidence-first method for the political operator who reverses an agreement under pressure. It also said that a boss who can make the rewrite stick in your review, staffing, and raise is more often a Chapter 14 situation than one a better technique fixes.
 
 Retaliation after an escalation you ran by the book. Chapter 10 gave you the rungs, in order, skipped only for safety, legality, or evidence at risk. If you ran them correctly and the response was punitive rather than corrective, the system told you something true about itself, and it was not about your technique.
 
@@ -36,7 +38,7 @@ A level or a scope that is structurally unavailable regardless of performance. T
 
 ### The objection, and the answer
 
-Thirteen chapters of learning to fix it, and now the book is telling you to quit. That is a fair reading of the shape, but this chapter is not advice to leave. It is the method for telling a hard season from a fixed system, and most readers who run it honestly will find they are looking at the first. The read is only trustworthy because of what came before it. A reader with no file, no documented criteria, no sponsor and no second verification a month apart is not diagnosing anything. They are guessing, and guessing under stress produces the worst version of this decision, made fast, on a bad week.
+Thirteen chapters of learning to fix it, and now the book is telling you to quit. That is a fair reading of the shape, but this chapter is not advice to leave. It is the method for telling a hard season from a fixed system, and most readers who run it honestly will find they are looking at the first. The read is only trustworthy because of what came before it. A reader with no file, no documented criteria, no sponsor, and no second verification a month apart is not diagnosing anything. They are guessing, and guessing under stress produces the worst version of this decision, made fast, on a bad week.
 
 The playbook is not competing with the decision to leave. It is what makes the decision trustworthy when you finally make it.
 
@@ -72,7 +74,9 @@ None of what follows requires you to be leaving. It requires you to have priced 
 
 ### The always-on posture
 
-The resume as a living document is the third payoff of Chapter 11’s brag document. A resume assembled from memory the week after a bad conversation is worse than one assembled from two years of Friday entries. The only new instruction is to translate the file, once or twice a year, into a resume’s register. The network kept warm before it is needed is Chapter 10’s relationship map, run in peacetime. A coffee with a former colleague costs twenty minutes and usually produces nothing measurable, which is why almost nobody does it until they need something, at which point the ask reads as exactly what it is.
+The resume as a living document is the third payoff of Chapter 11’s brag document. A resume assembled from memory the week after a bad conversation is worse than one assembled from two years of Friday entries. The only new instruction is to translate the file, once or twice a year, into a resume’s register.
+
+The network kept warm before it is needed is Chapter 10’s relationship map, run in peacetime. A coffee with a former colleague costs twenty minutes and usually produces nothing measurable, which is why almost nobody does it until they need something, at which point the ask reads as exactly what it is.
 
 Market awareness as annual hygiene is the same act Chapter 2 had Sarah perform once, alone, with a spreadsheet: comparable postings, a sense of the band, an honest read of what the work is worth to somebody who is not your current employer.
 
@@ -110,7 +114,7 @@ Chapter 12 already built the entire mechanics of an offer: the window, the three
 
 If you already have an offer and you are not sure you want to leave, you can use it honestly where you already work, exactly the way Chapter 12 taught you to reference a real number rather than invent one. The rule that makes this safe rather than reckless is simple and absolute: play the card only if you would be genuinely happy with either outcome.
 
-A card you are not willing to honor is a resignation you have not decided to give, and you find that out in the room, a beat too late. If your employer says take it, and you meant it, you leave well, with your file and reputation. If they say take it, and you did not mean it, you have told them permanently what your threats are worth, and every future ask will be priced against that afternoon.
+A card you are not willing to honor is a resignation you have not decided to give, and you find that out in the room, a beat too late. If your employer says, “Take it,” and you meant it, you leave well, with your file and reputation. If they say, “Take it,” and you did not mean it, you have told them permanently what your threats are worth, and every future ask will be priced against that afternoon.
 
 Sarah never plays this card. She has an offer by the time she has a real decision to make, and by then the card and the door are the same thing.
 
@@ -118,7 +122,7 @@ Sarah never plays this card. She has an offer by the time she has a real decisio
 
 If you resign and they counter, the useful thing in the counter is not the number but what it tells you, which Chapter 12 named: the money existed the whole time, and your leaving released it. What follows is that an accepted counter changes the relationship. Both sides now know the exact price of your departure, and one side knows you were prepared to pay it. That knowledge sits under every future conversation about scope, trust, and whether you are building something or waiting for the number to move again.
 
-There are narrow cases where taking the counter is right. If the new terms include something structural, a real change in scope, level or reporting line, and the reason you were leaving was compensation alone rather than the board itself, staying can be correct. What makes it a decision rather than flattery is whether the thing that changes is structural or only the number.
+There are narrow cases where taking the counter is right. If the new terms include something structural, a real change in scope, level, or reporting line, and the reason you were leaving was compensation alone rather than the board itself, staying can be correct. What makes it a decision rather than flattery is whether the thing that changes is structural or only the number.
 
 ### Declining like a Good Asshole
 
@@ -128,7 +132,9 @@ This is the hardest instruction in the chapter, because you are declining at the
 
 Play the card only if you would be happy with either answer. A bluff you will not honor is a resignation you have not decided to give.
 
-## Section 14.5: The Good Asshole’s Exit The offer
+## Section 14.5: The Good Asshole’s Exit
+
+### The offer
 
 In March, a year after Marcus delivered the hundred and twelve as promised, the final offer arrives in writing. About a hundred and thirty, roughly the market figure from Chapter 12, from the conversation that started with the email she answered in January. She reads it twice, checking for a catch that is not there. A number, a start date, and a role that differs from hers in scope and reporting line rather than merely in name, at a company offering to pay her what her own has spent a year telling her, politely and in writing, that her title does not permit.
 
@@ -152,15 +158,19 @@ Candor here usually buys little. Said carelessly, it can cost a reference and a 
 
 ### The handover
 
-Review your signed agreements before giving notice, not after. Employment contracts frequently contain restrictive covenants: non-compete agreements, non-solicitation clauses covering clients or colleagues, proprietary information assignments, or clawback provisions on bonuses and relocation funds. Knowing what you signed when you joined prevents an expensive surprise on your second day at the new company. She writes the document nobody asked her to write.
+Review your signed agreements before giving notice, not after. Employment contracts frequently contain restrictive covenants: non-compete agreements, non-solicitation clauses covering clients or colleagues, proprietary information assignments, or clawback provisions on bonuses and relocation funds. Knowing what you signed when you joined prevents an expensive surprise on your second day at the new company.
+
+She writes the document nobody asked her to write.
 
 What the tracker does and why the official version has been wrong since March. Where the exceptions queue lives now and who owns it. The cross-team relationships from her map, with a note on each, so her successor does not have to rebuild it from nothing. Her successor, the junior colleague she traded the vendor-comparison work to in April, inherits a document that took her most of an afternoon and would have taken him a quarter to reconstruct.
 
-He asks her, on her second-to-last day, why she is bothering, since none of it will come back to her. She tells him it is not for her. It is for the next person standing where he is, and for the version of herself who six years ago would have given almost anything for a map like this instead of a quietly broken tracker nobody had explained. Your last two weeks are the only part of the job nobody is paying you for anymore, and they are also the first paragraph of every reference check you will ever have. The clean handover costs the same discipline the brag document always cost, spent one last time on work you will never benefit from, which makes it the purest version of it in this book.
+He asks her, on her second-to-last day, why she is bothering, since none of it will come back to her. She tells him it is not for her. It is for the next person standing where he is, and for the version of herself who six years ago would have given almost anything for a map like this instead of a quietly broken tracker nobody had explained.
+
+Your last two weeks are the only part of the job nobody is paying you for anymore, and they are also the first paragraph of every reference check you will ever have. The clean handover costs the same discipline the brag document always cost, spent one last time on work you will never benefit from, which makes it the purest version of it in this book.
 
 ### Alumni leverage
 
-Mark Granovetter’s classic argument is that the job information that moves you travels along ties you do not maintain closely. In 2022, Karthik Rajkumar and colleagues tested it in Science using LinkedIn data on about twenty million people. The effect is real, but it is not simply weaker is better: moderately weak ties helped most, more than the closest connections or the most distant. Former colleagues become clients, referrals, sponsors and hiring managers because you left the door open on your way out, which is why Code rule four, leave exits open, was never sentiment. It was strategy.
+Mark Granovetter’s classic argument is that the job information that moves you travels along ties you do not maintain closely. In 2022, Karthik Rajkumar and colleagues tested it in Science using LinkedIn data on about twenty million people. The effect is real, but it is not simply that weaker is better: moderately weak ties helped most, more than the closest connections or the most distant. Former colleagues become clients, referrals, sponsors, and hiring managers because you left the door open on your way out, which is why Code rule four, leave exits open, was never sentiment. It was strategy.
 
 The VP agrees to be a reference before Sarah has even finished asking. She has watched a year of Sarah’s line in the shared status document, spoken for her once in a room Sarah was not in, and argued nothing on Sarah’s behalf that she did not already believe. That is the relationship map’s final return, and it required nothing invented to arrive.
 
@@ -170,13 +180,15 @@ Six scripts, each with a Calibration Check. State the principle behind all six o
 
 The dial measures force applied to a counterpart, not the stakes of the conversation. A resignation is a fact, stated once and held without movement, which makes it a named boundary, not an escalation. And the ladder measures how far a dispute has traveled. A resignation is not a dispute, so its written confirmation is an administrative fact, not a documented escalation. Nothing here is louder than it needs to be, because nothing here is a fight.
 
-One. The market-check outreach For the recruiter email you finally answer, or the coffee you schedule with someone you have not talked to in a year, said with no intention of moving anywhere. “Thanks for reaching out. I’m not actively looking. I’d be open to a conversation if the timing is ever right, though. What does the role involve?”
+One. The market-check outreach. For the recruiter email you finally answer, or the coffee you schedule with someone you have not talked to in a year, said with no intention of moving anywhere.
+
+“Thanks for reaching out. I’m not actively looking. I’d be open to a conversation if the timing is ever right, though. What does the role involve?”
 
 **Calibration Check**
 
 Setting 1, Rung 1. Dial up: none. This is the floor of the dial and stays there by design. Dial down, still Setting 1: decline politely and ask to be kept in mind. “Not the right time for me. I’d appreciate staying on your radar for anything similar down the line.”
 
-Two. The resignation For the conversation itself, once the decision is actually made rather than while you are still making it.
+Two. The resignation. For the conversation itself, once the decision is actually made rather than while you are still making it.
 
 “I wanted to let you know directly that I’ve decided to leave. My last day will be [date]. I want to make the transition as clean as possible, and I already have some thoughts on the handover if it’s useful to talk through now.”
 
@@ -184,7 +196,7 @@ Two. The resignation For the conversation itself, once the decision is actually 
 
 Setting 2, Rung 1. Dial up, still Setting 2, more generous: offer a longer notice period, if the relationship and the work merit it. “I can stay through [longer date] if that helps with the transition.” Dial down, Setting 1: if pressed for a reason, decline to open the case. “I’d rather keep this simple. It’s a personal decision and I’ve made it.”
 
-Three. The counter-offer decline For the moment right after they name a number, before the silence has a chance to talk you into reopening something you already closed.
+Three. The counter-offer decline. For the moment right after they name a number, before the silence has a chance to talk you into reopening something you already closed.
 
 “I appreciate the offer, genuinely. I’ve thought about it, and I’ve decided to move forward with my plan. I’m looking forward to making the transition smooth.”
 
@@ -192,7 +204,7 @@ Three. The counter-offer decline For the moment right after they name a number, 
 
 Setting 2, Rung 1. Dial up, still Setting 2, repeated: if pushed again, restate once, flatly, with nothing new added. “I understand, and my answer is the same. I’d like to focus on the handover now.” Dial down, still Setting 2, warmer: if the counter was a real effort, thank them for it before declining. “I can see you put real thought into this, and I mean it when I say thank you. My decision is still to leave.”
 
-Four. The counter-offer acceptance, with eyes open For the narrow case, named in the counter-offer analysis, where the terms genuinely changed and staying is the right call rather than the flattered one.
+Four. The counter-offer acceptance, with eyes open. For the narrow case, named in the counter-offer analysis, where the terms genuinely changed and staying is the right call rather than the flattered one.
 
 “I’d like to accept the new terms, and I want to get everything we’ve discussed in writing before I consider this settled: the [scope, title, reporting line] changes specifically, not only the number.”
 
@@ -200,7 +212,7 @@ Four. The counter-offer acceptance, with eyes open For the narrow case, named in
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a deadline: “I’d like this in writing by [date], since I’m making my decision based on it.” Dial down, Setting 1: accept verbally first and follow up in writing the same day. “This sounds right to me. I’ll follow up by email today so we both have it in writing.”
 
-Five. The exit interview posture For the room that asks you a genuinely open question with a genuinely limited amount riding on your answer, and deserves the factual version rather than either silence or the whole file.
+Five. The exit interview posture. For the room that asks you a genuinely open question with a genuinely limited amount riding on your answer, and deserves the factual version rather than either silence or the whole file.
 
 “I want to be straightforward and specific rather than general. The main factor was [the level question / the criteria met and overridden], and everything I’m describing is already documented and was raised at the time.”
 
@@ -208,7 +220,9 @@ Five. The exit interview posture For the room that asks you a genuinely open que
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the documents: name the specific dates and records rather than describing them. “This is dated from April, and here’s the confirmation email from November.” Dial down, Setting 1: keep it to the minimum, if you do not trust the interview to stay confidential. “I’d rather keep this brief. I’ve already said what I need to say to the people who needed to hear it.”
 
-Six. The reference-preserving goodbye For whoever you actually want in your corner five years from now, said on your way out the door rather than saved for a message you never quite get around to sending. “It’s meant a lot working with you these past six years. I hope we stay in touch, and please don’t hesitate to reach out if there’s ever anything I can do.”
+Six. The reference-preserving goodbye. For whoever you actually want in your corner five years from now, said on your way out the door rather than saved for a message you never quite get around to sending.
+
+“It’s meant a lot working with you these past six years. I hope we stay in touch, and please don’t hesitate to reach out if there’s ever anything I can do.”
 
 **Calibration Check**
 
@@ -218,11 +232,15 @@ Setting 1, Rung 1. Dial up: none. This is the last script in the book, and it sh
 
 ### Dial down for
 
-One bad quarter. A single bad manager inside an otherwise working system, since managers change faster than structures, and the board underneath a difficult person can still be winnable. Any decision made in the anger window, the days right after a bad conversation, when everything reads as final. The thirty-day rule exists for this: verify the read again a month later, with new information, before treating a feeling as a finding.
+One bad quarter.
+
+A single bad manager inside an otherwise working system, since managers change faster than structures, and the board underneath a difficult person can still be winnable.
+
+Any decision made in the anger window, the days right after a bad conversation, when everything reads as final. The thirty-day rule exists for this: verify the read again a month later, with new information, before treating a feeling as a finding.
 
 The biggest constraint on walking away belongs here, not in a caveat. For many readers, leaving is not currently available at all. Visa sponsorship tied to the job. Health coverage that cannot be replaced on a search’s timeline. A sole income supporting other people. Caregiving that constrains geography and hours. A local market with one employer for your work. None of that is a failure of nerve.
 
-No script, reframe or calibration turns an unavailable exit into an available one, and a chapter that implied otherwise would be lying to the reader with the least room to absorb a bad plan. For that reader, building exit leverage while employed is not the preamble to leaving. It is the whole chapter. A plan measured in years rather than months is still a plan. The yearly market check, the current resume, the warm network all still change how you show up in every conversation while you wait, and none of it requires you to leave to be worth doing. What changes is not the destination but the horizon, and a longer horizon is still a horizon rather than a wall.
+No script, reframe, or calibration turns an unavailable exit into an available one, and a chapter that implied otherwise would be lying to the reader with the least room to absorb a bad plan. For that reader, building exit leverage while employed is not the preamble to leaving. It is the whole chapter. A plan measured in years rather than months is still a plan. The yearly market check, the current resume, the warm network all still change how you show up in every conversation while you wait, and none of it requires you to leave to be worth doing. What changes is not the destination but the horizon, and a longer horizon is still a horizon rather than a wall.
 
 ### Dial up for
 
@@ -250,15 +268,15 @@ Nothing bad happens. Nobody is upset. The building is different. The dial is the
 
 This is not a better company than the last one. It is a different board, and the point of everything in this book was never to find a building where nothing like this ever lands in your inbox. It was to become the kind of person a second and a half no longer decides for.
 
-There was a woman in Chapter 1 who kept a four-line note of what she had declined and why, and brought it to her own review because her manager expected it, and said, once, in a staff meeting, I can take it. Which of the two things you gave me last month should I drop. Eight seconds. Nobody in this book ever called her the doormat or the villain. She was simply someone whose yes meant something, and it is worth noticing, now, without saying her name, who the last five chapters have quietly turned Sarah into.
+There was a woman in Chapter 1 who kept a four-line note of what she had declined and why, and brought it to her own review because her manager expected it, and said once, in a staff meeting, “I can take it. Which of the two things you gave me last month should I drop?” Eight seconds. Nobody in this book ever called her the doormat or the villain. She was simply someone whose yes meant something, and it is worth noticing, now, without saying her name, who the last five chapters have quietly turned Sarah into.
 
 Not feared. Not a beloved doormat. Respected, which was always the actual goal this book had, stated plainly for the first time at the end rather than at the start. Her yes means something. Her no is priced. Her file is unanswerable. Her exits, now proven once, are open.
 
 **Exercise: The Recount**
 
-Go back to the number you wrote down at the end of Chapter 1. Open your sent mail, your chat history, your calendar, the same last fourteen days you used the first time, and count the same way. Reflexive yeses, the ones that dissolve on contact with the question what did this buy me.
+Go back to the number you wrote down at the end of Chapter 1. Open your sent mail, your chat history, your calendar, the same last fourteen days you used the first time, and count the same way. Reflexive yeses, the ones that dissolve on contact with the question “What did this buy me?”
 
-This chapter is not going to tell you what number you should get, because there is no number that proves the book worked. A good outcome here is not zero. Some of what you count should still be a yes, the strategic kind, the ones that build something you actually want, and a reader who counts zero reflexive yeses either read this book with unusual discipline or is not counting honestly. If your number came down, you have spent fourteen chapters becoming harder to overcharge for your own agreeableness, and the number is the evidence. If your number did not move much, that is not a failure either. It is information, the same kind this chapter has been asking you to collect the entire time, and the honest next step is the same one Chapter 1 gave you at the start: pick one script from this book you have been avoiding, and run it, this week, before you count again.
+This chapter is not going to tell you what number you should get, because there is no number that proves the book worked. A good outcome here is not zero. Some of what you count should still be a yes, the strategic kind, the ones that build something you actually want, and a reader who counts zero reflexive yeses either read this book with unusual discipline or is not counting honestly. If your number came down, you have spent fourteen chapters becoming harder to overcharge for your own agreeableness, and the number is the evidence. If your number did not move much, that is not a failure either. It is information, the same kind this chapter has been asking you to collect the entire time, and the honest next step is simple: pick one script from this book you have been avoiding, and run it, this week, before you count again.
 
 ### The last calibration
 

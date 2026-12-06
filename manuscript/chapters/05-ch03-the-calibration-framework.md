@@ -46,7 +46,7 @@ Over one message. Everyone involved is now dealing with a formal thing, the form
 
 Now look at the list.
 
-Reply five is a catastrophe and reply four is expensive. But one, two and three would all have worked, and they are wildly different in temperature. The difference between them isn’t courage or confidence. It’s a setting.
+Reply five is a catastrophe and reply four is expensive. But one, two, and three would all have worked, and they are wildly different in temperature. The difference between them isn’t courage or confidence. It’s a setting.
 
 Here is what Sarah actually sent, at 11:24:
 
@@ -58,7 +58,7 @@ Chapter 1 told you that you need about twenty percent of Scott’s behavior. Cha
 
 She has the willingness. She had it four minutes ago and she’ll have it again tomorrow, and it has never once been the constraint.
 
-What she’s missing is any way of knowing how hard.
+What she’s missing is any way of knowing how hard to push.
 
 ## Section 3.2: The Asshole Dial
 
@@ -70,7 +70,7 @@ Start with the one that reorganizes everything.
 
 Working with Francis Flynn, Ames collected reports from former coworkers on a hundred and sixty-eight MBA students, describing each one’s strengths and weaknesses. Then they analyzed the weakness comments, more than four hundred of them, and counted what people actually complain about.
 
-The single most common word was assertive. It showed up in over seven percent of weakness comments, twice as often as the runner-up. When coders went through and assessed content rather than vocabulary, assertiveness appeared as a theme in more than half of them. Conscientiousness was eighteen percent. Intelligence and charisma were each under one percent.
+The single most common word was “assertive.” It showed up in over seven percent of weakness comments, twice as often as the runner-up. When coders went through and assessed content rather than vocabulary, assertiveness appeared as a theme in more than half of them. Conscientiousness was eighteen percent. Intelligence and charisma were each under one percent.
 
 Put another way, assertiveness came up as a weakness more often than conscientiousness, intelligence, and charisma combined.
 
@@ -88,7 +88,7 @@ So the shape is a hill, not a slope. Ames and Flynn call it curvilinear: push to
 
 The mechanism is the part worth memorizing, because it tells you what a room is doing while it watches you.
 
-Ames decomposes the outcomes into two kinds. Social outcomes, meaning getting along: relationships, trust, people wanting you around. Instrumental outcomes, meaning getting your way: resources, results, favorable terms. Assertiveness helps one and hurts the other, which by itself would just cancel out.
+Ames breaks the outcomes into two kinds. Social outcomes, meaning getting along: relationships, trust, people wanting you around. Instrumental outcomes, meaning getting your way: resources, results, favorable terms. Assertiveness helps one and hurts the other, which by itself would just cancel out.
 
 It doesn’t cancel out, because observers weight negative information more heavily than positive. At low assertiveness, the room stops noticing that you’re pleasant and notices that you’re ineffectual. At high assertiveness, it stops noticing that you get results and notices that you’re insufferable.
 
@@ -102,7 +102,7 @@ You want to be as far up the slope as you can get without going over.
 
 Here are the numbers on the dial.
 
-Setting 1: The Frictionless No A decline with nothing attached to it. No reason, no apology, no counter-offer, no rescheduling proposal.
+Setting 1: The Frictionless No. A decline with nothing attached to it. No reason, no apology, no counter-offer, no rescheduling proposal.
 
 “Can’t take that on. Sorry to miss it.”
 
@@ -114,11 +114,11 @@ Scott’s entire technique, from Chapter 1, is Setting 1 deployed roughly eight 
 
 Setting 1 also covers the lightest holds that are not declines at all. “Let me finish the thought,” said once and without heat, is Setting 1. So is answering a Sunday-night email on Monday morning, because a setting can be delivered by behavior. What makes something Setting 1 is that nothing is explained and nobody’s conduct is mentioned.
 
-What makes this setting work is what it leaves out. An explanation hands over the conditions under which you would say yes, and a motivated person will negotiate the conditions. Oh, you’re slammed until Thursday? Perfect, Friday then. You thought you were being considerate. You were opening a file.
+What makes this setting work is what it leaves out. An explanation hands over the conditions under which you would say yes, and a motivated person will negotiate the conditions. “Oh, you’re slammed until Thursday? Perfect, Friday then.” You thought you were being considerate. You were opening a file.
 
 A reason is not owed. Most readers of this book have never once used this setting at work, and it should be the default for anything low-stakes. Cost: essentially nothing. Reactance is at its minimum, because nothing about the refusal threatens anyone’s autonomy. You are simply unavailable, which is a thing people are.
 
-Setting 2: The Named Boundary The decline plus the line it comes from. More broadly, any line, trade, price, or ask stated plainly, without commenting on anyone’s conduct. A raise request with a number in it is Setting 2. So is a calm request to your boss’s boss.
+Setting 2: The Named Boundary. The decline plus the line it comes from. More broadly, any line, trade, price, or ask stated plainly, without commenting on anyone’s conduct. A raise request with a number in it is Setting 2. So is a calm request to your boss’s boss.
 
 “I don’t pick up new work outside sprint planning. Bring it Thursday and I’ll scope it properly.”
 
@@ -128,27 +128,29 @@ Setting 2: The Named Boundary The decline plus the line it comes from. More broa
 
 Setting 1 answers a request. Setting 2 answers every future instance of it. Once you have stated a rule, the next person is asking you to break a rule, not to do a favor, and most people won’t attempt that.
 
-This is Nadia’s setting. She didn’t refuse the migration. She said “I can take it. Which of the two things you gave me last month should I drop?” and handed the arithmetic back. The rule she stated, without ever stating it, is that work arrives with a trade attached. The whole room learned it in eight seconds.
+This is Nadia’s setting. She didn’t refuse the migration. She said, “I can take it. Which of the two things you gave me last month should I drop?” and handed the arithmetic back. The rule she stated, without ever stating it, is that work arrives with a trade attached. The whole room learned it in eight seconds.
 
 Use Setting 2 for repeat asks, for anything that would set a precedent, and any time you notice you are about to explain yourself for the third time to the same person.
 
 Cost: mild, and mostly front-loaded. The first three times you state a rule it will feel enormous. It is not.
 
-Setting 3: The Documented Pushback Disagreement that leaves a record. The recap email. The written trade-off. The comment on the doc rather than in the hallway.
+Setting 3: The Documented Pushback. Disagreement that leaves a record. The recap email. The written trade-off. The comment on the doc rather than in the hallway.
 
 “Following up on this morning: as discussed, taking on the audit means the Q3 forecast moves to the eighteenth. Flagging so we can decide which one matters more. Happy either way.”
 
-Two things are happening in that message. The visible one is a scheduling question. The other is that a fact has entered the record with a date on it, available later to anyone, including you, eight months from now, being asked why the forecast was late. Documentation is not an aggressive act and should never read as one. “Flagging so we can decide” is a genuinely helpful sentence. It sits a full setting higher because written things are permanent, and permanence changes behavior. People are more careful in email. That’s the feature.
+Two things are happening in that message. The visible one is a scheduling question. The other is that a fact has entered the record with a date on it, available later to anyone, including you, eight months from now, when someone asks why the forecast was late. Documentation is not an aggressive act and should never read as one. “Flagging so we can decide” is a genuinely helpful sentence. It sits a full setting higher because written things are permanent, and permanence changes behavior. People are more careful in email. That’s the feature.
 
-Use Setting 3 when there’s a pattern, when the stakes are real, when a decision is being made that you may need to have been on record about, and any time someone tells you something in a conversation that you suspect they’d tell a third party differently.
+Use Setting 3 when there’s a pattern, when the stakes are real, when a decision is being made and you may later need to show where you stood, and any time someone tells you something in a conversation that you suspect they’d tell a third party differently.
 
 One clarification, because it will matter later: writing something down does not by itself make it Setting 3. A warm thank-you email is still Setting 2, and a routine recap of a decision nobody disputes is just hygiene. Setting 3 is writing whose job is to put a contested decision on the record.
 
 Cost: low, but not zero. Overuse reads as bureaucratic and defensive. If every conversation you have generates a confirming email, people will start being careful around you in a way you won’t enjoy.
 
-Setting 4: The Confrontation It names the other person’s conduct or pattern directly, evidence first, and asks them to account for it. Sometimes in front of someone, often not.
+Setting 4: The Confrontation. It names the other person’s conduct or pattern directly, evidence first, and asks them to account for it. Sometimes in front of someone, often not.
 
-“I want to flag something. That’s the third time this quarter my scope has moved in a channel without a conversation. I’d like to understand how that’s happening.” This is where the dial gets expensive, and where most people’s only two settings turn out to be one and four.
+“I want to flag something. That’s the third time this quarter my scope has moved in a channel without a conversation. I’d like to understand how that’s happening.”
+
+This is where the dial gets expensive, and where most people’s only two settings turn out to be one and four.
 
 Three rules for it.
 
@@ -160,17 +162,19 @@ Decide the audience on purpose. Public correction is appropriate for public harm
 
 Use Setting 4 for attacks on your work, your credit, your reputation, or your pay, the four things nobody else will defend for you. Cost: real and lasting. Afterward, behave completely normally, immediately. Assholes get remembered for the grudge, not the confrontation.
 
-Setting 5: Scorched Earth Formal complaints. Skip-levels over an unwilling manager. Legal. Leverage from an offer in hand.
+Setting 5: Scorched Earth. Formal complaints. Skip-levels over an unwilling manager. Legal. Leverage from an offer in hand.
 
-Setting 5 does not resolve situations. It converts them into processes, with their own logic, timelines and participants, and you are only one of them. Once you file, the matter stops being yours. HR is not neutral. That is an org chart, not a scandal: HR’s client is the organization, and its interest and yours are aligned until they aren’t. In most cases you will also, eventually, be leaving. Not because anyone punished you, but because working relationships rarely survive a formal complaint. Walk in having already priced your exit.
+Setting 5 does not resolve situations. It converts them into processes, with their own logic, timelines, and participants, and you are only one of them. Once you file, the matter stops being yours. HR is not neutral. That is an org chart, not a scandal: HR’s client is the organization, and its interest and yours are aligned until they aren’t. In most cases you will also, eventually, be leaving. Not because anyone punished you, but because working relationships rarely survive a formal complaint. Walk in having already priced your exit.
 
-None of which means never. Some situations are genuinely Setting 5, and a person who cannot reach it is as trapped as a person who can’t reach two. If the conduct is illegal, unsafe, or aimed at someone with less power than you, this is the correct setting and you should use it and stop reading this paragraph.
+None of which means never. Some situations are genuinely Setting 5, and a person who cannot reach it is as trapped as a person who can’t reach Setting 2. If the conduct is illegal, unsafe, or aimed at someone with less power than you, this is the correct setting and you should use it and stop reading this paragraph.
 
 Cost: your position, potentially. Price it first.
 
 ### The range you actually live in
 
-Settings 2 and 3 are where the good asshole operates on a normal Tuesday. Setting 1 is your default for noise. Setting 4 is a place you visit two or three times a year, and the rarity is what makes it work: a confrontation from someone who confronts constantly is weather, and from someone who never does, it is an event. Setting 5 you may never need. And here is the payment Chapter 2 left owing. Reactance scales with how starkly a refusal threatens someone’s freedom, so some of the blowback you brace for is a function of delivery, and delivery is yours.
+Settings 2 and 3 are where the good asshole operates on a normal Tuesday. Setting 1 is your default for noise. Setting 4 is a place you visit two or three times a year, and the rarity is what makes it work: a confrontation from someone who confronts constantly is weather, and from someone who never does, it is an event. Setting 5 you may never need.
+
+And here is the payment Chapter 2 left owing. Reactance scales with how starkly a refusal threatens someone’s freedom, so some of the blowback you brace for is a function of delivery, and delivery is yours.
 
 This is the delivery. Settings 1 and 2 are the same refusal as Setting 4 with the threat stripped out of the wrapper. Sarah’s reply one and reply four both keep the reporting workstream. Only one of them costs her anything.
 
@@ -180,7 +184,9 @@ Most of what you have been dreading as “being assertive” is Setting 4, becau
 
 You now have five settings and no idea which fights to use them on, which is a worse problem, because the most common failure here isn’t picking the wrong setting. It’s engaging at all.
 
-Three questions. They take about ten seconds and they are in this order for a reason. Does it repeat?
+Three questions. They take about ten seconds and they are in this order for a reason.
+
+Does it repeat?
 
 Is this a one-off, or is it the third time?
 
@@ -208,7 +214,7 @@ This question decides venue rather than intensity, and getting it backwards is t
 
 Public slights set public precedents. Twenty-six people watched Ryan take the reporting workstream, and twenty-six watched Sarah thank him, and the second is what they will act on. Correct a public act only in private and the precedent stands, and you have paid the emotional cost of a confrontation for none of its benefit.
 
-Private slights get handled privately. A person who takes a private matter public has not escalated the conflict, they’ve changed what the conflict is about, and the new subject is them.
+Private slights get handled privately. A person who takes a private matter public has not escalated the conflict. They have changed what the conflict is about, and the new subject is them.
 
 ### Scoring
 
@@ -232,15 +238,19 @@ One yes. Setting 1, in the room, in five words: “Let me finish the thought.”
 
 The stolen slide. Your analysis, your framing, your chart, presented by someone else in a room you’re in, with no attribution.
 
-Repeats? Assume not. Compounds? Badly, because whoever owns the framing owns the follow-up and the credit. Public? Extremely. Two yeses, and the public one sets the venue, so the correction happens in the room. Setting 2, and warm: “Glad that landed. Happy to walk through how we got to it, the underlying model’s in the doc I sent Tuesday.” Nothing anyone could call a confrontation, and the room now knows whose Tuesday it was. Chapter 8 is entirely about this.
+Repeats? Assume not. Compounds? Badly, because whoever owns the framing owns the follow-up and the credit. Public? Extremely.
 
-The fourth quick favor this week. Same person, fourth ask, none of it your job. Repeats? Obviously. Compounds? Yes, you’re becoming a resource with a routing path attached. Public? No, it’s DMs.
+Two yeses, and the public one sets the venue, so the correction happens in the room. Setting 2, and warm: “Glad that landed. Happy to walk through how we got to it. The underlying model’s in the doc I sent Tuesday.” Nothing anyone could call a confrontation, and the room now knows whose Tuesday it was. Chapter 8 is entirely about this.
+
+The fourth quick favor this week. Same person, fourth ask, none of it your job.
+
+Repeats? Obviously. Compounds? Yes, you’re becoming a resource with a routing path attached. Public? No, it’s DMs.
 
 Two yeses, private venue. Setting 2, delivered privately, about the pattern rather than this instance: “I’ve picked up a few of these this week and I need to hold my own line for a bit. Can you take this one to the team that owns it?” This person is not an adversary, and the private venue lets them hear it.
 
-The Sunday night email. Your boss, 9:40 on a Sunday, non-urgent, no stated expectation.
+The Sunday-night email. Your boss, 9:40 on a Sunday, non-urgent, no stated expectation.
 
-Repeats? Not yet. This is the first one. Compounds? Absolutely, this is the purest compounding case in the book, because your reply time on Sunday sets the expectation for every subsequent Sunday. Public? No.
+Repeats? Not yet. This is the first one. Compounds? Absolutely. This is the purest compounding case in the book, because your reply time on Sunday sets the expectation for every subsequent Sunday. Public? No.
 
 One yes, so Setting 1, and here Setting 1 means doing nothing at all. Read it Monday. Answer it Monday, at a normal hour, without mentioning the delay or apologizing for it. Most Sunday senders are just clearing their own inbox, and this boundary is set by behavior, not announcement. If it continues and becomes explicit, it’s a Setting 2 conversation. It is almost never Setting 3.
 
@@ -250,7 +260,7 @@ Notice that in four examples, the settings were 1, 2, 2, and 1. That’s the rea
 
 Chapter 1 said the safe range on this dial is narrower for some readers than for others, and that narrower is not zero. Here is the practical version.
 
-The framework doesn’t change. Questions one, two, and three are the same questions for everybody, and a repeating public compounding problem is a real problem regardless of who is experiencing it.
+The framework doesn’t change. Questions one, two, and three are the same questions for everybody, and a problem that repeats, compounds, and plays out in public is a real problem regardless of who is experiencing it.
 
 What changes is the exchange rate. If the same behavior reads a setting hotter coming from you, you are paying Setting 4 prices for Setting 3 goods. Name it that precisely, because a mispriced transaction has different remedies from an unfair one.
 
@@ -264,7 +274,7 @@ What doesn’t work is staying at zero. That was Chapter 1’s whole invoice, an
 
 ## Section 3.4: The Escalation Ladder
 
-The dial is about how hard. The ladder is about in what order, and it’s a separate skill that people who are good at the first one still routinely get wrong.
+The dial is about how hard. The ladder is about order, and it’s a separate skill that people who are good at the first one still routinely get wrong.
 
 Four rungs.
 
@@ -274,11 +284,15 @@ Rung two: the written record. It continues, so it goes in writing. Still just be
 
 Rung three: witnesses. Additional people are present or copied. Their manager. Your manager. A recap that goes to a group rather than a person.
 
-Rung four: over heads. Skip-level, HR, formal. Now the part that makes it a ladder rather than a list.
+Rung four: over heads. Skip-level, HR, formal.
+
+Now the part that makes it a ladder rather than a list.
 
 Every rung you skip becomes the story about you.
 
-Think about how you’ve heard conflict described by people who weren’t in it. “She went straight to HR over an email.” “He escalated to the VP without ever talking to me.” In both sentences the person who did something wrong has vanished. The subject is the responder, because the procedural violation is more interesting than the original one, and more recent. Climb in order, and each rung generates evidence for the next. By rung four you can describe a sequence: I raised it privately in March, I put it in writing in April, I copied his manager in May, and it’s June. That sequence makes their behavior the story, and it is very hard to argue with.
+Think about how you’ve heard conflict described by people who weren’t in it. “She went straight to HR over an email.” “He escalated to the VP without ever talking to me.” In both sentences the person who did something wrong has vanished. The subject is the responder, because the procedural violation is more interesting than the original one, and more recent.
+
+Climb in order, and each rung generates evidence for the next. By rung four you can describe a sequence: I raised it privately in March, I put it in writing in April, I copied his manager in May, and it’s June. That sequence makes their behavior the story, and it is very hard to argue with.
 
 Skip to rung four and you arrive with an accusation and no history, and the first question is why you didn’t raise it sooner. The honest answer is that you were avoiding the conversation, which is Chapter 2’s mechanism, right up to the moment it detonates.
 
@@ -286,9 +300,11 @@ There is a second reason, and it is the more common one. Rung one usually works.
 
 This is an argument, not a study. It is consistent with the research on procedural fairness, which finds that people will accept unfavorable outcomes from a process they consider fair. That research is about how organizations treat people. Running it in the other direction, at the level of one person, is this book’s inference.
 
-When you may skip rungs. Three exceptions, and they’re real.
+When you may skip rungs: three exceptions, and they’re real.
 
-Safety. If someone is in danger, you go straight to whoever can stop it. Legality. Harassment, discrimination, fraud, retaliation. These are not conflicts to be worked through in ascending order, and the private word can actively damage your position later.
+Safety. If someone is in danger, you go straight to whoever can stop it.
+
+Legality. Harassment, discrimination, fraud, retaliation. These are not conflicts to be worked through in ascending order, and the private word can actively damage your position later.
 
 Evidence at risk. If raising it privately means the record gets cleaned up first, document first and raise it second. Decent people get this one wrong: they warn someone out of courtesy and hand them a week to prepare.
 
@@ -304,7 +320,9 @@ The strategic case is stark. Aggression aimed downward is the fastest reputation
 
 Two. Attack behavior, never people. “This deadline is unworkable and here’s the arithmetic.” Not “you’re being unreasonable.”
 
-“The scope moved three times without a conversation.” Not “you’re undermining me.” Behavior can be verified, so the conversation stays about a fact. Character can only be denied, and once you make a claim about who someone is, the subject changes from what they did to whether you are being fair. You handed them that.
+“The scope moved three times without a conversation.” Not “you’re undermining me.”
+
+Behavior can be verified, so the conversation stays about a fact. Character can only be denied, and once you make a claim about who someone is, the subject changes from what they did to whether you are being fair. You handed them that.
 
 This rule is also why Setting 4 leads with evidence. It’s the same principle scaled up.
 
@@ -330,7 +348,7 @@ There is a moment in a confrontation when you can see that one more sentence wou
 
 Industries are small and time is long. Today’s adversary is next year’s hiring manager, reference call, or the person deciding which team gets the headcount, and they will remember the meeting with surprising precision.
 
-That is Scott’s actual problem. He said “that’s not my problem” to a VP in front of eight witnesses. He won the point, and he told a person with power over his career that her priorities were beneath him. It cost him nothing that day. Chapter 1 called him an unexercised option. This is what is being priced.
+That is Scott’s actual problem. He said, “That’s not my problem,” to a VP in front of eight witnesses. He won the point, and he told a person with power over his career that her priorities were beneath him. It cost him nothing that day. Chapter 1 called him an unexercised option. This is what is being priced.
 
 Five. Never lie, never fabricate, never sabotage. No inventing quotes. No misrepresenting a timeline that you know is more complicated. No selectively editing a screenshot. No quietly letting someone fail so the point makes itself.
 
@@ -342,9 +360,9 @@ Sabotage gets its own line because it tempts decent people. Letting a project fa
 
 Here is what ties all five together. Chapter 1 said it in one line.
 
-Aggression works only while it stays legible as reasonable to the people watching.
+Aggression works only while the people watching still read it as reasonable.
 
-Your objection works because bystanders think that’s fair. The moment they think that’s a lot, it starts working against you, and you get no notification when the switch flips.
+Your objection works because bystanders think, “That’s fair.” The moment they think, “That’s a lot,” it starts working against you, and you get no notification when the switch flips.
 
 The Code keeps you on the right side of that line without computing it in the moment, which matters because the moment is when you can least compute anything. Punch down and you lose the room. Attack the person and it becomes a personality conflict. Overshoot and you look disproportionate. Humiliate and you look cruel. Lie and none of it works again.
 
@@ -364,9 +382,11 @@ And those people paid for a crime that never happened. They tried to repair the 
 
 That is reassuring and expensive at once. The nausea after finally pushing back, the replaying at eleven at night, the urge to send a warm follow-up in the morning: that is a documented error, and acting on it costs money. Part of the cause is that counterparts perform discomfort. Ames and Wazlawek call it strategic umbrage, displays of offense deployed to make the other side back down. They found it was common in real negotiations and linked it directly to the illusion. Some of the wounded reaction you get when you hold a line is theater, and you have been settling with it.
 
-Chapter 7 deals with people who wear you down. For now, one rule: never renegotiate against a facial expression. If someone is genuinely aggrieved, they will say so in words, and words you can answer. So if you can’t trust the feeling, watch four signals instead. None of them is an emotion.
+Chapter 7 deals with people who wear you down. For now, one rule: never renegotiate against a facial expression. If someone is genuinely aggrieved, they will say so in words, and words you can answer.
 
-You’re using Setting 3 on question-one situations. Documentation for a one-off. A recap email about a meeting that ran long. If your written record is growing faster than your actual problems, the tool has stopped being a tool.
+So if you can’t trust the feeling, watch four signals instead. None of them is an emotion.
+
+You’re using Setting 3 on one-off situations. Documentation for a one-off. A recap email about a meeting that ran long. If your written record is growing faster than your actual problems, the tool has stopped being a tool.
 
 You’re enjoying it more than the outcome. Watch the twenty minutes after a confrontation. If the outcome is achieved and you are still polishing what you said, it stopped being instrumental somewhere and you didn’t notice.
 
@@ -378,7 +398,7 @@ That last one is the most reliable, and the only one introspection can’t fake.
 
 If they used to and have stopped, they have made an assessment, and people with less power than you assess very accurately, because their week depends on it.
 
-One more finding. In Ames’s work on managers, miscalibration was remarkably consistent: a manager seen as pushing too hard, or too little, with one group, say customers, was three to four times as likely as other managers to be seen the same way with suppliers, superiors or subordinates.
+One more finding. In Ames’s work on managers, miscalibration was remarkably consistent: a manager seen as pushing too hard or too little with one group, customers for instance, was three to four times as likely as other managers to be seen the same way with suppliers, superiors, or subordinates.
 
 It travels. If you have turned into the bad kind, it is not in one relationship where the person had it coming. It is in all of them.
 
@@ -406,15 +426,15 @@ Two sentences. Do not retract the position, because the position was probably ri
 
 Good assholes repair. Toxic ones double down.
 
-That is close to the whole difference. The person who has never said that sentence does not have perfect judgment. They have decided that being wrong costs more than being feared, which is a trade that works until the reorg.
+That is close to the whole difference. The person who has never said that sentence does not have perfect judgment. They have decided that admitting a mistake costs more than being feared, which is a trade that works until the reorg.
 
 ## Section 3.7: The Notation
 
-That’s the framework: five settings, three questions, four rungs, five rules. This is the last chapter that asks you to think in the abstract. From here it is application, and most chapters come with scripts, verbatim, for email, chat and the moment in the room.
+That’s the framework: five settings, three questions, four rungs, five rules. This is the last chapter that asks you to think in the abstract. From here it is application, and most chapters come with scripts, verbatim, for email, chat, and the moment in the room.
 
 Every script is tagged, because the script is downstream of the setting. Each one ends with a Calibration Check: the setting it is written at, the rung it assumes, and two variants, a firmer version and a lighter one, each tagged with its own setting. Usually that is one setting up and one down, though sometimes the firmer version keeps the setting and changes the channel or audience. Take the lighter version seriously. It is the one you’ll need most often and would never write yourself.
 
-Keep the two scales separate in your head, because they measure different things. The dial measures force applied to the other person: how much a move challenges what they did or want. It does not measure the stakes of the conversation, and it does not measure the channel. The ladder measures how far a dispute has travelled. So a calm request to your boss’s boss is low on the dial and high on the ladder, Setting 2 on Rung 4, and a sharp question about a pattern, asked in private, is high on the dial and low on the ladder, Setting 4 on Rung 1. Moves that are not part of any dispute, like an ask, an update, a memo, an offer, or a resignation, sit on Rung 1, because nothing has travelled anywhere.
+Keep the two scales separate in your head, because they measure different things. The dial measures force applied to the other person: how much a move challenges what they did or want. It does not measure the stakes of the conversation, and it does not measure the channel. The ladder measures how far a dispute has traveled. So a calm request to your boss’s boss is low on the dial and high on the ladder, Setting 2 on Rung 4, and a sharp question about a pattern, asked in private, is high on the dial and low on the ladder, Setting 4 on Rung 1. Moves that are not part of any dispute, like an ask, an update, a memo, an offer, or a resignation, sit on Rung 1, because nothing has traveled anywhere.
 
 In the audio, every check is read the same way: the setting and rung first, then the dial-up variant with its setting, then the dial-down variant with its setting.
 
@@ -422,13 +442,13 @@ You now speak the notation. When Chapter 6 calls a decline Setting 2, Rung 1, yo
 
 ### The whole framework in one minute
 
-The dial has five settings. One, the frictionless no: nothing explained. Two, the named boundary: a line, a trade or a price, said plainly. Three, the documented pushback: a contested decision put in writing. Four, the confrontation: someone’s conduct named, evidence first. Five, scorched earth: a formal process or outside leverage.
+The dial has five settings. One, the frictionless no: nothing explained. Two, the named boundary: a line, a trade, or a price, said plainly. Three, the documented pushback: a contested decision put in writing. Four, the confrontation: someone’s conduct named, evidence first. Five, scorched earth: a formal process or outside leverage.
 
 Three questions pick the setting. Does it repeat? Does it compound? Does anyone see it? The third one decides the venue, not the force.
 
 The ladder has four rungs, climbed in order: the private word, the written record, witnesses, over heads. Skip only for safety, legality, or evidence at risk.
 
-And five rules keep you good: punch sideways or up, never down; attack behavior, never people; use minimum force; leave exits open; never lie, fabricate or sabotage.
+And five rules keep you good: punch sideways or up, never down; attack behavior, never people; use minimum force; leave exits open; never lie, fabricate, or sabotage.
 
 Sarah’s problem at 11:24 on a Tuesday was never nerve. She had five replies available and three of them would have worked, and she sent a sixth one that wasn’t on the dial at all.
 
