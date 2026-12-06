@@ -107,9 +107,11 @@ ______________________________________________
 
 One document. Fifteen minutes, once a week, and Friday is the obvious slot only because the week is still legible on a Friday and is entirely gone by Monday. Four questions per entry, and the crudeness is deliberate:
 
-What shipped. What it moved. Who benefited. What you blocked or declined. That is the whole instrument. It fits in whatever document or note you already open without thinking, and the format matters far less than making the entry while the week is still in your head. Keep it on company systems. A brag file is a professional record of work performed, not an excuse to copy proprietary code, client lists or roadmaps to a personal drive, which can compromise both your standing and your exit.
+What shipped. What it moved. Who benefited. What you blocked or declined.
 
-The fifteen minutes is a real constraint, not a modest estimate. A system that takes forty-five minutes gets built beautifully in January and abandoned by February, and an abandoned document is worse than none because it also carries the guilt of something you are failing at. So why do this in a week where nothing is at stake? Because it is the same fifteen minutes, paid three times.
+That is the whole instrument. It fits in whatever document or note you already open without thinking, and the format matters far less than making the entry while the week is still in your head. Keep it on company systems. A brag file is a professional record of work performed, not an excuse to copy proprietary code, client lists, or roadmaps to a personal drive, which can compromise both your standing and your exit.
+
+The fifteen minutes is a real constraint, not a modest estimate. A system that takes forty-five minutes gets built beautifully in January and abandoned by February, and an abandoned document is worse than none because it also carries the guilt of something you are failing at. So why do this in a week when nothing is at stake? Because it is the same fifteen minutes, paid three times.
 
 Your review. The version of Sarah with a running document walks into that November meeting and hands Marcus something to write from, which converts him from a man reconstructing a year into a man with source material. That is the near payoff and the smallest of the three.
 
@@ -420,7 +422,7 @@ Five scripts, each followed by its Calibration Check. The first two are spoken i
 
 One. In-meeting reclamation. For work presented in the room under somebody else’s pronoun.
 
-“Glad that’s holding up. I rebuilt it from the raw export in February, worth checking the same region again before next quarter.”
+“Glad that’s holding up. I rebuilt it from the raw export in February. Worth checking the same region again before next quarter.”
 
 **Calibration Check**
 
@@ -464,7 +466,9 @@ Setting 4, Rung 3. Dial up, still Setting 4: bring the artifacts attached rather
 
 Six scripts, each followed by its Calibration Check in the fixed order. No multi-round scripts this chapter. The first two are spoken in the moment, and are worth saying out loud once, alone, before you need them for real, the same discipline this book has asked of every live script since Chapter 6. The rest are written, so they can carry a bit more structure, since a keyboard buys you time a room does not.
 
-One. The standard recap. For every consequential exchange, sent the same way regardless of who it goes to. “Following up on our call. My understanding is that CDO will take ownership of the exceptions queue starting this week. Reply if I’ve got anything wrong here.”
+One. The standard recap. For every consequential exchange, sent the same way regardless of who it goes to.
+
+“Following up on our call. My understanding is that CDO will take ownership of the exceptions queue starting this week. Reply if I’ve got anything wrong here.”
 
 **Calibration Check**
 
@@ -488,11 +492,11 @@ Setting 4, Rung 1. Dial up, still Setting 4: bring the artifacts themselves rath
 
 Four. The tone-attack and memory-attack answer. For “that’s not how I remember it” or any version of the counter-move that disputes your account rather than addressing it.
 
-“That’s alright, I’ve still got your message from right after the call if it helps. Either way, let’s write down what we’re doing from here so we’re both working from the same page.”
+“That’s all right. I’ve still got your message from right after the call, if it helps. Either way, let’s write down what we’re doing from here so we’re both working from the same page.”
 
 **Calibration Check**
 
-Setting 2, Rung 1. Dial up, Setting 3, Rung 2: send the written version straight after the conversation, however it went. Dial down, still Setting 2: skip the offer of evidence and go straight to agreeing a written path forward.
+Setting 2, Rung 1. Dial up, Setting 3, Rung 2: send the written version straight after the conversation, however it went. Dial down, still Setting 2: skip the offer of evidence and go straight to agreeing on a written path forward.
 
 Five. The upward recap. For confirming a decision with your own manager, in writing, without it reading as suspicion.
 
@@ -522,7 +526,9 @@ One. The pre-escalation notice. For telling your boss before you go over his hea
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a date: name the deadline you are working against, if a real one makes the delay costly. Dial down, still Setting 2, lighter: fold the notice into your next regular one-on-one rather than asking for a separate slot.
 
-Two. The skip-level opener. For the room itself, structured to survive being repeated back to anyone. “There’s a gap in how we hand off scope between teams, the same gap that let the exceptions queue reverse itself a few weeks back. I’ve written a one-page fix and my manager agrees it’s right, but neither of us has the standing to get it in front of the right group on our own. I’d like it on next quarter’s agenda.”
+Two. The skip-level opener. For the room itself, structured to survive being repeated back to anyone.
+
+“There’s a gap in how we hand off scope between teams, the same gap that let the exceptions queue reverse itself a few weeks back. I’ve written a one-page fix and my manager agrees it’s right, but neither of us has the standing to get it in front of the right group on our own. I’d like it on next quarter’s agenda.”
 
 **Calibration Check**
 
@@ -544,7 +550,9 @@ Four. The sponsor ask. For peacetime, addressed to someone whose visibility with
 
 Setting 2, Rung 1. Dial up, still Setting 2, more specific: name the room or decision where their mention would matter, if you know one is coming. Dial down, Setting 1: drop the second half and simply ask for their read, if the relationship is still new.
 
-Five. The formal-complaint framing. Held in reserve, structure only, for the case that reaches Setting 5 and needs to survive being handed to someone who was in none of the rooms where any of it happened. Pattern: one sentence stating what has recurred and over what period. Evidence: dated entries from the decision log, each cross-referenced to an artifact that exists independently of your own account. Prior attempts to resolve: what was raised, when, and with what result. Specific ask: the outcome requested, stated as an action rather than as a punishment.
+Five. The formal-complaint framing. Held in reserve, structure only, for the case that reaches Setting 5 and needs to survive being handed to someone who was in none of the rooms where any of it happened.
+
+Pattern: one sentence stating what has recurred and over what period. Evidence: dated entries from the decision log, each cross-referenced to an artifact that exists independently of your own account. Prior attempts to resolve: what was raised, when, and with what result. Specific ask: the outcome requested, stated as an action rather than as a punishment.
 
 **Calibration Check**
 
@@ -566,15 +574,13 @@ One. The Friday entry. Not a spoken line. This is the only script in this book t
 
 Week of [date].
 
-Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who benefited: [named person or team]. Declined or absorbed: [what, why, and what it cost]. Each line is either specific or blank. A blank line is honest and takes no time. A line saying various ongoing work is worse, because in November it will read as busy and nothing more. It is Setting 1 on Rung 1, a private act with nobody on the other end, and the thin entry made every week beats the complete one made twice a year.
+Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who benefited: [named person or team]. Declined or absorbed: [what, why, and what it cost]. Each line is either specific or blank. A blank line is honest and takes no time. A line saying “various ongoing work” is worse, because in November it will read as busy and nothing more. It is Setting 1 on Rung 1, a private act with nobody on the other end, and the thin entry made every week beats the complete one made twice a year.
 
 **Calibration Check**
 
 Setting 1, Rung 1. Dial up, still Setting 1, fuller: every claim carries a link, and every number its source and range. Keep this version in the six months before a promotion cycle. Dial down, still Setting 1: two lines, shipped and declined, on a week with no fifteen minutes to spare.
 
-Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next:
-
-Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
+Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
 
 Sent on a schedule, with no preamble asking whether it is useful and no apology for the length. If it goes to the skip-level too, it goes to both at once and openly, because a version your manager discovers later is a very different document from one he was copied on. It is a named, visible claim, so Setting 2, and it escalates nothing, so Rung 1. Whatever the cadence, keep the number.
 
@@ -596,7 +602,7 @@ Four. The stakeholder-quote ask. “That landed well on your side, from what I c
 
 This is the lowest-friction script in the chapter and the one most readers will skip, although the return per second is higher than anything else here. People say yes to it at a surprising rate, for the reason Chapter 5 gave about direct requests, and what you get back is checkable evidence in somebody else’s words.
 
-Say why you are asking. The honesty is not a courtesy, it is what keeps the move inside the Code, and a request that hides its purpose is one you would not want described back to the person accurately.
+Say why you are asking. The honesty is not a courtesy. It is what keeps the move inside the Code, and a request that hides its purpose is one you would not want described back to the person accurately.
 
 **Calibration Check**
 

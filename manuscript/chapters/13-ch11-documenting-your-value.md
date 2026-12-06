@@ -6,11 +6,11 @@ Chapter promise: You’ll build a system that makes your impact undeniable at ex
 
 ## Section 11.1: The Review That Erased a Year
 
-Tuesday, 9:40 in the morning, late November, about six weeks after a proposal Sarah wrote finally made it onto next quarter’s steering agenda, and the review form is already open on Marcus’s laptop when she sits down.
+Tuesday, 9:40 in the morning, late November. It is about six weeks since Sarah’s proposal made it onto next quarter’s steering agenda, and the review form is already open on Marcus’s laptop when she sits down.
 
 He turns the screen a few degrees toward her, which he does not have to do and which nobody above him does. He has read her self-assessment, the one she wrote on Sunday night in forty minutes because there was nothing to write it from except memory, and he says it was helpful, and he means that too.
 
-Then he starts typing into the box at the top, the one the form calls Overall Summary, and Sarah watches the words arrive.
+Then he starts typing into the box at the top, the one the form calls “Overall Summary,” and Sarah watches the words arrive.
 
 Reliable.
 
@@ -22,7 +22,7 @@ He stops there. He reads it back, nods at it, and moves down the form to the rat
 
 What is not in the box: the deadline tracker three departments have been running on since March, three and a half hours of her week, every week, because the official one has been wrong that whole time. The eleven cross-team requests she absorbed in five months before she learned to stop. The exceptions queue and what it cost her every week until somebody wrote down who owned it. The proposal now sitting on the steering agenda, which exists because she noticed a structural gap nobody else had bothered to name and then spent four attempts getting it in front of someone who could act on it. Any of that, written down in that box in any form at all, is a sentence about scope, or strategy, or judgment. None of it is there.
 
-“Anything from the last few months you want me to make sure lands in here?” Marcus asks, and this is the part Sarah will think about for a week afterward, because he asks it generously and she has nothing to hand him. She says something about the steering agenda. He says right, that was good, that was a good catch, and types nothing, because a thing somebody says out loud in a review is not evidence and he has eleven of these to write.
+“Anything from the last few months you want me to make sure lands in here?” Marcus asks, and this is the part Sarah will think about for a week afterward, because he asks it generously and she has nothing to hand him. She says something about the steering agenda. He says, “Right, that was good, that was a good catch,” and types nothing, because a thing somebody says out loud in a review is not evidence and he has eleven of these to write.
 
 The one specific item he raises unprompted, gently, framed as a development area rather than a problem, is the Q3 forecast that went four days late back in the spring. Nobody mentioned it at the time. Sarah had assumed that meant nobody noticed. She leaves with a rating identical to last year’s and two adjectives that describe a dependable pair of hands.
 
@@ -38,7 +38,7 @@ So here is what happened in that room. Marcus recalled the last six weeks in rea
 
 Your year does not exist in your manager’s memory. It exists in whatever you wrote down.
 
-So the fix is not a better manager, and not a better self-assessment written on a Sunday night in November. It is a system that runs all year at a cost low enough that you will actually run it, so the person holding the form has something to write from besides his own recall. Part 4 does not work without it. The money conversation, the promotion campaign and the exit all run on the same file, and none of them can be assembled retroactively once you are already in the room.
+So the fix is not a better manager, and not a better self-assessment written on a Sunday night in November. It is a system that runs all year at a cost low enough that you will actually run it, so the person holding the form has something to write from besides his own recall. Part 4 does not work without it. The money conversation, the promotion campaign, and the exit all run on the same file, and none of them can be assembled retroactively once you are already in the room.
 
 ## Section 11.2: The Brag Document
 
@@ -46,9 +46,11 @@ So the fix is not a better manager, and not a better self-assessment written on 
 
 One document. Fifteen minutes, once a week, and Friday is the obvious slot only because the week is still legible on a Friday and is entirely gone by Monday. Four questions per entry, and the crudeness is deliberate:
 
-What shipped. What it moved. Who benefited. What you blocked or declined. That is the whole instrument. It fits in whatever document or note you already open without thinking, and the format matters far less than making the entry while the week is still in your head. Keep it on company systems. A brag file is a professional record of work performed, not an excuse to copy proprietary code, client lists or roadmaps to a personal drive, which can compromise both your standing and your exit.
+What shipped. What it moved. Who benefited. What you blocked or declined.
 
-The fifteen minutes is a real constraint, not a modest estimate. A system that takes forty-five minutes gets built beautifully in January and abandoned by February, and an abandoned document is worse than none because it also carries the guilt of something you are failing at. So why do this in a week where nothing is at stake? Because it is the same fifteen minutes, paid three times.
+That is the whole instrument. It fits in whatever document or note you already open without thinking, and the format matters far less than making the entry while the week is still in your head. Keep it on company systems. A brag file is a professional record of work performed, not an excuse to copy proprietary code, client lists, or roadmaps to a personal drive, which can compromise both your standing and your exit.
+
+The fifteen minutes is a real constraint, not a modest estimate. A system that takes forty-five minutes gets built beautifully in January and abandoned by February, and an abandoned document is worse than none because it also carries the guilt of something you are failing at. So why do this in a week when nothing is at stake? Because it is the same fifteen minutes, paid three times.
 
 Your review. The version of Sarah with a running document walks into that November meeting and hands Marcus something to write from, which converts him from a man reconstructing a year into a man with source material. That is the near payoff and the smallest of the three.
 
@@ -62,9 +64,9 @@ That is the actual argument for the weeks when nothing is happening, and those w
 
 Outcomes over activity. Artifacts over adjectives. Links over claims.
 
-An entry that says worked on the migration is a description of where your time went and is worth nothing to anybody, including you, in eight months. An entry that says cut the reconciliation step out of the migration handoff, saved the ops team roughly a day a month, doc linked is evidence. The difference between them is about twenty seconds of typing, and it is entirely front-loaded: the version with the number and the link is easy to write on Friday and impossible to write in November.
+An entry that says “worked on the migration” is a description of where your time went and is worth nothing to anybody, including you, in eight months. An entry that says “cut the reconciliation step out of the migration handoff, saved the ops team roughly a day a month, doc linked” is evidence. The difference between them is about twenty seconds of typing, and it is entirely front-loaded: the version with the number and the link is easy to write on Friday and impossible to write in November.
 
-The test, if you want one line to hold yourself to: an entry with no number, no artifact, and no named beneficiary is a feeling about your week rather than a record of it. Feelings are fine and this is not the place for them.
+The test, if you want one line to hold yourself to: an entry with no number, no artifact, and no named beneficiary is a feeling about your week rather than a record of it. Feelings are fine, but this is not the place for them.
 
 ### The section most people skip
 
@@ -74,13 +76,13 @@ Log what you declined. Log what you absorbed. Log what got taken.
 
 Every instinct in a competent, decent person says this is score-keeping, exactly the small, self-serving behavior you have spent a career not exhibiting. Take that instinct seriously, and then overrule it, for a reason Chapter 3 already gave you.
 
-The three-question test opens with does it repeat, and you cannot answer that from memory. Memory is terrible at frequency and excellent at intensity, so the request that stung once feels constant, and the one that arrives quietly every Tuesday for a year never registers as a pattern. Nadia’s note of what she has declined this quarter is four lines long, because a redirect is not a decline and a meeting she skipped was never work she turned down. Four lines is what an accurate count looks like. She brings it to her review, where her manager now expects it, because it is the most useful document anyone hands him all cycle: a short, dated, unemotional list of things this person judged were not the best use of her, each with a reason. Nobody reads that and thinks difficult. They think this person makes decisions.
+The three-question test opens with “Does it repeat?” and you cannot answer that from memory. Memory is terrible at frequency and excellent at intensity, so the request that stung once feels constant, and the one that arrives quietly every Tuesday for a year never registers as a pattern. Nadia’s note of what she has declined this quarter is four lines long, because a redirect is not a decline and a meeting she skipped was never work she turned down. Four lines is what an accurate count looks like. She brings it to her review, where her manager now expects it, because it is the most useful document anyone hands him all cycle: a short, dated, unemotional list of things this person judged were not the best use of her, each with a reason. Nobody reads that and thinks “difficult.” They think, “This person makes decisions.”
 
-The declined-work section is not a grievance file, and the tone difference is the whole thing. Declined the Meridian comparison build, pointed to the marketing library, protected the forecast week is a record of a judgment call. Derek would not leave me alone about Meridian is a complaint. Same event, and only one of them is something you would be comfortable having read back to you, which is the transparency test from Chapter 10 pointed at your own file.
+The declined-work section is not a grievance file, and the tone difference is the whole thing. “Declined the Meridian comparison build, pointed to the Marketing library, protected the forecast week” is a record of a judgment call. “Derek would not leave me alone about Meridian” is a complaint. Same event, and only one of them is something you would be comfortable having read back to you, which is the transparency test from Chapter 10 pointed at your own file.
 
 Then the harder half. Log the invisible work, with its cost attached. Chapter 5 gave you three legitimate outcomes for absorbed work: formalize it, redistribute it, or keep it on purpose as an investment. Keeping it on purpose only works if the investment is visible somewhere, because in November a deliberate investment nobody can see looks exactly like work that simply happened to you. Sarah’s tracker is either three and a half hours a week of evidence that she holds up the reporting function, or three and a half hours a week that has never appeared in a document anyone reads. Same work. What decides which is about ninety seconds of typing on a Friday.
 
-So the entry reads with dates and hours in it. Deadline tracker, three departments, since March, about three and a half hours a week. That is the sentence Chapter 5 promised would take somebody else three weeks to reconstruct and you ten minutes, and this is where you actually build it rather than just being told it matters.
+So the entry has dates and hours in it: “Deadline tracker, three departments, since March, about three and a half hours a week.” That is the sentence Chapter 5 promised would take somebody else three weeks to reconstruct and you ten minutes, and this is where you actually build it rather than just being told it matters.
 
 ### One document, not five
 
@@ -88,7 +90,7 @@ You are now holding fewer things than you were at the end of Chapter 10, not mor
 
 The duration record from Chapter 4, the dates and hours that let you say the last three comparable builds took six weeks, is a section of this document, not a separate file.
 
-The Energy Ledger from Chapter 2, sorting work into Portfolio, Showroom, Investment and Donation, is the lens that tells you which entries are worth writing down, and it needs no page of its own. Nadia’s declined-work note is the declined-work section.
+The Energy Ledger from Chapter 2, sorting work into Portfolio, Showroom, Investment, and Donation, is the lens that tells you which entries are worth writing down, and it needs no page of its own. Nadia’s declined-work note is the declined-work section.
 
 Which leaves one document, four questions, fifteen minutes a week. The decision log from Chapter 9 stays separate, because it records what other people decided, dated at the moment of decision. This one records what you did and what it was worth. Five minutes plus fifteen is the entire ongoing cost of everything Parts 3 and 4 ask you to maintain.
 
@@ -114,7 +116,7 @@ The tracker is a time claim and a risk claim, and it is worth more as the second
 
 Ranges rather than points. Attributions rather than claims of sole authorship. Both of these feel like they weaken the case and both of them are what makes it survive contact with somebody senior.
 
-“Roughly a day a month, and that’s the ops team’s estimate, not mine” is stronger than “saved forty hours a month,” because the first can be checked and the second invites someone else to check it later, without you in the room. “I built the pivot the analysis ran on, Priya’s team did the modeling” is stronger than a claim to the whole thing, for the reason Chapter 8 gave about accounts the other participants would dispute.
+“Roughly a day a month, and that’s the ops team’s estimate, not mine” is stronger than “saved forty hours a month,” because the first can be checked and the second invites someone else to check it later, without you in the room. “I built the pivot the analysis ran on; Priya’s team did the modeling” is stronger than a claim to the whole thing, for the reason Chapter 8 gave about accounts the other participants would dispute.
 
 The Code has been pointed outward for ten chapters. Rule five, never lie, never fabricate, never sabotage, has been about what you do to other people. This is the first time in this book it points at your own file.
 
@@ -154,7 +156,7 @@ Look at what the moves in this book actually were, described the way you would d
 
 Nadia’s seventeen words in the staff meeting, “I can take it. Which of the two things you gave me last month should I drop?”, is a capacity decision made out loud in front of witnesses, referred upward for a ruling by the person who owns the priorities. Written down honestly, that is a person managing a portfolio.
 
-Sarah declining the Meridian comparison and pointing at the marketing library is a routing decision that protected a committed delivery date and got the requester a faster answer than she could have given him.
+Sarah declining the Meridian comparison and pointing at the Marketing library is a routing decision that protected a committed delivery date and got the requester a faster answer than she could have given him.
 
 The trade-off from Chapter 4, accepting the work and asking what it displaces, is a sequencing decision. The charter from Chapter 5 is a scope agreement. The exceptions queue getting a written owner is a cost reallocation.
 
@@ -184,7 +186,7 @@ Third, and most useful: look up. Every person one and two levels above you does 
 
 Translation: at every level above yours, describing your own work accurately and on a schedule is not a lapse in modesty. It is the job.
 
-The trap this section exists to prevent is the one that costs money. Visibility without boundaries makes you the person everybody knows is capable and available. Visibility multiplies whatever is already true about your capacity. Applied to someone with a charter, a trade-off habit and a declined-work section, it multiplies into scope and money. Applied to someone who still says yes reflexively, it multiplies into more work at the same salary. Part 2 and Part 4 run together or not at all.
+The trap this section exists to prevent is the one that costs money. Visibility without boundaries makes you the person everybody knows is capable and available. Visibility multiplies whatever is already true about your capacity. Applied to someone with a charter, a trade-off habit, and a declined-work section, it multiplies into scope and money. Applied to someone who still says yes reflexively, it multiplies into more work at the same salary. Part 2 and Part 4 run together or not at all.
 
 ## Section 11.6: Scripts
 
@@ -194,15 +196,13 @@ One. The Friday entry. Not a spoken line. This is the only script in this book t
 
 Week of [date].
 
-Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who benefited: [named person or team]. Declined or absorbed: [what, why, and what it cost]. Each line is either specific or blank. A blank line is honest and takes no time. A line saying various ongoing work is worse, because in November it will read as busy and nothing more. It is Setting 1 on Rung 1, a private act with nobody on the other end, and the thin entry made every week beats the complete one made twice a year.
+Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who benefited: [named person or team]. Declined or absorbed: [what, why, and what it cost]. Each line is either specific or blank. A blank line is honest and takes no time. A line saying “various ongoing work” is worse, because in November it will read as busy and nothing more. It is Setting 1 on Rung 1, a private act with nobody on the other end, and the thin entry made every week beats the complete one made twice a year.
 
 **Calibration Check**
 
 Setting 1, Rung 1. Dial up, still Setting 1, fuller: every claim carries a link, and every number its source and range. Keep this version in the six months before a promotion cycle. Dial down, still Setting 1: two lines, shipped and declined, on a week with no fifteen minutes to spare.
 
-Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next:
-
-Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
+Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
 
 Sent on a schedule, with no preamble asking whether it is useful and no apology for the length. If it goes to the skip-level too, it goes to both at once and openly, because a version your manager discovers later is a very different document from one he was copied on. It is a named, visible claim, so Setting 2, and it escalates nothing, so Rung 1. Whatever the cadence, keep the number.
 
@@ -224,7 +224,7 @@ Four. The stakeholder-quote ask. “That landed well on your side, from what I c
 
 This is the lowest-friction script in the chapter and the one most readers will skip, although the return per second is higher than anything else here. People say yes to it at a surprising rate, for the reason Chapter 5 gave about direct requests, and what you get back is checkable evidence in somebody else’s words.
 
-Say why you are asking. The honesty is not a courtesy, it is what keeps the move inside the Code, and a request that hides its purpose is one you would not want described back to the person accurately.
+Say why you are asking. The honesty is not a courtesy. It is what keeps the move inside the Code, and a request that hides its purpose is one you would not want described back to the person accurately.
 
 **Calibration Check**
 
@@ -234,7 +234,7 @@ Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask a specific person b
 
 ### Dial down for
 
-Cultures with strong humility norms, where a monthly update to two people reads as campaigning. Same system, quieter distribution. The document does not change at all, the routing does, and in the quietest version the monthly update goes to one person and the review prep memo does all the work once a year.
+Cultures with strong humility norms, where a monthly update to two people reads as campaigning. Same system, quieter distribution. The document does not change at all. The routing does, and in the quietest version the monthly update goes to one person and the review prep memo does all the work once a year.
 
 One honest exception: if you work somewhere small or flat, where the person who decides your pay is in the same three conversations as you every day and has watched most of your year, the ambient visibility layer is noise and will read as noise. The system reduces to the Friday entry, which you should keep anyway, because it was also for the version of you talking to somebody who has never met you, in a year you have not planned for yet.
 
@@ -248,9 +248,9 @@ Any period following the kind of conflict Part 3 was about. A record built befor
 
 ### Failure modes
 
-The document started in November. The most common failure by a distance. A file assembled the week before a review is a reconstruction, and Chapter 4 explained why those are unreliable: memory is bad at duration and worse at frequency, so you produce a list of whatever was recent or dramatic, the same distortion your manager is already applying. Two people applying the same bias to the same year does not cancel out.
+The document started in November. The most common failure by a wide margin. A file assembled the week before a review is a reconstruction, and Chapter 4 explained why those are unreliable: memory is bad at duration and worse at frequency, so you produce a list of whatever was recent or dramatic, the same distortion your manager is already applying. Two people applying the same bias to the same year does not cancel out.
 
-Padding. The Code, pointed at your own file. One inflated claim does not cost you that claim, it costs you the reader’s trust in everything around it, and the reader is usually the person with the most access to the underlying systems.
+Padding. The Code, pointed at your own file. One inflated claim does not cost you that claim. It costs you the reader’s trust in everything around it, and the reader is usually the person with the most access to the underlying systems.
 
 Updates with no metrics. Five bullets of activity is a status report. Status reports are read once, forgotten immediately, and forwarded never.
 
