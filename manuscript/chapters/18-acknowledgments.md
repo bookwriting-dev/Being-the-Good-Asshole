@@ -8,4 +8,4 @@ Thank you to the early readers who told me honestly when a chapter's advice soun
 
 And thank you to everyone still fixing someone else's slides on a Friday night. This book was for you before it was for anyone else.
 
-D.J. Kearney
+D. J. Kearney

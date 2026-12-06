@@ -2,12 +2,12 @@
 
 *Not narrated. Updated in Phase 5 (December 2026) to match the revised manuscript in `manuscript/chapters/`.*
 
-**The Good Asshole's Playbook: Scripts and Strategies for Workplace Survival**
+**The Good As\*hole's Playbook: Scripts and Strategies for Workplace Survival**
 Written by D. J. Kearney. Unabridged.
 
 **Total words: 78,646. Estimated finished audio: about 8 hours 27 minutes** at 155 words per minute.
 
-> Open decision (D1): the title's spelling on the cover (As\*hole or Asshole). The narrated title is spoken the same either way, but the cover text must match the audio credits exactly. Confirm before recording the credits.
+> Title spelling (D1, decided by Dustin on 6 Dec 2026): **As\*hole** with the asterisk on the cover, the store title, the credits text and the companion PDF. The narrator says the full word, "Asshole's".
 
 ## Technical deliverables (ACX and Author's Republic)
 

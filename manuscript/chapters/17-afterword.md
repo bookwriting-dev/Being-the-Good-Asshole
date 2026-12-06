@@ -14,4 +14,4 @@ Your decency was what an unpriced system was consuming for free. You do not need
 
 If somebody came to mind while you were reading, somebody still fixing everyone else’s slides on a Friday evening without knowing there was a name for what was happening to them, hand them the book. That was always allowed. It was, in fact, the point.
 
-D.J. Kearney
+D. J. Kearney
