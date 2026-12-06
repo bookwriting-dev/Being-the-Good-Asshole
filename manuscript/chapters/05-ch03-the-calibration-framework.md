@@ -70,11 +70,11 @@ Daniel Ames has spent most of a career on a single question: how hard people pus
 
 Start with the one that reorganizes everything.
 
-Working with Francis Flynn, Ames collected reports from former coworkers on several hundred people: subordinates, peers, managers, describing strengths and weaknesses. Then they analyzed the weakness comments, nearly five hundred of them, and counted what people actually complain about.
+Working with Francis Flynn, Ames collected reports from former coworkers on a hundred and sixty-eight MBA students, describing each one’s strengths and weaknesses. Then they analyzed the weakness comments, more than four hundred of them, and counted what people actually complain about.
 
 The single most common word was assertive. It showed up in over seven percent of weakness comments, twice as often as the runner-up. When coders went through and assessed content rather than vocabulary, assertiveness appeared as a theme in more than half of them. Conscientiousness was eighteen percent. Intelligence and charisma were each under one percent.
 
-In a companion study on several hundred managers, assertiveness came up as a leadership weakness more often than conscientiousness, intelligence, and charisma combined.
+Put another way, assertiveness came up as a weakness more often than conscientiousness, intelligence, and charisma combined.
 
 That’s striking on its own. This next part is the one that matters.
 
@@ -96,7 +96,7 @@ It doesn’t cancel out, because of how observers watch. People weight negative 
 
 A room only looks at whichever of your two failures is currently louder. You don’t get credit for the other side of the trade. That’s the entire reason a dial has to have numbers on it.
 
-And then the number that should be printed on the inside cover of this book. In a separate study, Ames had professionals describe the worst leaders they had ever worked for, more than two hundred and fifty of them, and coded the descriptions. Then he did the same for effective leaders. The distributions look nothing alike. Failed leaders cluster at the two ends. Thirty-five percent of them were rated at one extreme or the other on assertiveness, against thirteen percent of effective ones. Careers are damaged at the extremes. Chapter 1 asserted that after the staff meeting. It is now a measurement.
+And then the number that should be printed on the inside cover of this book. In a separate study, Ames had more than two hundred and seventy professionals describe the worst leader they had ever worked for, and the best, and coded the descriptions. Assertiveness was a clear theme in nearly half of the worst-leader descriptions, against about a quarter of the best. And the worst leaders were the ones out at the two ends, pushing far too little or far too hard. Careers are damaged at the extremes. Chapter 1 asserted that after the staff meeting. It is now a measurement.
 
 Note carefully what that finding does and does not say, because I’d rather you have the accurate version. Ames is describing what breaks a leader rather than what makes one. Calibrated assertiveness is not what will make your career. Combine it with Chapter 1’s arbitrage and the picture is complete: Anderson showed that dominant behavior genuinely predicts power, and Ames shows that visible over-assertiveness is a leading cause of career failure. The two findings are not in tension. They’re describing the two halves of a hill.
 
@@ -382,7 +382,7 @@ That last one is the most reliable signal on this list and it’s the only one y
 
 They used to. If they’ve stopped, they’ve made an assessment, and people with less power than you are extremely accurate assessors of what you’re like, because their week depends on getting it right. They’ve been running the study Ames ran. You just don’t get to see their data.
 
-There’s one more finding that should make you take this seriously. In Ames’ work on managers, over-assertiveness turned out to be remarkably consistent across contexts: someone seen as over-assertive with customers had roughly a sixty percent chance of also being seen that way with suppliers, superiors, or subordinates, against about fifteen percent for everyone else.
+There’s one more finding that should make you take this seriously. In Ames’ work on managers, miscalibration turned out to be remarkably consistent across contexts: a manager seen as pushing too hard, or too little, with one group, say customers, was three to four times as likely as other managers to be seen the same way with suppliers, superiors, or subordinates.
 
 It travels. If you’ve turned into the bad kind, you have not turned into the bad kind in one relationship where the person had it coming. You’re doing it in all of them.
 
