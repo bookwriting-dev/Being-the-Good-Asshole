@@ -60,6 +60,8 @@ I will also ask you, more than once, to sit with an outcome that does not resolv
 
 What you do with the willingness this book is trying to hand back to you is yours to decide. My job is only to make sure it costs you less than it has been costing you to use it.
 
+One more thing about the people you are about to meet. Sarah, Scott, Nadia and everyone around them are composites, built from patterns observed across many workplaces rather than from any one person or company. Their salaries are illustrative. The research is real, and the notes tell you where to find it.
+
 Turn the page. Sarah is up first.
 
 D.J. Kearney

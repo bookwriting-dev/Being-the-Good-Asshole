@@ -84,9 +84,9 @@ For everyone else, and it is most people: your manager is not the obstacle. Your
 
 You have already seen this move. Twice.
 
-Nadia did it in Chapter 1, in the counterfactual run of the Thursday staff meeting, when the VP asked her for the migration and she said “I can take that on if we drop the reporting milestone from the sprint, or we can keep the milestone and leave that with your team.” Eight seconds. Chapter 3 replayed it as the demonstration of Setting 2 and told you it was the moment everyone in the room learned that work arrives with a trade attached.
+Nadia did it in Chapter 1, in the counterfactual run of the Thursday staff meeting, when the VP asked her for the migration and she said “I can take it. Which of the two things you gave me last month should I drop?” Eight seconds. Chapter 3 replayed it as the demonstration of Setting 2 and told you it was the moment everyone in the room learned that work arrives with a trade attached.
 
-So I am not going to introduce this to you as a discovery. You watched it work a hundred pages ago. What you don’t have is the mechanics, which is why you have been unable to reproduce it, and mechanics are all this section is.
+So I am not going to introduce this to you as a discovery. You watched it work back in Chapter 1. What you don’t have is the mechanics, which is why you have been unable to reproduce it, and mechanics are all this section is.
 
 Four parts, in this order, and the order is the whole thing.
 
@@ -144,7 +144,7 @@ The tell you can check yourself against: a trade-off ends in a question your man
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: the same trade with the recommendation put in writing afterward, which is the capacity email script. Dial down: skip the standing commitments and ask only the question. “Happy to take it. Does it go ahead of the forecast?” Eleven words, no capacity report, and it still forces the ordering.
+Setting 2, Rung 1. Dial up, Setting 3: the same trade put in writing afterward, which is the capacity email in the scripts. Dial down, Setting 1: skip the commitments and ask only the question. “Happy to take it. Does it go ahead of the forecast?”
 
 ## Section 4.4: Deadlines
 
@@ -198,7 +198,7 @@ That is the entire argument for the discomfort. You are not choosing between an 
 
 **CALIBRATION CHECK**
 
-Setting 2 to 3, rung 1. Dial up: the counter-offer goes in email instead of in the room, which is Setting 3 and rung 2, and is correct once a date has already slipped once. Dial down: accept the date and send one line naming the risk. “Taking the twelfth. Flagging that it’s tight against the forecast, will tell you Thursday if that’s holding.” You have committed and you have put the tripwire on the record.
+Setting 2, Rung 1. Dial up, Setting 3, Rung 2: make the counter-offer by email instead of in the room, once a date has already slipped. Dial down, Setting 1: accept the date and send one line naming the risk. “Taking the twelfth. Flagging that it’s tight against the forecast. I’ll tell you Thursday if it’s holding.”
 
 ## Section 4.5: After Hours
 
@@ -254,7 +254,7 @@ I would rather say that plainly than hedge everything above it. A reader who app
 
 **CALIBRATION CHECK**
 
-Setting 1 by behavior, rung 1. Dial up: the explicit performance-framed conversation, Setting 2, after the behavior has been tested and noticed. Dial down: keep the latency and add one sentence of cover in your next one-to-one. “I’ve been picking up evening stuff first thing in the morning. Shout if anything ever needs same-night and I’ll jump.” You have described the policy as a courtesy and it is now on the record as agreed.
+Setting 1, delivered by behavior, Rung 1. Dial up, Setting 2: the performance-framed conversation in Script Five, once the behavior has been noticed. Dial down, still Setting 1: keep the latency and add one line of cover in your next one-to-one. “I’ve been picking up evening stuff first thing in the morning. Shout if anything ever needs same-night and I’ll jump.”
 
 ## Section 4.6: Scripts
 
@@ -266,7 +266,7 @@ For the ask that lands while you are mid-task. Two sentences, ends in a question
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: name the pattern. “That’s the third one this week. Can we do a quick pass on the order?” Dial down: drop the second half. “Can’t get to it today, will pick it up Thursday.”
+Setting 1, Rung 1. Dial up, Setting 2: ask for the order. “That’s the third one this week. Can we do a quick pass on the order?” Dial down, still Setting 1: drop the question. “Can’t get to it today. I’ll pick it up Thursday.”
 
 Two. The trade-off. “Happy to take it. Right now I’ve got the migration cleanup and the forecast due a week Monday. If the pre-read is the priority, I’d push the forecast to the twenty-fourth. Does that work, or would you rather I hold the forecast date?”
 
@@ -274,7 +274,7 @@ The chapter’s core move. Accept, two commitments with dates, the collision, th
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: send it as a message rather than saying it, so it exists in writing. Dial down: the question alone. “Happy to take it. Does it go ahead of the forecast?”
+Setting 2, Rung 1. Dial up, Setting 3: send it as a message rather than saying it, so the trade exists in writing. Dial down, Setting 1: the question alone. “Happy to take it. Does it go ahead of the forecast?”
 
 Three. The deadline reset. “I want to give you a real date rather than a hopeful one. Full scope lands on the twentieth. If you need the twelfth, I can have the vendor scoring and the cost model by then and the risk section the following week. Which do you want?”
 
@@ -282,7 +282,7 @@ Scope or time. Your manager picks.
 
 **CALIBRATION CHECK**
 
-Setting 2 to 3, rung 1. Dial up: attach the record. “For reference, the last two of these ran five and six weeks.” Dial down: take the date and set the tripwire. “Taking the twelfth. I’ll tell you Thursday if that’s holding.”
+Setting 2, Rung 1. Dial up, Setting 3: put it in writing and attach the record. “For reference, the last two of these ran five and six weeks.” Dial down, Setting 1: take the date and set a tripwire. “Taking the twelfth. I’ll tell you Thursday if it’s holding.”
 
 Four. The capacity email. “Following up on this morning so we’re aligned. Taking the board pre-read means the forecast moves to the twenty-fourth. So: vendor comparison Wednesday, pre-read Friday, forecast the twenty-fourth. Shout if I’ve got the order wrong.”
 
@@ -290,19 +290,19 @@ This is the first time in this book you have been asked to put something in writ
 
 It feels like building a case. It is not one. Read the message again and notice that there is no grievance in it anywhere, that it is genuinely useful to Marcus, that he will be glad to have it, and that it takes forty seconds to write. What it also does, silently, is create a dated record of a decision he made, which is available in November to a version of you who is being asked why the forecast was late.
 
-Both of those are true at once. The second one does not contaminate the first.
+Both of those are true at once. The second one does not contaminate the first. And if you ever find yourself copying a third person on it, you have climbed a rung, which should never be your reflex.
 
 **CALIBRATION CHECK**
 
-Setting 3, rung 2. Dial up: copy the person downstream of the slipped deliverable, which is rung 3 and should not be your reflex. Dial down: send it as a chat message instead of an email. Same record, less ceremony.
+Setting 3, Rung 2. Dial up, Setting 3, Rung 3: copy the person downstream of the deliverable that moves. Dial down, Setting 2: say it at the end of your next one-to-one instead of writing it.
 
 Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put urgent in it and I’ll jump.”
 
-Performance framing, describes behavior already in place, and hands back a mechanism.
+Performance framing, describes behavior already in place, and hands back a mechanism. If the evening messages keep coming after this conversation, that is a pattern, and it goes in your one-to-one notes.
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. No dial-up: nothing above this belongs at rung 1. If it recurs after this conversation, it is a pattern and goes in your one-to-one notes. Dial down: skip the conversation and keep the timestamps doing the work.
+Setting 2, Rung 1. Dial up: none. Nothing firmer belongs at Rung 1. Dial down, Setting 1: skip the conversation and let the timestamps do the work.
 
 One note on all five. Chapter 3 already gave you “I don’t pick up new work outside sprint planning. Bring it Thursday and I’ll scope it properly.” That line is Setting 2, works across peers and managers alike, and it still works. Use it. I have not reprinted it here because you have it.
 

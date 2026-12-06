@@ -232,7 +232,7 @@ Operations. IT. HR. Executive assistants. Anyone in a support function, anyone i
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: name the pattern on the way through. “That’s the third of these this month, who owns them now?” Dial down: redirect and offer one thing. “That’s Priya’s. Happy to sanity-check whatever she sends back.”
+Setting 1, Rung 1. Dial up, Setting 2: ask about ownership on the way through. “That’s the third of these this month. Who owns them now?” Dial down, still Setting 1: redirect and offer one thing. “That’s Priya’s. Happy to sanity-check whatever she sends back.”
 
 ## Section 5.5: The Conditional Yes
 
@@ -266,7 +266,7 @@ Be honest about where this works. Sideways, with people at your level who have t
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: put the terms in writing afterward. “Confirming: thirty minutes Thursday on the draft, and the full analysis stays with your team.” Dial down: accept the whole thing and attach a date. “Yes, and I’ll get to it Friday.” You have not reduced the work. You have taken the urgency out of it, which is most of what it was costing you.
+Setting 2, Rung 1. Dial up, still Setting 2, in writing: confirm the terms afterward. “Confirming: thirty minutes Thursday on the draft, and the full analysis stays with your team.” Dial down, Setting 1: accept the whole thing and attach a date. “Yes, and I’ll get to it Friday.”
 
 ## Section 5.6: When the Favors Became a Job
 
@@ -308,7 +308,7 @@ One. The frictionless decline. “Can’t take that on right now. Try Priya, she
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: add the pattern. “Can’t take that on. Try Priya. Third one of these this month, is the ownership still with us?” Dial down: add one small thing. “Can’t take it on this week. Try Priya, and send me what she comes back with if it looks off.”
+Setting 1, Rung 1. Dial up, Setting 2: add the ownership question. “Can’t take that on. Try Priya. That’s the third one of these this month. Is the ownership still with us?” Dial down, still Setting 1: add one small thing. “Can’t take it on this week. Try Priya, and send me what she comes back with if it looks off.”
 
 Two. Teach, do not do. “Here’s the doc that covers this end to end. If you’re still stuck after a run through, grab fifteen minutes on my calendar.”
 
@@ -316,7 +316,7 @@ The most valuable line in the chapter. It ends by offering time, so nobody can c
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: send it to the group rather than the person, so the answer stops being private. Dial down: send the document and offer to walk them through it once.
+Setting 1, Rung 1. Dial up, Setting 2: send the document to the whole group, so the answer becomes the stated route rather than a private favor. Dial down, still Setting 1: send the document and offer to walk them through it once.
 
 Three. The conditional yes. “I can’t do the full analysis. I can give you thirty minutes on Thursday to walk through your draft. Would that help?”
 
@@ -324,7 +324,7 @@ Ends in a question, like everything in Chapter 4 did, and for the same reason. T
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: attach a trade. “Thirty minutes Thursday, if you can take the reconciliation off me this week.” Dial down: drop the limit and keep the date. “Yes, Friday.”
+Setting 2, Rung 1. Dial up, still Setting 2, with a price: “Thirty minutes Thursday, if you can take the reconciliation off me this week.” Dial down, Setting 1: drop the limit and keep the date. “Yes, Friday.”
 
 Four. The named boundary. “I’ve been picking these up ad hoc for a while and it’s crowding out the things I’m actually measured on, so from now on they go through the request channel. That applies across the board, it isn’t about this one.”
 
@@ -334,7 +334,7 @@ The last clause is the important one and it is the one to watch. It converts a p
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: say it in the channel rather than in a private message, so it is a stated policy rather than a rumor. Dial down: make it temporary. “Through end of quarter, these need to go through the channel.”
+Setting 2, Rung 1. Dial up, still Setting 2, in public: say it in the team channel rather than in a private message, so it is a stated policy rather than a rumor. Dial down, still Setting 2, but temporary: “Through end of quarter, these need to go through the channel.”
 
 Five. The handback. “I want to flag something. I’ve been maintaining the deadline tracker since March, and three teams now depend on it, which is more than should sit with one person. I’d like to hand it over by the end of the month. I’ll write up how it works and run whoever picks it up through it. Who’s the right owner?”
 
@@ -350,7 +350,7 @@ Bring the transition plan with you, because the transition plan is the entire di
 
 **CALIBRATION CHECK**
 
-Setting 2 to 3, rung 1. Dial up: send the written version afterward with the date in it, which is rung 2 and is correct once a first conversation has produced agreement and no action. Dial down: hand back half. “I’d like to keep owning the structure and hand off the weekly updates.”
+Setting 2, Rung 1. Dial up, Setting 3, Rung 2: if the first conversation produced agreement and no action, send the written version with the date in it. Dial down, still Setting 2: hand back half. “I’d like to keep owning the structure and hand off the weekly updates.”
 
 Six. The scope conversation. “Over the last two quarters I’ve picked up the deadline tracker for three departments and about eleven cross-team requests, which is somewhere around four hours a week that isn’t in my objectives. I’m glad some of it’s mine. I need us to either make it official or move it. Can we work out which?”
 
@@ -358,7 +358,7 @@ For your manager, in a one-to-one, once, when the volume has become structural. 
 
 **CALIBRATION CHECK**
 
-Setting 3, rung 2. Dial up: follow it with the written summary, dates included, which is Chapter 4’s capacity email pointed at scope instead of at a deadline. Dial down: raise it as a question rather than a position. “Can we look at whether the tracker should sit with me?”
+Setting 2, Rung 1. Dial up, Setting 3: follow it with a written summary, dates included. That is Chapter 4’s capacity email pointed at scope instead of a deadline. Dial down, still Setting 2: raise it as a question rather than a position. “Can we look at whether the tracker should sit with me?”
 
 One note on all six. Chapter 3 gave you “I don’t pick up new work outside sprint planning. Bring it Thursday and I’ll scope it properly.” That line is Setting 2, works across peers and managers alike, and it beats three of the scripts above for anybody who works in sprints. Use it. I have not reprinted it because you have it.
 
@@ -414,7 +414,7 @@ Ten redirects with names in them make you somebody who knows how the company wor
 
 Your manager’s requests can be traded, because he owns the calendar you would trade against. Your peers’ requests cannot, so you route them, or you attach terms, or you decide on purpose to do them.
 
-Either way, the outcome is hours. Sarah’s three and a half a week on the tracker, plus the eleven things, plus an hour and ten for Owen on a Tuesday afternoon. Call it roughly a day a week when the favors pile up, appearing nowhere on her objectives. So you will get the day back. And then something happens that nobody warns you about, which is that the day fills.
+Either way, the outcome is hours. Sarah’s three and a half a week on the tracker, plus the eleven things, plus an hour and ten for Owen on a Tuesday afternoon. Call it five or six hours a week, more when the favors pile up, appearing nowhere on her objectives. So you will get most of an afternoon back. And then something happens that nobody warns you about, which is that the afternoon fills.
 
 It fills with meetings, because in most organizations a calendar with space in it is a public invitation, and because the people who were routing work to you are perfectly capable of routing invitations instead. You will have won the argument about your work and lost the argument about your week, and you will not notice for about a month.
 

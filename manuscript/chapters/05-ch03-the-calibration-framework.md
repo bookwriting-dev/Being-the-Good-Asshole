@@ -114,11 +114,13 @@ Setting 1: The Frictionless No A decline with nothing attached to it. No reason,
 
 Scott’s entire technique, from Chapter 1, is Setting 1 deployed roughly eight times a year.
 
+Setting 1 also covers the lightest holds that are not declines at all. “Let me finish the thought,” said once and without heat, is Setting 1. So is answering a Sunday-night email on Monday morning, because a setting can be delivered by behavior. What makes something Setting 1 is that nothing is explained and nobody’s conduct is mentioned.
+
 The thing that makes this setting work is what it leaves out. When you explain, you hand over a list of the conditions under which you’d say yes, and a motivated person will start negotiating the conditions. Oh, you’re slammed until Thursday? Perfect, Friday then. You gave them that. You thought you were being considerate and you were actually opening a file.
 
 A reason is not owed. This is the setting most readers of this book have never once used in their working lives, and it should be the default for anything low-stakes. Cost: essentially nothing. Reactance is at its minimum here because nothing about the refusal frames anyone’s autonomy as being under threat. You are simply a person who is unavailable, which is a thing people are.
 
-Setting 2: The Named Boundary The decline plus the line it comes from.
+Setting 2: The Named Boundary The decline plus the line it comes from. More broadly, any line, trade, price, or ask stated plainly, without commenting on anyone’s conduct. A raise request with a number in it is Setting 2. So is a calm request to your boss’s boss.
 
 “I don’t pick up new work outside sprint planning. Bring it Thursday and I’ll scope it properly.”
 
@@ -128,7 +130,7 @@ Setting 2: The Named Boundary The decline plus the line it comes from.
 
 The difference is that Setting 1 answers a request and Setting 2 answers every future instance of that request. You’ve stated a rule, which means the next person to ask is now asking you to break a rule rather than asking you for a favor. That’s a much heavier lift and most people won’t attempt it.
 
-This is Nadia’s setting. Look again at what she did in that staff meeting in Chapter 1. She didn’t refuse the migration. She said “I can take it, which of the two things you gave me last month should I drop?” and handed the arithmetic back. The rule she stated, without ever saying it as a rule, is that work arrives with a trade attached. Everyone in the room learned it in eight seconds.
+This is Nadia’s setting. Look again at what she did in that staff meeting in Chapter 1. She didn’t refuse the migration. She said “I can take it. Which of the two things you gave me last month should I drop?” and handed the arithmetic back. The rule she stated, without ever saying it as a rule, is that work arrives with a trade attached. Everyone in the room learned it in eight seconds.
 
 Use Setting 2 for repeat asks, for anything that would set a precedent, and any time you notice you are about to explain yourself for the third time to the same person.
 
@@ -142,9 +144,11 @@ Two things are happening in that message and only one of them is visible. The vi
 
 Use Setting 3 when there’s a pattern, when the stakes are real, when a decision is being made that you may need to have been on record about, and any time someone tells you something in a conversation that you suspect they’d tell a third party differently.
 
+One clarification, because it will matter later: writing something down does not by itself make it Setting 3. A warm thank-you email is still Setting 2, and a routine recap of a decision nobody disputes is just hygiene. Setting 3 is writing whose job is to put a contested decision on the record.
+
 Cost: low, but not zero. Overuse reads as bureaucratic and defensive. If every conversation you have generates a confirming email, people will start being careful around you in a way you won’t enjoy.
 
-Setting 4: The Confrontation Direct, evidence first, and often in front of someone.
+Setting 4: The Confrontation It names the other person’s conduct or pattern directly, evidence first, and asks them to account for it. Sometimes in front of someone, often not.
 
 “I want to flag something. That’s the third time this quarter my scope has moved in a channel without a conversation. I’d like to understand how that’s happening.” This is where the dial gets expensive, and where most people’s only two settings turn out to be one and four.
 
@@ -240,9 +244,9 @@ Two yeses, private venue. Setting 2, delivered privately, and it’s about the p
 
 The Sunday night email. Your boss, 9:40 on a Sunday, non-urgent, no stated expectation.
 
-Repeats? Yes. Compounds? Absolutely, this is the purest compounding case in the book, because your reply time on Sunday sets the expectation for every subsequent Sunday. Public? No.
+Repeats? Not yet. This is the first one. Compounds? Absolutely, this is the purest compounding case in the book, because your reply time on Sunday sets the expectation for every subsequent Sunday. Public? No.
 
-Two yeses. And the correct response is Setting 1, which is the counterintuitive part: you do nothing at all. Read it Monday. Answer it Monday, at a normal hour, without referencing the delay or apologizing for it. Most senders of Sunday emails have no expectation whatsoever and are simply clearing their own inbox, and the boundary that’s needed here is one you set by behavior instead of by announcement. If it continues and becomes explicit, it’s a Setting 2 conversation. It is almost never Setting 3.
+One yes, so Setting 1, and the counterintuitive part is what Setting 1 looks like here: you do nothing at all. Read it Monday. Answer it Monday, at a normal hour, without referencing the delay or apologizing for it. Most senders of Sunday emails have no expectation whatsoever and are simply clearing their own inbox, and the boundary that’s needed here is one you set by behavior instead of by announcement. If it continues and becomes explicit, it’s a Setting 2 conversation. It is almost never Setting 3.
 
 Notice that in four examples, the settings were 1, 2, 2, and 1. That’s the real distribution, and it is a long way from what you were bracing for.
 
@@ -258,7 +262,7 @@ Two adjustments work.
 
 Buy accuracy on question three without surrendering visibility. The venue decision is where the penalty concentrates, because public confrontation in the room is what observers interpret as status violation. If you correct a public slight only in private, the public precedent stands unchallenged. But public correction does not require a spoken confrontation. Delivering the correction in writing in the venue where the event occurred (such as a concise Setting 2 sentence posted directly in the channel or added to the shared agenda thread) costs a fraction of what a verbal spar costs in the meeting room, while ensuring the room sees that the boundary was held. If penalty risk makes even that written channel note dangerous, handle the substantive correction privately with the decision-maker and ask an ally or manager to carry the public precedent check.
 
-Deploy the combo play and reach for documentation earlier. Deliver a low-friction Setting 2 line in public to claim the ground, then immediately shift into Setting 3 written mechanics: four sentences to your manager or a brief recap email. Setting 3 is the most underpriced tool in this chapter for anyone facing a narrower range, because written trade-offs are read as diligence rather than aggression almost universally. A recap email has never once been described as shrill. It is the only setting on this dial that gets cheaper the more you use it and that carries essentially no perception penalty for anyone.
+Deploy the combo play and reach for documentation earlier. Deliver a low-friction Setting 2 line in public to claim the ground, then immediately shift into Setting 3 written mechanics: four sentences to your manager or a brief recap email. Setting 3 is the most underpriced tool in this chapter for anyone facing a narrower range, because a calm written trade-off is usually read as diligence rather than aggression. I know of no study that measures this directly, so take it as an inference from the backlash research: the penalty attaches to behavior that reads as dominance, and a plain recap email is about the least dominant-looking way there is to hold a line. Just keep the overuse warning from earlier in mind, because a record that grows faster than your problems stops reading as diligence.
 
 What doesn’t work is staying at zero. That was Chapter 1’s whole invoice, and the invoice does not come with an exemption.
 
@@ -270,7 +274,7 @@ Four rungs.
 
 Rung one: the private word, assuming good faith. One conversation, one on one, in which you take it as given that the other person didn’t intend the effect. You are not pretending. You genuinely don’t know yet, and most of the time you’ll be right.
 
-Rung two: documented pushback. It continues, so it goes in writing. Still just between you, still perfectly civil, now permanent.
+Rung two: the written record. It continues, so it goes in writing. Still just between you, still perfectly civil, now permanent.
 
 Rung three: witnesses. Additional people are present or copied. Their manager. Your manager. A recap that goes to a group rather than a person.
 
@@ -318,11 +322,11 @@ Nadia had heavier options in that staff meeting. As Chapter 1 showed, she used a
 
 **🎙 SPOKEN SCRIPT: NADIA’S MEETING BOUNDARY (CHAPTER 1 REPRISE)**
 
-“I can take that on if we drop the reporting milestone from the sprint, or we can keep the milestone and leave that with your team.”
+“I can take it. Which of the two things you gave me last month should I drop?”
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up (Setting 3): post the trade-off to the sprint channel: “Confirming sprint priority trade-off: picking up the migration piece means deferring the reporting milestone to next cycle.” Dial down (Setting 1): “Can’t take that on with the reporting milestone on deck this sprint.”
+Setting 2, Rung 1. Dial up, Setting 3: put the trade in writing after the meeting: “Following up on Thursday: I’m taking the migration cleanup, and to make room, the audit moves to next month. Tell me if you’d rather drop the other one.” Dial down, Setting 1: “Can’t take that on this month.”
 
 Four. Leave exits open. Win the point. Don’t win the person.
 
@@ -414,9 +418,13 @@ That is close to the entire difference, and it’s the reason the Code’s fourt
 
 That’s the framework. Five settings, three questions, four rungs, five rules, and it is the last chapter in this book that will ask you to think in the abstract. Everything from here is application. Chapter 4 puts you across from a boss with an unmanaged pipeline. Chapter 5 handles the quick favor economy. Chapter 8 is the credit thief, Chapter 12 is money, Chapter 14 is the door. Each one arrives with scripts, verbatim, for email and chat and the moment in the room.
 
-And every script is tagged, because the script is downstream of the setting. You’ll see a Calibration Check at the end of each script. It gives you the dial setting a script is written at, the ladder rung it assumes you’re on, and two variants: what the same move sounds like one setting up, and one setting down. Take the variants seriously. The dial-down version is the one you’ll need most often and the one you’d never write yourself.
+And every script is tagged, because the script is downstream of the setting. You’ll see a Calibration Check at the end of each script. It gives you the dial setting a script is written at, the ladder rung it assumes you’re on, and two variants: a firmer version of the same move and a lighter one, each tagged with its own setting. Usually that means one setting up and one setting down, though sometimes the firmer version keeps the setting and changes the channel or the audience. Take the variants seriously. The dial-down version is the one you’ll need most often and the one you’d never write yourself.
 
-You now speak the notation. When Chapter 6 says a decline is Setting 2, rung 1, you know that it names a line, that it’s the first time you’ve raised it, that it belongs in writing if it happens again, and that the person on the other end is being handed the smallest version of this that exists.
+Keep the two scales separate in your head, because they measure different things. The dial measures force applied to the other person: how much a move challenges what they did or want. It does not measure the stakes of the conversation, and it does not measure the channel. The ladder measures how far a dispute has travelled. So a calm request to your boss’s boss is low on the dial and high on the ladder, Setting 2 on Rung 4, and a sharp question about a pattern, asked in private, is high on the dial and low on the ladder, Setting 4 on Rung 1. Moves that are not part of any dispute, like an ask, an update, a memo, an offer, or a resignation, sit on Rung 1, because nothing has travelled anywhere.
+
+In the audio, every check is read the same way: the setting and rung first, then the dial-up variant with its setting, then the dial-down variant with its setting.
+
+You now speak the notation. When Chapter 6 says a decline is Setting 2, Rung 1, you know that it names a line, that it’s the first time you’ve raised it, that it belongs in writing if it happens again, and that the person on the other end is being handed the smallest version of this that exists.
 
 Sarah’s problem at 11:24 on a Tuesday was never nerve. She had five replies available and three of them would have worked, and she sent a sixth one that wasn’t on the dial at all.
 

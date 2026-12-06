@@ -63,7 +63,7 @@ The producer guide tells the narrator to read checks in this form, so every chec
 
 > **Calibration Check.** Setting [n], Rung [n]. **Dial up**, Setting [n]: [one line]. **Dial down**, Setting [n]: [one line].
 
-- Each variant names its own setting.
+- Each variant names its own setting. When a variant keeps the base setting and changes only the channel, audience or size, say so: "Dial up, still Setting 2, in writing: …". When a variant changes the rung, name it: "Dial up, Setting 3, Rung 2: …".
 - Rationale ("Rung two because…") goes in the prose *before* the check, not inside it.
 - Keep each check under about 60 words. Long warnings move to the prose; examples are the Ch12 Six flight-risk warning and the Ch13 Five gating criteria.
 - Multi-round scripts (Ch6 Six, Ch7 One and Seven) use: "Setting 1, rising to Setting [n] by round [n], Rung 1."
@@ -71,6 +71,8 @@ The producer guide tells the narrator to read checks in this form, so every chec
 ## 6. Calibration Check audit: proposed relabels
 
 All 68 checks were extracted and compared with §2–§4. The checks below change; all others stay as they are.
+
+**Status:** relabels and the spoken format are applied for Chapters 3–7 (Phase 2a). Chapters 8–14 follow in Phase 2b.
 
 | Ch | Script | Current | Proposed | Why |
 |---|---|---|---|---|

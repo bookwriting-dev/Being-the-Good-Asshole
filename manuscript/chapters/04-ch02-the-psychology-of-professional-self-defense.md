@@ -26,7 +26,7 @@ That’s the part to notice. The ask didn’t fail. The ask was never made.
 
 Here is what happened in that room, and it’s worth being clinical about it, because it’s about to explain your entire career.
 
-The moment Sarah softened the sentence, she felt better. Immediately. The relief arrived the instant the harder version was off the table, and it was genuine. That relief is the mechanism. It’s the best-documented finding in the entire literature on anxiety: avoidance is maintained by the relief that follows it. The nervous system records the danger passed when I backed off, and files it away as a lesson learned.
+The moment Sarah softened the sentence, she felt better. Immediately. The relief arrived the instant the harder version was off the table, and it was genuine. That relief is the mechanism. It is one of the most consistent findings in the research on anxiety: avoidance is maintained by the relief that follows it. The nervous system records the danger passed when I backed off, and files it away as a lesson learned.
 
 So the lesson gets stronger. Next year the third version will be where she starts. The year after that she may not book the meeting.
 
@@ -190,7 +190,7 @@ Watch what this does to the request itself. When a manager knows your yes is con
 
 ### Identity, not tactic
 
-Here’s the thing that decides whether any of this survives past next Tuesday. There’s a version of this book’s project that fails reliably, and you may have already lived it: you become someone who is trying to say no more often. That’s a person in a permanent state of effort. Every request becomes a small act of resistance requiring a small expenditure of will, and will is a consumable. It runs out on a bad week, and a bad week is precisely when you most need it. This is why assertiveness training has a notoriously poor retention rate, and it may be why you’ve tried this before and quietly stopped.
+Here’s the thing that decides whether any of this survives past next Tuesday. There’s a version of this book’s project that fails reliably, and you may have already lived it: you become someone who is trying to say no more often. That’s a person in a permanent state of effort. Every request becomes a small act of resistance requiring a small expenditure of will, and will is a consumable. It runs out on a bad week, and a bad week is precisely when you most need it. I can’t point you to a clean study of how long assertiveness training lasts once the course ends, but the pattern is familiar to anyone who has watched a resolution meet a bad week, and it may be why you’ve tried this before and quietly stopped.
 
 The alternative is a different self-description.
 

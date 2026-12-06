@@ -12,13 +12,11 @@ Derek says thanks and leaves, and for about eighteen hours the answer appears to
 
 Tuesday, 9:40 in the morning, he is back at her desk with the same request, phrased almost word for word the way he phrased it Monday, as though Monday had simply not happened. She repeats the redirect, calm, unchanged. He nods, writes nothing down, and leaves again.
 
-Wednesday it arrives with an edge on it. Same words, slightly more clipped, and this time he adds, almost as an afterthought on his way back to his own desk, that he already told his manager she was helping with Meridian. Nobody asked him to tell his manager anything. He said it anyway, and now there is a version of this story circulating two floors above her that does not match the version she remembers agreeing to, because she never agreed to any version of it.
+Wednesday it arrives with an edge on it. Same words, slightly more clipped, and this time he adds, almost as an afterthought on his way back to his own desk, that he already told his manager she was helping with Meridian. Nobody asked him to tell his manager anything. He said it anyway, and now there is a version of this story circulating two floors above her that does not match the version she remembers agreeing to, because she never agreed to any version of it. She tries the redirect again anyway, out of habit more than conviction, pointing him back to marketing a third time, and it does nothing, because the redirect was never actually in question. He knows exactly where the file lives. That was never the problem he came to her desk with.
 
-Thursday it is urgency. The call moved up a day, he says, everything is on fire, he just needs ten minutes of her eyes on a slide that already exists in a library he still has not opened. Friday, 4:40 in the afternoon, he is at her desk a fourth time in five days, and what she notices first is not the ask itself. It is that being correct on Monday bought her exactly nothing.
+Thursday it is urgency, by message this time. The call moved up a day, he says, everything is on fire, he just needs ten minutes of her eyes on a slide that already exists in a library he still has not opened. Friday, 4:40 in the afternoon, he is at her desk a fourth time in five days, and what she notices first is not the ask itself. It is that being correct on Monday bought her exactly nothing.
 
 That is the gap this chapter exists to close. Every move in the last two chapters assumed a counterpart who takes an answer once it has been given, argues the facts if he disagrees, and moves on either way. Derek is not arguing the facts. He never once said the comparison library was wrong, or out of date, or insufficient for Meridian. He simply declined to let Monday’s answer be the answer, and nothing in the redirect or the calendar autopsy was built for a person who does that.
-
-She tries the redirect again on Wednesday, out of habit more than conviction, pointing him back to marketing a second time, and it does nothing, because the redirect was never actually in question. He knows exactly where the file lives. That was never the problem he came to her desk with.
 
 This chapter is round two of round one. Nothing about the request has changed since Monday. What has changed is that Sarah is now negotiating against four days of accumulated pressure instead of against one clean ask, and pressure, unlike a request, does not go away when you answer it correctly the first time.
 
@@ -60,7 +58,7 @@ Round two repeats the sentence and adds the pattern, named out loud. “That’s
 
 Round three repeats the sentence and adds the consequence, stated as fact rather than as a threat. What happens next if the answer holds.
 
-There is a known shape to what happens between round two and round three, and this book has already touched it once, back when it described avoidance as the best documented finding in the entire literature on anxiety. A behavior that has previously gotten a result does not fade quietly the first time it stops working. It gets louder first. An extinction burst is where the other person’s pressure spikes before it finally breaks. Surviving that surge, not winning round one, is what this technique is actually for.
+There is a known shape to what happens between round two and round three, and this book has already touched it once, back when it described avoidance as one of the most consistent findings in the research on anxiety. A behavior that has previously gotten a result does not fade quietly the first time it stops working. It gets louder first. An extinction burst is where the other person’s pressure spikes before it finally breaks. Surviving that surge, not winning round one, is what this technique is actually for.
 
 The words do not sharpen as the rounds climb. The stakes named inside them do. A broken record delivered with rising volume has stopped being a broken record and become something else entirely, and section seven comes back to exactly that failure. Look at the two versions side by side, because the difference between them is smaller on the page than it is in practice. The version that fails: “That’s not mine to build. Marketing keeps the current version.” Then, round two, delivered a half step faster and a half tone higher, “I already told you, it’s not mine, marketing has it, I don’t know why you keep asking me.” The content has not changed. The temperature has, and the temperature is what the other person now responds to instead of the words. The version that works repeats round one’s sentence in round two almost unchanged, adds only the fact of the repetition, and lets the flatness itself carry the message that nothing here is up for further discussion. Flat is not the same as cold. Flat is what calm sounds like from the outside when you cannot see how much it is costing to keep it there.
 
@@ -108,7 +106,7 @@ Round three: “Third time asking. The answer’s still marketing, and I won’t
 
 **CALIBRATION CHECK**
 
-Setting 1, rising to Setting 2 to 3 by round three, rung 1. Dial up: put round three in writing after the conversation, so the pattern has a record attached to it, and send a two-line alignment note to your manager confirming you declined the project so a false commitment does not circulate above you. Dial down: stop after round two if the pattern is named and heard, and skip the stated consequence entirely.
+Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, and send your manager a two-line note confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
 
 Two. The guilt trip response, agree and hold. For “I guess I’ll just have to figure it out on my own.”
 
@@ -116,7 +114,7 @@ Two. The guilt trip response, agree and hold. For “I guess I’ll just have to
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: offer a specific alternative resource in the same breath, so the hold does not read as abandonment. Dial down: let the sympathy stand alone and add nothing else.
+Setting 1, Rung 1. Dial up, still Setting 1, with a route: offer a specific alternative resource in the same breath, so the hold does not read as abandonment. Dial down, still Setting 1: let the sympathy stand alone and add nothing else.
 
 Three. The flattery trap response. For “You’re honestly the only one who can get this right.”
 
@@ -124,7 +122,7 @@ Three. The flattery trap response. For “You’re honestly the only one who can
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: name the pattern if the compliment keeps recurring as a lever. “I’ve noticed that comes up right before an ask. I still can’t take it on.” Dial down: accept the compliment and redirect toward who actually owns the work, without declining outright.
+Setting 1, Rung 1. Dial up, Setting 4: name the pattern if the compliment keeps arriving as a lever. “I’ve noticed that comes up right before an ask. I still can’t take it on.” Dial down, still Setting 1: accept the compliment and redirect to whoever owns the work, without declining outright.
 
 Four. The urgency test question. For “I need this right now, everything’s on fire.”
 
@@ -132,7 +130,7 @@ Four. The urgency test question. For “I need this right now, everything’s on
 
 **CALIBRATION CHECK**
 
-Setting 1 to 2, rung 1. Dial up: if the fire is real and confirmed, escalate to the actual owner rather than absorbing it yourself. Dial down: offer a shorter window than an hour if the ask is genuinely time-sensitive but still not yours.
+Setting 1, Rung 1. Dial up, Setting 2: if the fire is real, send it to the actual owner rather than absorbing it yourself. Dial down, still Setting 1: offer a shorter window than an hour if the ask is genuinely time-sensitive but still not yours.
 
 Five. The public ambush deferral. For the ask staged in front of a room where a no is expensive.
 
@@ -140,7 +138,7 @@ Five. The public ambush deferral. For the ask staged in front of a room where a 
 
 **CALIBRATION CHECK**
 
-Setting 2, rung 1. Dial up: name the pattern privately afterward if it happens more than once. “That’s the second time this has come up in the staff meeting instead of directly with me.” Dial down: answer briefly and honestly in the room, then offer to go deeper afterward.
+Setting 2, Rung 1. Dial up, Setting 4: if it happens again, name the pattern privately afterward. “That’s the second time this has come up in the staff meeting instead of directly with me.” Dial down, Setting 1: answer briefly and honestly in the room, then offer to go deeper afterward.
 
 Six. Sympathy without surrender, the martyr display response. For visible suffering used as leverage.
 
@@ -148,17 +146,17 @@ Six. Sympathy without surrender, the martyr display response. For visible suffer
 
 **CALIBRATION CHECK**
 
-Setting 1, rung 1. Dial up: name what you are seeing directly. “I notice this comes up when things feel hard. The answer doesn’t change with how hard it feels.” Dial down: pair the decline with one small, genuine offer of help that costs you little.
+Setting 1, Rung 1. Dial up, Setting 4: name what you are seeing. “I notice this comes up when things feel hard. The answer doesn’t change with how hard it feels.” Dial down, still Setting 1: pair the decline with one small, genuine offer of help that costs you little.
 
 Seven. The passive-aggression clinical response, with its named escalation. For the sigh, the sniping comment, the strategic silence, answered flat and literal at first, then named on the third instance.
 
-First and second instance: “Sounds like you have thoughts on this. Want to talk it through?”
+First and second instance: answer the literal content only, flat and warm, with no sign that you noticed a jab. To “must be nice” about a half day you booked two weeks ago: “It was, thanks. I needed it.”
 
 Third instance: “That’s the third comment like that this week. What’s actually going on?”
 
 **CALIBRATION CHECK**
 
-Setting 1, rising to Setting 3 at the third instance, rung 1. Dial up: take the third instance to a documented conversation rather than a hallway one. Dial down: extend to a fourth instance before naming it, if the relationship is otherwise strong and worth the extra patience.
+Setting 1, rising to Setting 4 at the third instance, Rung 1. Dial up, Setting 4, Rung 2: have the third-instance conversation in a booked one-to-one and send a short written note afterward. Dial down, Setting 1 for longer: wait for a fourth instance before naming it, if the relationship is otherwise strong.
 
 ## Section 7.7: Calibration Check and Failure Modes
 
@@ -194,11 +192,9 @@ Celebrating the win with sarcasm. Holding the line and then rubbing it in afterw
 
 Derek’s Friday visit got round three of the broken record, delivered flat, the same sentence he had already heard twice that week with the consequence finally attached to it: the comparison library link, sent again, and no slot on her calendar for Meridian.
 
-He did not push a fourth time. And Sarah sent Marcus a two-line capacity note before logging off, confirming she had declined Meridian to keep focus on the Q3 forecast, ensuring the false commitment Derek gave his own leadership never hardened into a record. Derek found the link himself, apparently, because the renewal closed the following month and nobody ever mentioned the deck again. That is most of what winning this chapter actually looks like on the page. Not a scene. Just a Friday that turns out, in hindsight, to have been the last one.
+He did not come back after that. And Sarah sent Marcus a two-line capacity note before logging off, confirming she had declined Meridian to keep focus on the Q4 forecast, ensuring the false commitment Derek gave his own leadership never hardened into a record. Derek found the link himself, apparently, because the renewal closed the following month and nobody ever mentioned the deck again. That is most of what winning this chapter actually looks like on the page. Not a scene. Just a Friday that turns out, in hindsight, to have been the last one.
 
-Thirty days after the week with Derek, Sarah runs two exercises again, back to back, for the last time.
-
-The Yes Audit first, the same count from Chapter 1, and the number that used to sit at seven or higher has come down, not to zero, because zero was never the goal, but by enough that she notices the difference without needing to check her math. If your own number has not moved, the audit has still done its job: it has told you which of the four conversations you have not had yet. Then the calendar autopsy, the same four-week export and the same single question per entry, run for the second and final time exactly as promised back in Chapter 6. The delta is the whole point of running it twice. Some of the fourteen hours are still there, the ones she would defend, the two syncs where Marcus is actually deciding something, the client review with her name on the deck. Most of the rest has not come back.
+Thirty days after the week with Derek, Sarah runs the calendar autopsy again, the same four-week export and the same single question per entry, for the second and final time, exactly as promised back in Chapter 6. The Yes Audit waits. She will count that one again in Chapter 14, with a year of practice behind it. The delta is the whole point of running it twice. Some of the fourteen hours are still there, the ones she would defend, the two syncs where Marcus is actually deciding something, the client review with her name on the deck. Most of the rest has not come back. If your own numbers have not moved, the autopsy has still done its job: it has told you which conversations you have not had yet.
 
 That is thirty days of practice, measured against thirty days of practice, and the honest finding is that none of it was dramatic. No single confrontation changed anything by itself. What changed was that she stopped absorbing things by default, four chapters running, and defaults compound as reliably in the other direction as they ever did against her. Nobody at the company would describe her as a different person. Marcus certainly would not, and if you asked him what changed this quarter he would probably mention the migration before he mentioned anything about meetings or favors or a coworker named Derek. That is fine. The audit was never for Marcus. It was for the version of Sarah keeping score, and she is the only one who needed to see the number move.
 
