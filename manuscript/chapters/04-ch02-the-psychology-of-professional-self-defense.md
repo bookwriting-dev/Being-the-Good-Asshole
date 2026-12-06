@@ -58,7 +58,7 @@ Roy Baumeister spent a career on this, and in the early nineties he and his coll
 
 Guilt allows less powerful partners to get their way.
 
-Sit with that, because it is the most useful sentence in this chapter. Guilt is an influence mechanism. Specifically, it is the influence mechanism available to people who cannot simply give you an order.
+Guilt is an influence mechanism. Specifically, it is the one available to people who cannot simply give you an order.
 
 Your manager doesn’t need to make you feel guilty. He has a different tool: he can just tell you. The peer who needs your Thursday, the adjacent team with no budget for a contractor, the colleague who has noticed that you are the one who says yes, none of them have that tool. What they have is the ability to make declining feel like a small betrayal.
 
@@ -76,7 +76,7 @@ The first: I can’t tell you how long it lasts. You’ll see it claimed that re
 
 The second is more useful. Reactance is conditional. The research is consistent that it scales with how starkly the freedom-removal is framed: strong when the threat to autonomy is explicit, weak or absent when it isn’t. Which means the same no, worded two ways, produces different amounts of blowback.
 
-Read that again, because it changes what kind of problem this is. Some meaningful fraction of the resistance you’re bracing for is a function of delivery, and delivery is yours. That’s Chapter 3’s entire subject.
+That changes what kind of problem this is. Some of the resistance you are bracing for is a function of delivery, and delivery is yours. That is Chapter 3’s subject.
 
 So: the discomfort is coming, and you should let it arrive.
 
@@ -200,20 +200,14 @@ Nadia isn’t holding a line. There is no line. She’s just someone whose yes m
 
 ## Section 2.5: What’s Missing Isn’t Courage
 
-Let me describe the most common casualty of books like this one.
+Here is the most common casualty of books like this one.
 
-Someone reads a chapter like the last one on a Sunday. It lands. It’s the first time anyone has named the thing they’ve been doing for eleven years, and they close the book genuinely changed, and on Monday morning they arrive as a porcupine. They say no to four things, two of which they should have said yes to. They deliver a boundary to a peer at a volume meant for a bully. They tell a manager their priorities are unrealistic in a tone that makes it about the manager. By Thursday two relationships have a new texture, one of which mattered, and by the following Monday they have retreated all the way back, carrying something worse than where they started.
+Someone reads a chapter like this on a Sunday. It lands, and on Monday they arrive as a porcupine. They say no to four things, two of which deserved a yes. They deliver a boundary to a peer at a volume meant for a bully. By Thursday two relationships have a new texture, and by the following Monday they have retreated all the way back, now with evidence that assertiveness doesn’t work for them.
 
-They now have evidence. A personal anecdote proving that being assertive doesn’t work for them, that they’re not built for it, that it’s fine for other people but their situation is different. They are harder to reach than they were before they read anything.
+What was missing was never courage. Saying no four times on a Monday takes plenty. What was missing was dosage.
 
-The book made it worse. That’s a design flaw in the book, and the responsibility sits with whoever wrote it.
+This chapter has installed a gauge. You can feel guilt arrive and know what it is measuring, and you can read the discomfort of a new boundary as change rather than as a verdict. But a gauge only tells you that something is happening. It says nothing about how much to do about it.
 
-Because what was missing was never courage. They had plenty. Walking into Monday and saying no four times took more courage than most people spend in a quarter. What was missing was dosage.
-
-This whole chapter has been installing a gauge. You can now feel guilt arrive and know what it’s measuring. You can feel the discomfort of a new boundary and read it as change. You know that the anger coming back at you is a response to a freedom being revoked, and that some of its volume is under your control.
-
-But a gauge only tells you that something is happening. It has nothing to say about how much to do about it.
-
-That’s the next chapter, and it’s the one the rest of the book runs on. Five settings, from a decline so light nobody remembers it to an option you should hope never to use. A test for which fights are worth having, since most aren’t. An order of escalation you skip at your own cost. And a code that keeps you the useful kind of difficult, the kind people want in the room, well clear of the kind everyone is waiting to be rid of. Calibration. It’s the only word in this book I’d ask you to take seriously. You have a number from Chapter 1 and a ledger from Chapter 2. You know how often you fold and what it’s costing you. What you don’t have yet is any idea how hard to push.
+That is the next chapter, and the rest of the book runs on it. You have a number from Chapter 1 and a ledger from Chapter 2. You know how often you fold and what it costs. What you don’t have yet is any idea how hard to push.
 
 That’s exactly the right place to be standing.

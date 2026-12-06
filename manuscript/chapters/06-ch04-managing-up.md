@@ -36,7 +36,7 @@ Forty-four words of actual content. No refusal in it anywhere.
 
 And Marcus, who has spent his morning making resourcing decisions with no information, stops walking.
 
-He is relieved. That is the reaction, and it is the single most counterintuitive thing in this chapter, and the entire chapter is downstream of it. You have been bracing for a fight since Chapter 1. There isn’t one here. A manager running four workstreams is guessing about all four, and the first person who hands him something better than a guess becomes the person he asks when the next guess matters.
+He is relieved. That is the most counterintuitive thing in this chapter, and everything else follows from it. You have been bracing for a fight since Chapter 1. There isn’t one here. A manager running four workstreams is guessing about all four, and the first person who hands him something better than a guess becomes the person he asks when the next guess matters.
 
 One more thing about Marcus, because it explains the rest of the book’s Part 2. He was in that channel. Twenty-six people watched Ryan take the reporting workstream, and Sarah’s manager was one of them, and he said nothing at all. Not out of cowardice, and not because he had decided against her. He said nothing because as far as he could tell there was nothing to say. She had thanked Ryan for it. Your silence is not neutral. It is data, and people act on it.
 
@@ -70,7 +70,7 @@ Does it repeat? The vendor comparison is the third add-on in eight days. Yes. Do
 
 Does anyone see it? No. Doorway at 9:10.
 
-Two yeses, private venue. Setting 2, delivered quietly, which is what the trade-off is. Notice how low that lands, and expect to be underwhelmed. Chapter 3 spent two thousand words on confrontation and scorched earth and you have arrived at the most important chapter in the book to find it running almost entirely at the bottom of the dial. That is the finding. The moves that change your working life are cheap and unremarkable and you can do all of them at Setting 2 before lunch, and the reason nobody does them is that they don’t feel like enough to be worth doing.
+Two yeses, private venue. Setting 2, delivered quietly, which is what the trade-off is. Expect to be underwhelmed. Chapter 3 talked about confrontation and scorched earth, and this chapter runs almost entirely at the bottom of the dial. That is the finding. The moves that change your working life are cheap and unremarkable, you can do all of them before lunch, and nobody does them because they don’t feel like enough.
 
 **WHEN IT’S NONE OF THE THREE**
 
@@ -122,7 +122,7 @@ Ethan Burris at the University of Texas ran a field study and two experiments on
 
 Managers rated the employees who used challenging voice as worse performers, and endorsed their ideas less, than the ones who used supportive voice. Burris traced it through two mediators pulling in opposite directions: perceived loyalty and perceived threat.
 
-Sit with the uncomfortable half of that before you take the useful half. What Burris measured is managers penalizing people for challenge, which is a description of a failure mode in organizations rather than a description of how things ought to work. Chapter 1 did the same thing with the agreeableness data. This book keeps handing you findings about how the game is scored badly, because you are going to be scored by it either way and I would rather you knew.
+Take the uncomfortable half of that first. What Burris measured is managers penalizing people for challenge, which describes a failure in organizations, not how things ought to work. You are going to be scored by it either way, and you are better off knowing.
 
 Now the useful half.
 
@@ -160,7 +160,7 @@ Keep the record. This is the same instrument as Chapter 2’s Energy Ledger poin
 
 ### The uncomfortable finding
 
-Now the part that will annoy you, and it is the reason this section exists in this form. Roger Buehler, Dale Griffin and Michael Ross asked psychology students to predict when they would finish their theses. The average prediction was about thirty-four days. The average actual was about fifty-five and a half.
+Now the part that will annoy you. Roger Buehler, Dale Griffin and Michael Ross asked psychology students to predict when they would finish their theses. The average prediction was about thirty-four days. The average actual was about fifty-five and a half.
 
 That gap is famous and it is not the interesting part. This is: only about thirty percent of the students finished by the date they had predicted. The researchers also asked for a worst-case estimate, everything going as badly as it possibly could. That averaged about forty-nine days. Reality beat the worst case by nearly a week. In a later study, the same team asked students for a date they were ninety-nine percent sure of, and fewer than half of them made it. You cannot pessimism your way out of this. The students were asked directly to imagine disaster and disaster was still optimistic.
 
@@ -250,7 +250,7 @@ Frame it on performance. “I do better work on the forecast when I’ve properl
 
 Some jobs really are on call. Some weeks really are on fire. If you are in an incident, or a launch, or a close, you answer the phone at midnight and this section does not apply to you until it’s over.
 
-I would rather say that plainly than hedge everything above it. A reader who applies the latency program during an outage will damage themselves and will blame the framework, and the framework will deserve it.
+A reader who applies the latency program during an outage will damage themselves and blame the framework, and the framework will deserve it.
 
 **CALIBRATION CHECK**
 
@@ -303,8 +303,6 @@ Performance framing, describes behavior already in place, and hands back a mecha
 **CALIBRATION CHECK**
 
 Setting 2, Rung 1. Dial up: none. Nothing firmer belongs at Rung 1. Dial down, Setting 1: skip the conversation and let the timestamps do the work.
-
-One note on all five. Chapter 3 already gave you “I don’t pick up new work outside sprint planning. Bring it Thursday and I’ll scope it properly.” That line is Setting 2, works across peers and managers alike, and it still works. Use it. I have not reprinted it here because you have it.
 
 ## Section 4.7: Calibration Check and Failure Modes
 

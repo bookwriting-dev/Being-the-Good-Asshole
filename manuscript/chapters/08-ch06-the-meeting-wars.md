@@ -20,7 +20,7 @@ Some of it has a name she half recognizes and cannot fully account for. A Monday
 
 Her real week now runs to about fourteen hours of meetings, against roughly seven before any of this started. Of the fourteen, she could defend about four if someone asked her to justify them. The two syncs where Marcus is actually deciding something. The client review with her name on the deck. The planning session that sets her own quarter. The other ten hours are attendance, and nobody ever asks her to justify attendance, because nobody audits an accepted invitation the way they audit a missed deadline.
 
-Here is the thing this chapter is not. It is not a guide to declining a meeting, which you already know how to do, and which ten thousand blog posts have already told you how to do. What is expensive here is not the decline itself. It is what the decline says about you when there is nobody in the room to argue with, no face to watch, no immediate cost you can see land. You will find out what it signals later, from someone else, in a conversation you were not in.
+This chapter is not a guide to declining a meeting, which you already know how to do. The decline itself is cheap. What is expensive is what it says about you when there is nobody in the room to argue with and no cost you can see land. You find out what it signaled later, from someone else, in a conversation you were not in.
 
 She declined nothing, this whole month. Not once. Every hour of the fourteen arrived as an accepted invitation, and accepting an invitation does not feel like refusing anything. It feels like being informed. Nobody stood at her desk. Nobody asked her a question she could have answered wrong. The calendar simply had a slot, and then it had her name in the slot, and she cannot now locate the moment any of it became a decision, because there wasn’t one.
 
@@ -58,7 +58,7 @@ One. The single decline. State that you are not needed, offer something async, l
 
 “I don’t think I’m needed for this one. I’ll read the notes and flag anything from my side by end of day, and add me back if that changes.”
 
-The offer is the entire move. A decline with nothing attached to it is not a decline, it is an absence, and an absence is precisely the thing this chapter exists to keep you from producing. Say that once, plainly, because a decline missing its offer is also this chapter’s most common failure mode and you will see it written out later. This works because it treats your attendance as a genuine question rather than as a default nobody thought to check. Most invitees never test whether an invitation was load bearing, because testing it feels like an accusation aimed at whoever sent it. It almost never is. Most invitations are defaults: a template that included you once, a series nobody has pruned, a distribution list somebody copied from an older meeting rather than building fresh. Asking the question out loud usually surprises the person who sent it as much as it relieves you.
+The offer is the entire move. A decline with nothing attached to it is not a decline, it is an absence, and an absence is precisely the thing this chapter exists to keep you from producing. This works because it treats your attendance as a genuine question rather than as a default nobody thought to check. Most invitees never test whether an invitation was load bearing, because testing it feels like an accusation aimed at whoever sent it. It almost never is. Most invitations are defaults: a template that included you once, a series nobody has pruned, a distribution list somebody copied from an older meeting rather than building fresh. Asking the question out loud usually surprises the person who sent it as much as it relieves you.
 
 Two. The delegation decline. This is the chapter’s instance of the diagnosis telling you to do the thing you were doing wrong. Send someone else, specifically the person for whom the room is genuinely valuable, usually somebody junior who has never sat with that group before.
 
@@ -72,7 +72,7 @@ Three. Recurring-meeting divestment. Leaving a standing meeting you have sat in 
 
 The Monday alignment call with no traceable owner, the one from the top of this chapter, is the obvious candidate for most readers. Naming the exit as an audit rather than as a verdict is what keeps it from reading as a judgment on the meeting itself, or on the person who has been running it for a year without anyone asking whether it still earns its slot.
 
-This is Setting 2, Rung 1, and Chapter 3 told you three chapters ago that you would see a decline described that way. This is it.
+This is Setting 2, Rung 1.
 
 **CALIBRATION CHECK**
 
@@ -92,7 +92,7 @@ The forty noes across five years are not spread evenly across every kind of ask.
 
 ## Section 6.4: Async First
 
-This section has no research anchor and it should not pretend to have one. The available evidence on no-meeting-day policies is self-reported survey work, and five chapters have hedged real figures downward; this book will not spend that credibility on survey numbers that will not survive contact with anyone’s actual week. So this section runs on argument, plainly stated, the way the Escalation Ladder did in Chapter 3, and saying so up front should read as confidence rather than as a gap. You are not trying to kill the meeting. You are competing with it.
+This section has no research anchor. The evidence on no-meeting-day policies is self-reported survey work that will not survive contact with anyone’s actual week, so this section runs on argument, plainly stated. You are not trying to kill the meeting. You are competing with it.
 
 Volunteer to write the first summary. The person who offers to do the work is not the person who gets accused of trying to get out of it, and a summary costs about thirty minutes against an hour a week, forever.
 
@@ -108,17 +108,13 @@ What has to stay synchronous, and this is the section’s credibility, not an af
 
 One honest note before the exceptions. The pitch works on a meeting, not on a person. It converts a recurring hour into a document, and a document only carries a decision if somebody reads it and acts, which is a real risk the first time you try this and a solved problem by the third, once the summary has developed a reputation for actually saying what happened.
 
-**WHEN ATTENDANCE IS SCORED**
-
-In a meaningful share of organizations, attendance is genuinely scored, and running the previous section’s declines at Setting 2 in your fourth month somewhere will cost you visibly, whatever this book says about the mechanics. If that is where you sit, you are not locked out of this chapter. The async pitch and the floor-holding tools ahead of you do not require leaving the room at all. You can be in every meeting on your calendar and still be the person whose contribution is legible, which was always the actual goal.
-
 ## Section 6.5: Holding the Floor
 
 Everything so far has been fought on a calendar, alone, in advance. What is left is fought in a room, in front of witnesses, in real time. Different skill. Same underlying question, which is whether your presence is legible, this time to the people sitting across the table from you instead of to whoever reads your calendar later. Three kinds of interrupter, and only two of them belong to this chapter. The enthusiast interrupts out of energy, not calculation, and you can usually hear it coming, because the excitement rises in his voice before the words do. Harmless, frequent, correctable with a raised hand and half a sentence.
 
 The steamroller does it to everybody, has never once been told, and would be embarrassed to hear the count out loud. The tell is that the interruption does not change with who is speaking. He does it to the VP exactly as he does it to the newest hire on the team, which is what marks it as habit rather than as targeting. The first move is a private word that tells him the count. Because it names a pattern, that is Setting 4 by definition, but on Rung 1, to someone who will be embarrassed rather than defensive, it is about as cheap as Setting 4 ever gets.
 
-The strategic talker-over is a different animal, and this chapter refuses him rather than pretending to solve him. Somebody who cuts you off because your point threatens his is running a different play, and nothing here will touch it. He belongs to Part 3. Refusing a case out loud has worked for this book before, and it works again here.
+The strategic talker-over is a different animal. Somebody who cuts you off because your point threatens his is running a different play, and nothing here will touch it. He belongs to Part 3.
 
 The anchor for this section is Tonja Jacobi and Dylan Schweers, who studied who gets interrupted at Supreme Court oral argument and by whom. Lead with status, because that is the paper’s actual finding, with gender as its sharpest and most visible instance. Each female justice was interrupted about three times as often as each of her male colleagues, mostly by the men. Liberal justices absorbed more than twice as many interruptions as conservative ones. Seniority mattered too, and ideology, all loading onto the same underlying variable, which is power rather than manners.
 
@@ -170,7 +166,7 @@ Four. The recurring-meeting exit. For the standing series you have sat in for a 
 
 “I’ve gone through my recurring meetings this quarter and this is one I don’t think I need weekly anymore. I’ll watch the notes and jump back in for anything that touches my scope.”
 
-Setting 2, Rung 1, and the promise made three chapters ago is now paid.
+Setting 2, Rung 1.
 
 **CALIBRATION CHECK**
 
@@ -200,11 +196,11 @@ Setting 1, rising to Setting 2 by round two, Rung 1. Dial up, Setting 4: on the 
 
 ### Dial down for
 
-Meetings owned by your skip-level or above. The invite itself is the least interesting thing happening in that room. Sarah still sits in the VP’s Thursday staff meeting, nine people, the same one that handed her the migration cleanup back in Chapter 1. It stays on her calendar this whole chapter, uncontested, and this book will not pretend that is a defect in the method. Some rooms you do not get to triage your way out of, and knowing which ones is part of the skill.
+Meetings owned by your skip-level or above. The invite is the least interesting thing happening in that room. Sarah still sits in the VP’s Thursday staff meeting, nine people, the same one that handed her the migration cleanup back in Chapter 1. It stays on her calendar this whole chapter, uncontested. Some rooms you do not get to triage your way out of, and knowing which ones is part of the skill.
 
 Your first three months anywhere. The learn category is doing real work you cannot get from a recording, because you do not yet know what to listen for in one.
 
-Cultures where face time is genuinely scored. This chapter already told you once that it happens. It is real, it is common, and it deserves more than a single line here. If your organization counts presence as a signal on its own, running this chapter’s declines at Setting 2 will cost you regardless of how cleanly you execute them. The move for you is not to leave rooms, it is to make what you say in them count, using the asynchronous alternative to reduce volume elsewhere and floor-holding mechanics to make the rooms you do attend legible. Presence can be the strategy. It just has to be chosen rather than defaulted into.
+Cultures where face time is genuinely scored. In a meaningful share of organizations, presence counts as a signal on its own, and running this chapter’s declines at Setting 2 in your fourth month will cost you however cleanly you execute them. You are not locked out of this chapter. The move is not to leave rooms but to make what you say in them count, using the asynchronous alternative to reduce volume elsewhere and the floor-holding tools to make the rooms you do attend legible. Presence can be the strategy. It just has to be chosen rather than defaulted into.
 
 ### Dial up for
 
@@ -220,6 +216,6 @@ The ghost decline. “Can’t make this one.” No async offer, no alternative, 
 
 The async crusader. “Can you put your concerns in the doc so we’re all aligned?” Turning every human exchange into a shared document with a comment thread. This is the worst failure mode in the chapter and it earns the most space here, because it is the one you are most likely to commit while genuinely believing you are following the book. A colleague comes to you with something hard, a difficult conversation, a disagreement that needs two people in a room, and you convert it into a doc and tag them in a comment. Code violation, rule three, minimum force required, which governs process aggression exactly as it governs the confrontational kind. You have not been efficient. You have avoided something uncomfortable and made it everyone’s problem, in writing, permanently, where it will be read the same way months later with none of the tone you intended.
 
-The declined meeting where the decision happened anyway. You were right that you were not needed, and it turned out you were needed after all. Own it, ask to be added back, and treat it as one miss rather than as proof the whole approach was wrong. Every other failure in this book has been a failure of execution. This is the first one that is a failure of the method itself, and it is worth admitting exactly once, here, rather than pretending the strategy is airtight.
+The declined meeting where the decision happened anyway. You were right that you were not needed, and it turned out you were. Own it, ask to be added back, and treat it as one miss rather than proof the approach was wrong. This one is a failure of the method, not of execution, and no strategy is airtight.
 
-You now have a calendar you can defend and a floor you can hold, and both of those things run on rules that apply equally to everyone in the room. There is one more category of person this chapter has already mentioned in passing and quietly declined to solve, the requester who does not accept a redirect and comes back four times in five days, each time on a different emotional register. Every move across this chapter and the last one assumes a person who takes an answer once it has been given. That is Chapter 7, and it is the only chapter in this book where the pressure is not procedural at all. It is emotional, and none of the last three chapters’ tools were built for that.
+You now have a calendar you can defend and a floor you can hold, and both run on rules that apply equally to everyone in the room. Every move in this chapter and the last assumes a person who takes an answer once it has been given. Some people do not. They come back four times in five days, each time on a different emotional register, and none of these tools were built for that. That is Chapter 7.
