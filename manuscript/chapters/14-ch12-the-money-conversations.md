@@ -56,7 +56,7 @@ Give them the heads-up and they find out what is possible before they have to re
 
 The pre-ask is one sentence, sent a week out, and it has to contain the actual word. “I’d like to talk about my career” gets you a conversation about your career. Say compensation.
 
-**[EXERCISE] BUILDING THE NUMBER**
+**Exercise: Building the Number**
 
 Three inputs, and you need all three, because each one answers a different objection.
 
@@ -244,7 +244,7 @@ One. The pre-ask “Could we use part of Thursday’s one-on-one to talk about m
 
 Sent by message, a week out, containing the actual word. The second sentence is what turns it from an ambush into a favor. What you cannot leave out is the word compensation itself, because a vague heads-up buys you nothing.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the shape of the ask, so they can pre-clear it: “I’ll be asking about a move to the top of the band.” Dial down, still Setting 2, plainer: keep the word and drop the framing. “I’d like to put compensation on Thursday’s agenda.”
 
@@ -258,7 +258,7 @@ The number is the first thing out of your mouth. There is no preamble, no apolog
 
 If you mention outside interest, say it once, only if it is true, and only if you would be content with either outcome. If you want a warmer delivery, adjust the warmth and nothing else: never the number, and never the silence. For readers facing a steeper backlash penalty, a communal frame keeps the same number and the same silence and changes only the bridge to it: “To keep leading this scope effectively and keep our deliverables stable, I’m asking for a base adjustment to a hundred and eighteen thousand.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the market named once: “I want to be straightforward that I’ve started getting approached, and I’d rather solve this here.” Dial down, still Setting 2, warmer: “I’ve been thinking about this for a while and I want to put it on the table properly.”
 
@@ -268,7 +268,7 @@ Could you send me a note confirming that, or I’m happy to write up what we agr
 
 Four questions, asked in order, warmly, in the same tone you would use to plan any other piece of work. If they won’t write it, write it yourself. You still get the written record, and nobody had to agree to produce a document.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a checkpoint: “Can we look at this again in six weeks to make sure I’m tracking?” Dial down, Setting 1: drop the request for their note and send your own summary. “I’ll send you a short recap so we’re aligned.”
 
@@ -276,7 +276,7 @@ Four. The offer-stage hold “That’s genuinely exciting, thank you. I want to 
 
 Warm, unhurried, and it buys you a day or two without spending a thing. Ask when they need an answer rather than announcing when you will give one. There is no version of this that includes accepting on the call.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the ask named: “I’m very interested. I do want to talk about the base, and I’ll come back tomorrow with something specific.” Dial down, Setting 1: pure warmth and a timeline. “I’m thrilled. Can I come back to you Thursday?”
 
@@ -284,7 +284,7 @@ Five. The offer negotiation “I’d like to make this work and I’m at ninety-
 
 If the base is fixed, I’d want to look at the signing bonus and the title instead.” The second sentence is the one most people leave out. It hands a recruiter who cannot move the first thing a second route to yes, instead of forcing a refusal. A question is weaker than a proposal here, because a question invites yes or no and a proposal invites a counter.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a close: “With that number I’ll accept today and we can stop the other conversations.” Dial down, Setting 1: ask rather than propose. “Is there any flexibility on the base?”
 
@@ -296,7 +296,7 @@ If you have no process, this script is not available to you, and no version of i
 
 The dial has no setting at which you may describe an offer you do not have. That is outside the instrument. And know the price of the true version: disclosing an outside process signals flight risk, and even if your manager matches, leadership may quietly start succession planning. Never use this script unless you are fully prepared to take the outside job.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 5, Rung 1. Dial up, still Setting 5, with the figure, once you actually hold it: “The other offer is at a hundred and thirty-five. I’d take a hundred and thirty here.” Dial down, Setting 2: signal the market without the process. “I’m aware of what this role pays elsewhere, and I’d rather solve it here.”
 

@@ -30,15 +30,13 @@ This chapter comes in two parts that most readers will want to compress into one
 
 “I don’t do politics” is one of the more common sentences a nice employee says about themselves, usually with something like pride in it, and it is worth translating honestly before this chapter asks you to do the opposite of what it recommends.
 
-**[CORPORATE TRANSLATION] I DON’T DO POLITICS.**
+**Corporate Translation: “I don’t do politics.”**
 
 Translation: I have unilaterally disarmed, and I have outsourced my reputation, my access, and my next promotion to whoever in the building is still willing to do the work I refused. Somebody is deciding who gets remembered in the room where headcount gets discussed, who gets the stretch assignment nobody announced was up for grabs, whose name comes up unprompted when a skip-level is trying to think of somebody for a visible project. Opting out of that process does not make it stop happening. It only removes your name from the list of people participating in it on their own behalf.
 
 This book has built a version of assertiveness that survives scrutiny because it is never done to anyone in secret. Politics has a bad reputation mostly because the version people have witnessed depends on nobody finding out how it worked: the quiet alliance, the meeting before the meeting, the favor traded for a favor neither party would want repeated back to them. That version earns its reputation. It is not the one this chapter teaches.
 
 Here is the test, and it is worth writing down somewhere you will actually see it again. If the person you went around, the meeting you were not invited to, the relationship you built specifically because you knew you might need it someday, were described back to that exact person in full and accurate detail, would it read to them as problem solving or as a knife.
-
-If the person you went around saw exactly what you did, would it read as problem solving or as a knife?
 
 Everything in the rest of this chapter has to survive that test, including, and especially, the skip-level meeting several sections from now, or none of it is actually the thing this book has spent nine chapters arguing for.
 
@@ -120,13 +118,13 @@ One. The pre-escalation notice. For telling your boss before you go over his hea
 
 “I want to raise this with the VP directly, since it’s been agreed on and stuck for a while now. Wanted you to hear it from me before I did, not after.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with a date: name the deadline you are working against, if a real one makes the delay costly. Dial down, still Setting 2, lighter: fold the notice into your next regular one-on-one rather than asking for a separate slot.
 
 Two. The skip-level opener. For the room itself, structured to survive being repeated back to anyone. “There’s a gap in how we hand off scope between teams, the same gap that let the exceptions queue reverse itself a few weeks back. I’ve written a one-page fix and my manager agrees it’s right, but neither of us has the standing to get it in front of the right group on our own. I’d like it on next quarter’s agenda.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 4. Dial up, still Setting 2: bring the one-pager itself, so they can forward it straight away. Dial down, Setting 1: ask for advice rather than an outcome. “What would you do with this?”
 
@@ -134,7 +132,7 @@ Three. The ally enlistment. For asking someone in your corner to back a specific
 
 “I’m bringing this up with the VP Thursday. If it comes up that the process gap is a real pattern and not a one-off, would you be willing to confirm that from what you’ve seen on your side?”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with two voices: ask two allies rather than one, if the audience is large. Dial down, Setting 1: ask only for their presence in the room, not a specific line.
 
@@ -142,13 +140,13 @@ Four. The sponsor ask. For peacetime, addressed to someone whose visibility with
 
 “I don’t need anything from you right now, but I’d genuinely value your read on how my work looks from where you sit, and whether there’s ever a room where it would make sense for you to mention it.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, more specific: name the room or decision where their mention would matter, if you know one is coming. Dial down, Setting 1: drop the second half and simply ask for their read, if the relationship is still new.
 
 Five. The formal-complaint framing. Held in reserve, structure only, for the case that reaches Setting 5 and needs to survive being handed to someone who was in none of the rooms where any of it happened. Pattern: one sentence stating what has recurred and over what period. Evidence: dated entries from the decision log, each cross-referenced to an artifact that exists independently of your own account. Prior attempts to resolve: what was raised, when, and with what result. Specific ask: the outcome requested, stated as an action rather than as a punishment.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 5, Rung 4. Dial up, still Setting 5: verify every entry against a second, independent source before filing. Dial down, Setting 3: hold the summary in reserve rather than filing it, until the pattern justifies moving past Rung 3.
 
@@ -156,7 +154,7 @@ Six. The fallout conversation. For the aftermath with a boss who was told first 
 
 “You knew before I sent it, and the email says exactly what happened. I wanted this moving, not you looking bad, and I don’t think it reads that way to anyone who saw the whole thing.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2: offer explicitly to loop them into whatever the skip-level agreed next, so the escalation reads as finished. Dial down, Setting 1: let one mild remark pass without a full response.
 

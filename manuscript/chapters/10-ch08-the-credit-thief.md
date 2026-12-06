@@ -108,7 +108,7 @@ It is not free. Marcus is plainly annoyed that this landed on him in the last we
 
 Two harder versions of this problem deserve a paragraph each, because they are common enough that skipping them would leave a real gap.
 
-**WHEN THE THIEF OUTRANKS YOU**
+**Sidebar: When the Thief Outranks You**
 
 When the thief outranks you, prevention matters three times as much, because a senior person’s version of events carries more weight by default. Reclamation routes through a manager or through writing rather than through you alone, because a direct correction from several levels down reads as insubordination even when it is accurate. That is unfair, and it is real. The ally echo becomes close to mandatory, and the ally needs enough standing that the room takes the correction over the seniority.
 
@@ -122,7 +122,7 @@ One. In-meeting reclamation. For work presented in the room under somebody else�
 
 “Glad that’s holding up. I rebuilt it from the raw export in February, worth checking the same region again before next quarter.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with the count attached: if it happens again in the same meeting, say it once, flatly. “Second time I’ve clarified that one. Happy to send the doc around so nobody has to guess.” Dial down, Setting 1: a single line of attachment, without the added detail, when the stakes in the room are low.
 
@@ -132,7 +132,7 @@ Two. The ally echo. Pre-arranged, said by someone else in the room, on your beha
 
 Arrange only corroboration you would openly admit to arranging, and only what the ally independently remembers. If the arrangement has to stay secret to work, it is manipulation, not an ally echo.
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, with two voices: if the room is large or the thief outranks you, arrange two allies rather than one. Dial down, Setting 1: a shorter confirmation. “That’s right.”
 
@@ -140,7 +140,7 @@ Three. The twenty-four-hour email. For the reclamation you did not manage to say
 
 “Glad that resonated. As I said in my doc Tuesday, the fuller build is there if anyone wants the detail behind the northeast number.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, wider: if the claim reached an audience larger than the meeting, include them too. Dial down, Setting 1: drop the “as I said” clause and simply attach the document.
 
@@ -148,7 +148,7 @@ Four. The private warning. For the pattern that survives one room correction.
 
 “I noticed you presented the region breakdown as your own work Thursday. I built it in February, the version history shows it, and I’d like it attributed correctly going forward. I’m assuming this was a mistake rather than a habit, and I’d like to keep assuming that.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 3, Rung 2. Dial up, still Setting 3: send a confirmation email the same day, however the conversation went. Dial down, still Setting 3, shorter: drop the assumption sentence if the relationship is otherwise strong.
 
@@ -156,7 +156,7 @@ Five. The manager escalation. For the second offense after a documented warning.
 
 “This is the second time in two weeks that work I built has been presented as somebody else’s. I have the version history and a documented warning from the first instance. I’d like help getting attribution corrected.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 4, Rung 3. Dial up, still Setting 4: bring the artifacts attached rather than described, so the manager can verify instead of taking your word for it. Dial down, Setting 2: frame it as a process question. “How should attribution work when we combine sections?”
 

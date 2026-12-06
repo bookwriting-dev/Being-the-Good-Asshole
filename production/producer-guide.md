@@ -1,93 +1,148 @@
-# Audiobook Producer & Narrator Guide
+# Audiobook Producer and Narrator Guide
 
-(Extracted from the studio narration manuscript, v1. Not narrated.)
+*Not narrated. Updated in Phase 5 (December 2026) to match the revised manuscript in `manuscript/chapters/`.*
 
-THE GOOD ASSHOLE'S
+**The Good Asshole's Playbook: Scripts and Strategies for Workplace Survival**
+Written by D. J. Kearney. Unabridged.
 
-PLAYBOOK
+**Total words: 78,646. Estimated finished audio: about 8 hours 27 minutes** at 155 words per minute.
 
-Scripts and Strategies for Workplace Survival
+> Open decision (D1): the title's spelling on the cover (As\*hole or Asshole). The narrated title is spoken the same either way, but the cover text must match the audio credits exactly. Confirm before recording the credits.
 
-Written by: D.J. Kearney (Dustin Kearney)
+## Technical deliverables (ACX and Author's Republic)
 
-Edition: Studio Narration Manuscript & Recording Master (Unabridged)
+- Format: 192 kbps CBR MP3, or a 24-bit / 44.1 kHz WAV master.
+- 44.1 kHz, mono.
+- Loudness: between -23 and -18 dB RMS per ACX; aim for about -20.
+- Peak: -3.0 dB maximum.
+- Noise floor: -60 dB RMS or quieter.
+- Room tone: 0.5 to 1 second at the head of each track, 1 to 5 seconds at the tail.
+- One chapter per file, matching the track list below. Opening and closing credits are their own tracks.
+- A retail sample of 1 to 5 minutes, with no explicit language in the first lines.
 
-Total Words: ~90,200 words  |  Estimated Audio: ~9 hrs 45 mins finished audio ACX / Audible & Author's Republic Standard Compliant Publication Year: 2026 • All Rights Reserved Audiobook Producer & Narrator Guide Mastering & Technical Deliverables (Author's Republic / ACX Compliant)
+## Voice and pace
 
-Distribution Standard: Constant Bit Rate (CBR) MP3 at 192 kbps or 24-bit/44.1 kHz WAV master.
+Steady, calm and authoritative, with dry wit. An experienced insider passing the playbook across the table. Never cynical, petulant or hostile. About 150 to 160 words per minute, with room around thesis lines and scripts.
 
-Sample Rate & Channels: 44.1 kHz, 16-bit Mono.
+## How to read the text
 
-Integrated Loudness: -20 dB to -21 dB LUFS (ACX specification range: -23 dB to -18 dB).
+The manuscript is written for the ear. Read everything on the page in order, including the frames below. Nothing is a print-only element.
 
-True Peak Limit: -3.0 dB TP maximum.
+- **Section headings.** Read as written, numbers in words: "Section One Point One: The Tale of Two Employees."
+- **Calibration Check.** Read the heading "Calibration Check," then the line as written, with numbers in words: "Setting Two, Rung One. Dial up, Setting Three: ..." "Dial up: none" is read as written.
+- **Scripts.** The lines in quotation marks after "One.", "Two." and so on are the exact words a listener will say. Voice them crisply, with no rising inflection and no hesitation, and leave about half a second before and after.
+- **Corporate Translation.** Read the heading, then the quoted phrase in a light, recognisable office voice, then "Translation:" and the rest in your normal voice.
+- **Exercise.** Read "Exercise:" and its name, then the instructions at a slightly slower pace.
+- **Sidebar.** Read "Sidebar:" and its title. The sidebar ends where the next section heading begins.
+- **Spoken Script** (one, in Chapter 3). Read the heading as written.
+- **Standalone short lines.** A one-sentence paragraph is a thesis line, not a duplicate. Give it a beat before and after.
+- **Stage directions** in square brackets (credits only) are not read.
 
-Room Tone Head & Tail: Exactly 1.0 second of clean room tone at head of each track; 2.0 to 3.0 seconds at tail.
+## Pronunciation glossary
 
-Noise Floor: -60 dB RMS or quieter.
+Where no pronunciation is given, say the name as spelled. Three entries are marked "confirm with the author". Check those with the author or the researcher's own recorded talks before the session.
 
-Narrator Voice & Performance Profile
+| Name | Say it | Notes |
+|---|---|---|
+| **Characters (all composites)** | | |
+| Sarah | SAIR-uh | Main composite; senior analyst. |
+| Scott | SKOT | Director; the blunt contrast case. |
+| Nadia | NAH-dee-uh | Calibrated peer; keeps the four-line note. |
+| Marcus | MAR-kus | Sarah's manager. |
+| Ryan | RY-un | Adjacent team lead; takes the reporting workstream, claims the rebuild. |
+| Priya | PREE-yuh | Pricing and analytics lead. |
+| Owen | OH-in | Colleague with the quick favor (Ch5). |
+| Derek | DAIR-ik | Client Success; the guilt campaign (Ch7). |
+| Elena | eh-LAY-nuh | Runs Customer Data Operations (Ch9). |
+| Meridian | muh-RID-ee-un | Client renewal (Ch7). |
+| **Researchers** | | |
+| Daniel Ames | AYMZ | Assertiveness, strategic umbrage, range offers. |
+| Abbie Wazlawek | WAHZ-luh-wek | With Ames; confirm with the author. |
+| Malia Mason | muh-LEE-uh MAY-sun | With Ames, range offers. |
+| Cameron Anderson | (as spelled) | Dominance and power. |
+| Timothy Judge | (as spelled) | Agreeableness and earnings. |
+| Adam Grant | (as spelled) | Givers, takers, matchers. |
+| Michael Housman, Dylan Minor | HOWS-mun | Toxic employee costs. |
+| Silvia Bellezza | beh-LET-suh | Busyness as status. |
+| Neeru Paharia | NEE-roo puh-HAR-ee-uh | With Bellezza. |
+| Anat Keinan | ah-NAHT KAY-nun | With Bellezza. |
+| Linda Babcock | BAB-kok | Non-promotable tasks; negotiation penalty. |
+| Maria Recalde | reh-KAHL-day | Non-promotable tasks. |
+| Lise Vesterlund | LEE-suh VES-ter-lund | Non-promotable tasks. |
+| Laurie Weingart | WINE-gart | Non-promotable tasks. |
+| Laurie Rudman | ROOD-mun | Backlash effect. |
+| Julie Phelan | FEE-lun | With Rudman; confirm with the author. |
+| Roy Baumeister | BOW-my-ster | Guilt as a social mechanism. |
+| Gloria Mark | (as spelled) | Interruption research. |
+| Daniela Gudith | GOO-dith | With Mark. |
+| Ulrich Klocke | OOL-rik KLOH-kuh | With Mark. |
+| Francis Flynn | (as spelled) | Help-seeking; with Ames and with Lake. |
+| Vanessa Lake | (as spelled) | With Flynn. |
+| Jonathan Freedman, Scott Fraser | (as spelled) | Foot-in-the-door study. |
+| Ethan Burris | BUR-iss | Challenging versus supportive voice. |
+| Roger Buehler | BYOO-ler | Planning fallacy; confirm with the author. |
+| Dale Griffin, Michael Ross | (as spelled) | With Buehler. |
+| William Becker, Liuba Belkin | LYOO-buh BEL-kin | After-hours email. |
+| Samantha Conroy, Sarah Tuskey | TUS-kee | With Becker. |
+| Leslie Perlow | PER-loh | Meetings survey. |
+| Constance Noonan Hadley | (as spelled) | With Perlow. |
+| Eunice Eun | YOO-nis UN | With Perlow. |
+| Tonja Jacobi | TON-yuh juh-KOH-bee | Supreme Court interruptions. |
+| Dylan Schweers | SHWEERZ | With Jacobi. |
+| Christine Porath | POR-uth | Incivility. |
+| Christine Pearson | (as spelled) | With Porath. |
+| Robert Cialdini | chal-DEE-nee | Scarcity and persuasion. |
+| Robert Merton | (as spelled) | The Matthew effect. |
+| Dale Miller | (as spelled) | Self-serving attribution, with Michael Ross. |
+| Elizabeth Loftus | LAWF-tus | Reconstructive memory. |
+| Paige Sweet | (as spelled) | Sociology of gaslighting. |
+| Gerald Ferris | (as spelled) | Political skill. |
+| Kathy Kram | (as spelled) | Mentoring and sponsorship. |
+| Tammy Allen | (as spelled) | Mentoring meta-analysis. |
+| Sylvia Ann Hewlett | HYOO-lit | Sponsorship. |
+| Dirk Steiner, Jeffrey Rain | STY-ner | Recency in ratings. |
+| Christine Exley | EKS-lee | Self-promotion gap, with Judd Kessler. |
+| Benjamin Artz | ARTS | Asking for raises. |
+| Amanda Goodall, Andrew Oswald | (as spelled) | With Artz. |
+| Hannah Riley Bowles | BOHLZ | Negotiation penalty. |
+| Lei Lai | LAY LYE | With Bowles. |
+| Adam Galinsky | guh-LIN-skee | First offers. |
+| Thomas Mussweiler | MOOS-vy-ler | With Galinsky. |
+| Alan Benson, Danielle Li, Kelly Shue | LEE, SHOO | The Peter principle and potential ratings. |
+| Irene De Pater | EYE-reen duh PAH-ter | Challenging job experiences. |
+| Terence Mitchell | (as spelled) | Job embeddedness. |
+| Hal Arkes, Catherine Blumer | ARKS, BLOO-mer | Sunk costs. |
+| Robin Pinkley | (as spelled) | Alternatives in negotiation. |
+| Mark Granovetter | GRAN-uh-vet-er | Weak ties. |
+| Karthik Rajkumar | KAR-tik RAHJ-koo-mar | Weak ties on LinkedIn. |
 
-Persona: Steady, calm, authoritative delivery with subtle dry wit. Grounded, professional, and composed. The voice is that of an experienced insider who has seen how corporate systems really operate and is calmly passing the playbook across the table.
+## Track list
 
-Tone Guardrails: Strictly avoid cynicism, petulance, or hostility. The "Good Asshole" is an emotional adult who remains composed while everyone else is panicking or setting unreasonable demands.
+| Track | Contents | Words | Est. duration |
+|---|---|---|---|
+| 01 | Opening Credits | 38 | 0:15 |
+| 02 | Introduction and front matter | 1,605 | 10:21 |
+| 03 | Part One. Chapter 1: The Nice Employee Trap | 4,380 | 28:15 |
+| 04 | Chapter 2: The Psychology of Professional Self-Defense | 3,653 | 23:34 |
+| 05 | Chapter 3: The Calibration Framework | 6,882 | 44:24 |
+| 06 | Part Two. Chapter 4: Managing Up | 5,603 | 36:09 |
+| 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,335 | 40:52 |
+| 08 | Chapter 6: The Meeting Wars | 5,539 | 35:44 |
+| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,337 | 34:26 |
+| 10 | Part Three. Chapter 8: The Credit Thief | 4,800 | 30:58 |
+| 11 | Chapter 9: The Underminer and the Gaslighter | 5,012 | 32:20 |
+| 12 | Chapter 10: Going Over Heads and Around Walls | 5,654 | 36:29 |
+| 13 | Part Four. Chapter 11: Documenting Your Value | 5,550 | 35:48 |
+| 14 | Chapter 12: The Money Conversations | 6,498 | 41:55 |
+| 15 | Chapter 13: The Promotion Conversation | 5,044 | 32:33 |
+| 16 | Chapter 14: Knowing When to Walk | 6,057 | 39:05 |
+| 17 | Afterword | 445 | 2:52 |
+| 18 | Acknowledgments | 154 | 1:00 |
+| 19 | Closing Credits | 60 | 0:23 |
+| **Total** | | **78,646** | **about 8 h 27 min** |
 
-Pacing: Deliberate, unhurried, measured pace (~150 to 160 words per minute). Give core thesis statements and scripts room to breathe.
+Word counts exclude the track markers. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
 
-Studio Performance Cues & Rules
+## Companion PDF
 
-Spoken Scripts (Blue Callout Boxes): Standalone scripts in italics represent the exact verbal responses readers are trained to deliver. Narrator should voice these with calm, crisp conviction, zero hesitation, and no rising upward inflection at the end. Take a clean micro-pause (0.5s) before and after each script.
-
-Calibration Checks (Purple Callout Boxes): Each script is accompanied by a Calibration Check. Read the notation deliberately: "Calibration Check. Setting Two, Rung One. Dial Up variant, Setting Three: [line]. Dial Down variant, Setting One: [line]."
-
-Pull Quotes (Blockquotes): IMPORTANT NOTE: In this manuscript, blockquotes are NOT duplicate magazine pull-quotes. They are primary thesis sentences formatted with display emphasis. Do not skip them. Read each blockquote smoothly in natural sequence as part of the narrative.
-
-Section Numbers: Read section headings cleanly as presented (e.g. "Section One Point One: The Tale of Two Employees").
-
-Pronunciation Glossary
-
-Below are the verified pronunciations for characters, researchers, and specialized terms throughout the book.
-
-Name / Term Phonetic Pronunciation Context / Notes
-
-Nadia NAH-dee-uh Calibrated employee composite; maintains the four-line note.
-
-Sarah SAIR-uh Composite employee; fixing slides on
-
-Friday night at 6:40 PM.
-
-Scott SKOT Composite employee; bluntly dismissive contrast.
-
-Marcus MAR-kus Senior management figure in appraisal scenarios.
-
-Daniel Ames AYMZ Columbia Business School researcher on assertiveness.
-
-Linda Babcock BAB-kok Carnegie Mellon researcher; author of The No Club.
-
-Name / Term Phonetic Pronunciation Context / Notes
-
-Robert Cialdini chal-DEE-nee Social psychologist; researcher on reciprocity and influence.
-
-Daniel Kahneman KAHN-uh-mun Nobel laureate; behavioral economist (loss aversion).
-
-Amos Tversky T'VER-skee Cognitive psychologist; collaborator with Kahneman.
-
-Elizabeth Loftus LAWF-tus Cognitive psychologist; reconstructive memory research.
-
-John Thibaut TEE-boh Social psychologist; procedural justice framework.
-
-Roy Baumeister BOW-my-ster Social psychologist; research on guilt and interpersonal dynamics.
-
-Silvia Bellezza beh-LETS-uh Columbia Business School researcher on busyness as status.
-
-Lise Vesterlund VES-ter-lund University of Pittsburgh economist; non-promotable tasks.
-
-Track Breakdown & Studio Timings
-
-Estimated durations calculated at standard professional narration pace of 155 words per minute.
-
-Track Title & Contents Word Count Est. Duration
-
-Track 01 Opening Credits ~25 words 0:30
-
-Track 02 Introduction (Dedication, Epigraph, Intro) 1,513 words 9:45 Track 03 Part 1 • Chapter 1: The Nice Employee Trap 4,288 words 27:40 Track 04 Chapter 2: The Psychology of Professional Self-Defense 3,881 words 25:00 Track 05 Chapter 3: The Calibration Framework 7,702 words 49:40 Track 06 Part 2 • Chapter 4: Managing Up 5,752 words 37:05 Track 07 Chapter 5: Scope Creep and the Quick Favor Economy 6,955 words 44:50 Track 08 Chapter 6: The Meeting Wars 5,817 words 37:30 Track 09 Chapter 7: Emotional Pressure and the Guilt Campaign 5,701 words 36:45 Track 10 Part 3 • Chapter 8: The Credit Thief 5,783 words 37:20 Track 11 Chapter 9: The Underminer and the Gaslighter 6,047 words 39:00 Track 12 Chapter 10: Going Over Heads and Around Walls 7,495 words 48:20 Track 13 Part 4 • Chapter 11: Documenting Your Value 6,877 words 44:20 Track 14 Chapter 12: The Money Conversations 7,547 words 48:40 Track 15 Chapter 13: The Promotion Conversation 6,618 words 42:40 Track 16 Chapter 14: Knowing When to Walk 7,483 words 48:15 Track 17 Afterword 434 words 2:45 Track 18 Acknowledgments ~150 words 1:10 Track 19 Closing Credits ~40 words 0:35 TOTAL PRODUCTION ESTIMATE 89,890 words ~9 hrs 42 mins
+ACX accepts one PDF companion. The source is `production/companion.md`: the script library, the worksheets and the framework card. The Afterword tells listeners it exists.

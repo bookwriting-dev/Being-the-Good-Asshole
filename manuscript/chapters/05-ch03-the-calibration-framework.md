@@ -14,9 +14,7 @@ Read it again and notice how much work it’s doing.
 
 The reporting workstream is the only piece of the migration anyone above the VP will ever see. It’s the part with charts in it. And as of 11:20 it is being taken from her, framed as a kindness, in front of twenty-six witnesses, with a note in the permanent record that Sarah has a ton on her plate.
 
-**[CORPORATE TRANSLATION] SO SARAH ISN’T BLOCKED ON IT, SHE’S GOT**
-
-**A TON ON HER PLATE RIGHT NOW.**
+**Corporate Translation: “So Sarah isn’t blocked on it, she’s got a ton on her plate right now.”**
 
 Translation: I am taking the visible half of your project, I have pre-cleared it with someone senior so that it is already decided, and I have entered your capacity into the record as the reason.
 
@@ -248,7 +246,7 @@ One yes, so Setting 1, and here Setting 1 means doing nothing at all. Read it Mo
 
 Notice that in four examples, the settings were 1, 2, 2, and 1. That’s the real distribution, and it is a long way from what you were bracing for.
 
-**A WORD ABOUT THE UNEVEN PENALTY**
+**Sidebar: A Word About the Uneven Penalty**
 
 Chapter 1 said the safe range on this dial is narrower for some readers than for others, and that narrower is not zero. Here is the practical version.
 
@@ -318,11 +316,11 @@ The test is simple and slightly deflating. Find the lightest response that would
 
 Nadia had heavier options in that staff meeting. She used one trade-off sentence and stopped. She still gets what she wants a year later because she has never made anyone pay more than the minimum.
 
-**🎙 SPOKEN SCRIPT: NADIA’S MEETING BOUNDARY (CHAPTER 1 REPRISE)**
+**Spoken Script: Nadia’s Meeting Boundary, from Chapter 1**
 
 “I can take it. Which of the two things you gave me last month should I drop?”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 3: put the trade in writing after the meeting: “Following up on Thursday: I’m taking the migration cleanup, and to make room, the audit moves to next month. Tell me if you’d rather drop the other one.” Dial down, Setting 1: “Can’t take that on this month.”
 
@@ -384,7 +382,7 @@ One more finding. In Ames’s work on managers, miscalibration was remarkably co
 
 It travels. If you have turned into the bad kind, it is not in one relationship where the person had it coming. It is in all of them.
 
-**[EXERCISE] THE QUARTERLY RECALIBRATION**
+**Exercise: The Quarterly Recalibration**
 
 Four times a year, twenty minutes.
 
@@ -396,7 +394,7 @@ Consistently a setting low means you’re still folding and calling it strategy.
 
 Then one question that is not about you: has anyone come to me with a problem they were nervous about this quarter?
 
-If the honest answer is no, that’s your finding, and it outranks everything else on the page.
+If the honest answer is no, that’s your finding, and it outranks everything else on your list.
 
 ### Permission to apologize
 

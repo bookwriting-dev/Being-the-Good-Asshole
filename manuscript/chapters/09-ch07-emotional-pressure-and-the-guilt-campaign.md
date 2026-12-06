@@ -34,9 +34,7 @@ The flattery trap tells you that you are the only one who can actually get this 
 
 The urgency manufacture insists that everything is on fire right now and there is no time to think it through. This is scarcity applied to your afternoon instead of to a product on a shelf. Robert Cialdini’s work on persuasion identified scarcity as one of the most reliable levers on human decision making precisely because urgency short-circuits deliberation, and a request that cannot survive one hour of delay is telling you something about itself, whether or not the person making it knows that is what they are telling you. The antidote is the urgency test question: what happens if the answer waits sixty minutes. Most fires that cannot wait sixty minutes are not actually fires, and the ones that genuinely are will say so plainly when you ask.
 
-**[CORPORATE TRANSLATION] EVERYTHING IS ON FIRE, I NEED THIS RIGHT**
-
-NOW.
+**Corporate Translation: “Everything is on fire, I need this right now.”**
 
 Translation: something is inconvenient, and the person telling you has decided that borrowing your afternoon is cheaper than sitting with the inconvenience himself.
 
@@ -60,7 +58,7 @@ Round three repeats the sentence and adds the consequence, stated as fact rather
 
 There is a known shape to what happens between round two and round three. A behavior that used to get a result does not fade quietly the first time it stops working. It gets louder first. That is an extinction burst: the pressure spikes before it breaks. Surviving that surge, not winning round one, is what this technique is for.
 
-The words do not sharpen as the rounds climb. The stakes named inside them do. A broken record delivered with rising volume has stopped being a broken record and become something else entirely, and section seven comes back to exactly that failure. Look at the two versions side by side, because the difference between them is smaller on the page than it is in practice. The version that fails: “That’s not mine to build. Marketing keeps the current version.” Then, round two, delivered a half step faster and a half tone higher, “I already told you, it’s not mine, marketing has it, I don’t know why you keep asking me.” The content has not changed. The temperature has, and the temperature is what the other person now responds to instead of the words. The version that works repeats round one’s sentence in round two almost unchanged, adds only the fact of the repetition, and lets the flatness itself carry the message that nothing here is up for further discussion. Flat is not the same as cold. Flat is what calm sounds like from the outside when you cannot see how much it is costing to keep it there.
+The words do not sharpen as the rounds climb. The stakes named inside them do. A broken record delivered with rising volume has stopped being a broken record and become something else entirely, and section seven comes back to exactly that failure. Look at the two versions side by side, because the difference between them is smaller on paper than it is in practice. The version that fails: “That’s not mine to build. Marketing keeps the current version.” Then, round two, delivered a half step faster and a half tone higher, “I already told you, it’s not mine, marketing has it, I don’t know why you keep asking me.” The content has not changed. The temperature has, and the temperature is what the other person now responds to instead of the words. The version that works repeats round one’s sentence in round two almost unchanged, adds only the fact of the repetition, and lets the flatness itself carry the message that nothing here is up for further discussion. Flat is not the same as cold. Flat is what calm sounds like from the outside when you cannot see how much it is costing to keep it there.
 
 ## Section 7.4: Passive-Aggression and the Clinical Response
 
@@ -106,7 +104,7 @@ Round two: “That’s the same answer I gave you Monday. Marketing keeps the cu
 
 Round three: “Third time asking. The answer’s still marketing, and I won’t be building this one.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, and send your manager a two-line note confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
 
@@ -114,7 +112,7 @@ Two. The guilt trip response, agree and hold. For “I guess I’ll just have to
 
 “That does sound frustrating. I still can’t take this one on.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, still Setting 1, with a route: offer a specific alternative resource in the same breath, so the hold does not read as abandonment. Dial down, still Setting 1: let the sympathy stand alone and add nothing else.
 
@@ -122,7 +120,7 @@ Three. The flattery trap response. For “You’re honestly the only one who can
 
 “That’s kind of you to say. The answer’s still no.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 4: name the pattern if the compliment keeps arriving as a lever. “I’ve noticed that comes up right before an ask. I still can’t take it on.” Dial down, still Setting 1: accept the compliment and redirect to whoever owns the work, without declining outright.
 
@@ -130,7 +128,7 @@ Four. The urgency test question. For “I need this right now, everything’s on
 
 “What happens if this waits one hour?”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 2: if the fire is real, send it to the actual owner rather than absorbing it yourself. Dial down, still Setting 1: offer a shorter window than an hour if the ask is genuinely time-sensitive but still not yours.
 
@@ -138,7 +136,7 @@ Five. The public ambush deferral. For the ask staged in front of a room where a 
 
 “Let’s take this offline. I’ll follow up right after.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 2, Rung 1. Dial up, Setting 4: if it happens again, name the pattern privately afterward. “That’s the second time this has come up in the staff meeting instead of directly with me.” Dial down, Setting 1: answer briefly and honestly in the room, then offer to go deeper afterward.
 
@@ -146,7 +144,7 @@ Six. Sympathy without surrender, the martyr display response. For visible suffer
 
 “I can hear that you’re stretched thin. I’m still not the person to take this.”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, Rung 1. Dial up, Setting 4: name what you are seeing. “I notice this comes up when things feel hard. The answer doesn’t change with how hard it feels.” Dial down, still Setting 1: pair the decline with one small, genuine offer of help that costs you little.
 
@@ -156,7 +154,7 @@ First and second instance: answer the literal content only, flat and warm, with 
 
 Third instance: “That’s the third comment like that this week. What’s actually going on?”
 
-**CALIBRATION CHECK**
+**Calibration Check**
 
 Setting 1, rising to Setting 4 at the third instance, Rung 1. Dial up, Setting 4, Rung 2: have the third-instance conversation in a booked one-to-one and send a short written note afterward. Dial down, Setting 1 for longer: wait for a fourth instance before naming it, if the relationship is otherwise strong.
 
