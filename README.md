@@ -12,9 +12,11 @@ This repository holds the book's source files and the review and revision work o
 | `manuscript/story-bible.md` | Canonical timeline, people, ownership and exact quotes for the Sarah storyline. Wins over the chapters when they disagree. |
 | `manuscript/framework.md` | Canonical definitions of the dial, the three questions, the ladder and the Calibration Check format. |
 | `manuscript/audiobook-manuscript-v1.txt` | The original studio manuscript as uploaded (PDF text extraction). Kept unchanged as the baseline. |
-| `production/` | Producer and narrator guide, pronunciation glossary, track timings (not narrated). |
-| `cover/` | Cover art. `cover.svg` is the current cover (1600 x 2560). |
-| `review/` | Editorial review and the approved revision plan. |
+| `manuscript/references.md` | Source notes by chapter. Forms the notes section of the companion PDF. |
+| `production/producer-guide.md` | Producer and narrator guide, pronunciation glossary, retail sample, track timings (not narrated). |
+| `production/companion.md` | Source for the companion PDF: framework card, worksheets, script library. |
+| `cover/` | Cover art. **`audiobook-cover-2400.jpg` is the file to upload** (2400 x 2400). `cover/README.md` has the cover text, store metadata and upload checklist. `cover.svg` is the original ebook-shaped design. |
+| `review/` | Editorial review, the approved revision plan, and the final sanity-check plan and report. |
 | `tools/` | `split_manuscript.py`, which produced `manuscript/chapters/` from the v1 text. |
 
 **About the chapter files.** The PDF extraction lost paragraph breaks and subheadings, so `tools/split_manuscript.py` rebuilt them. It also restored the 34 hyphens the PDF stored as control characters (e.g. "color-coded") and removed page headers. A word-level comparison against v1 shows no narrated words lost or changed. Paragraphing is reconstructed, so if an editable original (Word or Google Doc) exists, it should replace these files.

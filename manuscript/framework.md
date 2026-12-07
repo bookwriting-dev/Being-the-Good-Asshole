@@ -1,6 +1,6 @@
 # Framework Spec: the Dial, the Questions, the Ladder, the Code
 
-This is the reference definition of the book's framework. Every Calibration Check in the manuscript must be labelled according to these rules. Proposed relabels are in §6 and will be applied in the Phase 2 correctness pass.
+This is the reference definition of the book's framework. Every Calibration Check in the manuscript must be labelled according to these rules. The relabels proposed in §6 have all been applied (Phases 2 and 4, confirmed in the final sanity check, Dec 2026).
 
 ---
 
