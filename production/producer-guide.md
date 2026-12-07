@@ -18,7 +18,7 @@ Written by D. J. Kearney. Unabridged.
 - Noise floor: -60 dB RMS or quieter.
 - Room tone: 0.5 to 1 second at the head of each track, 1 to 5 seconds at the tail.
 - One chapter per file, matching the track list below. Opening and closing credits are their own tracks.
-- A retail sample of 1 to 5 minutes, with no explicit language in the first lines.
+- A retail sample of 1 to 5 minutes, with no explicit language in the first lines. Use Track 03, Section 1.1, "The Tale of Two Employees": from "Sarah is the most capable person on her team" to the end of the section (about 520 words, roughly 3.5 minutes). It has no explicit language anywhere and introduces both lead characters. Do not include the chapter heading, which contains the full title word.
 
 ## Voice and pace
 
@@ -31,7 +31,7 @@ The manuscript is written for the ear. Read everything on the page in order, inc
 - **Section headings.** Read as written, numbers in words: "Section One Point One: The Tale of Two Employees."
 - **Calibration Check.** Read the heading "Calibration Check," then the line as written, with numbers in words: "Setting Two, Rung One. Dial up, Setting Three: ..." "Dial up: none" is read as written.
 - **Scripts.** The lines in quotation marks after "One.", "Two." and so on are the exact words a listener will say. Voice them crisply, with no rising inflection and no hesitation, and leave about half a second before and after.
-- **Corporate Translation.** Read the heading, then the quoted phrase in a light, recognisable office voice, then "Translation:" and the rest in your normal voice.
+- **Corporate Translation.** Read the heading, then the quoted phrase in a light, recognizable office voice, then "Translation:" and the rest in your normal voice.
 - **Exercise.** Read "Exercise:" and its name, then the instructions at a slightly slower pace.
 - **Sidebar.** Read "Sidebar:" and its title. The sidebar ends where the next section heading begins.
 - **Spoken Script** (one, in Chapter 3). Read the heading as written.
@@ -40,7 +40,7 @@ The manuscript is written for the ear. Read everything on the page in order, inc
 
 ## Pronunciation glossary
 
-Where no pronunciation is given, say the name as spelled. Three entries are marked "confirm with the author". Check those with the author or the researcher's own recorded talks before the session.
+Where no pronunciation is given, say the name as spelled. Four entries are marked "confirm with the author". Check those with the author or the researcher's own recorded talks before the session.
 
 | Name | Say it | Notes |
 |---|---|---|
@@ -79,16 +79,21 @@ Where no pronunciation is given, say the name as spelled. Three entries are mark
 | Francis Flynn | (as spelled) | Help-seeking; with Ames and with Lake. |
 | Vanessa Lake | (as spelled) | With Flynn. |
 | Jonathan Freedman, Scott Fraser | (as spelled) | Foot-in-the-door study. |
+| Sophie Leroy | luh-ROY | Attention residue (Ch2). |
+| Jack Brehm | BREM | Reactance (Ch2); confirm with the author. |
+| Dennis Regan | (as spelled) | Favors and obligation (Ch5). |
 | Ethan Burris | BUR-iss | Challenging versus supportive voice. |
 | Roger Buehler | BYOO-ler | Planning fallacy; confirm with the author. |
 | Dale Griffin, Michael Ross | (as spelled) | With Buehler. |
 | William Becker, Liuba Belkin | LYOO-buh BEL-kin | After-hours email. |
 | Samantha Conroy, Sarah Tuskey | TUS-kee | With Becker. |
+| Steven Rogelberg | ROH-gul-burg | Meeting science (Ch6). |
 | Leslie Perlow | PER-loh | Meetings survey. |
 | Constance Noonan Hadley | (as spelled) | With Perlow. |
 | Eunice Eun | YOO-nis UN | With Perlow. |
 | Tonja Jacobi | TON-yuh juh-KOH-bee | Supreme Court interruptions. |
 | Dylan Schweers | SHWEERZ | With Jacobi. |
+| Manuel Smith | (as spelled) | Broken-record technique (Ch7). |
 | Christine Porath | POR-uth | Incivility. |
 | Christine Pearson | (as spelled) | With Porath. |
 | Robert Cialdini | chal-DEE-nee | Scarcity and persuasion. |
@@ -145,4 +150,4 @@ Word counts exclude the track markers. Durations are estimates at 155 words per 
 
 ## Companion PDF
 
-ACX accepts one PDF companion. The source is `production/companion.md`: the script library, the worksheets and the framework card. The Afterword tells listeners it exists.
+ACX accepts one PDF companion. The source is `production/companion.md` (the framework card, the worksheets and the script library) followed by `manuscript/references.md` as the notes section. Export the two as one PDF, companion first. The Afterword tells listeners it exists.
