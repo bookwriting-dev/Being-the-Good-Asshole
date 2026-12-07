@@ -146,7 +146,7 @@ She tells Marcus in March, in his office, briefly.
 
 She has decided to leave, she says, and names the date. He is quiet for a moment, the way he was quiet a year ago when she asked what it would take to reach a hundred and thirty, and then he asks her, once, whether anything would change her mind. She tells him honestly that nothing would. The reason has nothing to do with him. It is a level question a room decided in November and a reorganization answered again in January, and no counter he could build changes what that room told her about the ceiling on her title.
 
-He does not argue past the one question. He tells her, and means it, that working with her has been the best part of managing this team for two years, and that he is glad for her even though he did not want to hear it today. Then he asks what he can do to make the transition clean, and she has an answer ready.
+He does not argue past the one question. He tells her, and means it, that working with her has been the best part of managing this team for four years, and that he is glad for her even though he did not want to hear it today. Then he asks what he can do to make the transition clean, and she has an answer ready.
 
 That is the whole conversation. No grievances, no negotiation she does not want, nothing about November. He is not the decision-maker who produced this outcome, and he never was. Later that week he asks whether the new company found her or she went looking, and she tells him the truth: she had been keeping the door open for a while before anyone walked through it.
 

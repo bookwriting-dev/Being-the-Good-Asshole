@@ -2,13 +2,13 @@
 
 Run on 7 Dec 2026 against `main` after PR 9, following [`sanity-check-plan.md`](sanity-check-plan.md) (approved by Dustin the same day).
 
-**Result: no Blockers.** 24 Fix items were found and applied in this PR. 14 Queries need Dustin's answer; none of them stops a republish, but the Ch13 timeline one is the most noticeable to a careful listener. 14 Notes are recorded and left as they are.
+**Result: no Blockers.** 24 Fix items were found and applied in this PR. 14 Queries went to Dustin, who answered "All recommended" on 7 Dec 2026; they are applied in this PR too (see the end of this report). 14 Notes are recorded and left as they are.
 
 Line numbers are as found, before the fixes. Track numbers map to chapters as in the producer guide (Track 03 = Chapter 1 … Track 16 = Chapter 14).
 
 ## Totals after the fixes
 
-- **Words:** 78,203, about 8 h 25 min at 155 wpm. The track table is regenerated with a written counting rule (see Step 1.1).
+- **Words:** 78,201 after the Query answers, about 8 h 25 min at 155 wpm. The track table is regenerated with a written counting rule (see Step 1.1).
 - **Calibration Checks:** 70 in the chapters, all parse in the fixed format.
 - **Companion:** 290 of 290 script-library paragraphs match the chapters word for word.
 
@@ -109,7 +109,7 @@ Line numbers are as found, before the fixes. Track numbers map to chapters as in
 
 ## Queries for Dustin
 
-Each has a recommendation. Nothing here has been changed yet.
+**Answered 7 Dec 2026: "All recommended."** Q1–Q3 and Q5–Q12 are applied as recommended (chapters and companion). Q4 and Q14 keep the text as it is, as recommended. Q13 keeps the credits as they are (© 2026, D. J. Kearney, for text and audio).
 
 1. **"Read that again" (Ch1:160, Ch3:13).** A listener can't reread. Recommend "Let that land." in Ch1 and "Hear it again, and notice …" in Ch3.
 2. **Spoken "Setting 3" (Ch4:337, Ch5:383–385).** Recommend making it written in both places: "a Setting 3 note … sent privately, once."

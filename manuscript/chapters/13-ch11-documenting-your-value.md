@@ -202,7 +202,7 @@ Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who 
 
 Setting 1, Rung 1. Dial up, still Setting 1, fuller: every claim carries a link, and every number its source and range. Keep this version in the six months before a promotion cycle. Dial down, still Setting 1: two lines, shipped and declined, on a week with no fifteen minutes to spare.
 
-Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
+Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q1 planning input. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
 
 Sent on a schedule, with no preamble asking whether it is useful and no apology for the length. If it goes to the skip-level too, it goes to both at once and openly, because a version your manager discovers later is a very different document from one he was copied on. It is a named, visible claim, so Setting 2, and it escalates nothing, so Rung 1. Whatever the cadence, keep the number.
 
@@ -258,6 +258,6 @@ Visibility without boundaries. Repeated here because it is the failure that undo
 
 ### What this is for
 
-Sarah’s document has six weeks in it. One monthly update has gone out, to Marcus, five bullets with a number in the last one, and he replied with a single line saying this was useful and to keep sending it. That is roughly what the visible result is supposed to be at six weeks. Her next review is eleven months away, which is a long time to run a habit on faith. But that is not what the file is for. A record of what you are worth is inert until somebody uses it in a conversation where money is on the table, and Sarah has not asked for four years running. The document does not fix that. It means that when she walks into that conversation, the case is already built, dated, checkable, and sitting in a file she has kept since November.
+Sarah’s document has two weeks in it. One monthly update has gone out, to Marcus, five bullets with a number in the last one, and he replied with a single line saying this was useful and to keep sending it. That is roughly what the visible result is supposed to be at two weeks. Her next review is eleven months away, which is a long time to run a habit on faith. But that is not what the file is for. A record of what you are worth is inert until somebody uses it in a conversation where money is on the table, and Sarah has not asked for four years running. The document does not fix that. It means that when she walks into that conversation, the case is already built, dated, checkable, and sitting in a file she has kept since November.
 
 The conversation itself is a different skill, and it is the next chapter.

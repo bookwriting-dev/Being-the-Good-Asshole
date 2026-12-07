@@ -128,7 +128,7 @@ Round three: “Third time asking. The answer’s still Marketing, and I won’t
 
 **Calibration Check**
 
-Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, and send your manager a two-line note confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
+Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
 
 Two. The guilt trip response, agree and hold. For “I guess I’ll just have to figure it out on my own.”
 

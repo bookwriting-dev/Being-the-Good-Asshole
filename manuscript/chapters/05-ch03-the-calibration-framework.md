@@ -10,7 +10,7 @@ Tuesday, 11:20 in the morning. The message lands in a channel with twenty-six pe
 
 “Talked to Priya. We’re going to pull the reporting workstream over to my side so Sarah isn’t blocked on it, she’s got a ton on her plate right now. Will circle back with a plan by Friday.”
 
-Read it again and notice how much work it’s doing.
+Hear it again, and notice how much work it’s doing.
 
 The reporting workstream is the only piece of the migration anyone above the VP will ever see. It’s the part with charts in it. And as of 11:20 it is being taken from her, framed as a kindness, in front of twenty-six witnesses, with a note in the permanent record that Sarah has a ton on her plate.
 

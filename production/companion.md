@@ -376,7 +376,7 @@ Round three: “Third time asking. The answer’s still Marketing, and I won’t
 
 **Calibration Check**
 
-Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, and send your manager a two-line note confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
+Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
 
 Two. The guilt trip response, agree and hold. For “I guess I’ll just have to figure it out on my own.”
 
@@ -592,7 +592,7 @@ Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who 
 
 Setting 1, Rung 1. Dial up, still Setting 1, fuller: every claim carries a link, and every number its source and range. Keep this version in the six months before a promotion cycle. Dial down, still Setting 1: two lines, shipped and declined, on a week with no fifteen minutes to spare.
 
-Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
+Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q1 planning input. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
 
 Sent on a schedule, with no preamble asking whether it is useful and no apology for the length. If it goes to the skip-level too, it goes to both at once and openly, because a version your manager discovers later is a very different document from one he was copied on. It is a named, visible claim, so Setting 2, and it escalates nothing, so Rung 1. Whatever the cadence, keep the number.
 
@@ -730,7 +730,7 @@ Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask for it in the same 
 
 Five. The second-vague-no response.
 
-“I want to name something directly. This is the second consecutive cycle where promotion stalled: last cycle without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
+“I want to name something directly. This is the second cycle where promotion stalled: the first time without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
 
 Name the pattern like this only if three things hold. You are prepared to leave if the answer is more deflection. You have outside options or enough runway. And you have checked that this is a barrier in your organization rather than a company-wide freeze. Without all three, naming it can cost you the relationship with your manager before your runway is built. If you face a steeper backlash penalty, send it in writing as a career-planning question rather than saying it across a table.
 
