@@ -24,4 +24,19 @@ Everything below must match the store metadata and the spoken credits exactly.
 - The cover is square, at least 2400 x 2400, RGB, JPG or PNG. It has no borders, no web addresses, no prices, and no "audiobook" or "unabridged" wording.
 - The title, subtitle and author on the cover match the metadata.
 - The credits tracks (01 and 19) say the same title and author.
-- The companion PDF (`production/companion.md`, exported to PDF) is uploaded as the supplementary PDF.
+- The companion PDF (`production/companion.md` followed by `manuscript/references.md`, exported together as one PDF) is uploaded as the supplementary PDF.
+- Author's Republic wants a plain filename: letters and numbers only, no spaces or special characters. Rename a copy before uploading, for example `GoodAssholesPlaybook2400.jpg`.
+- Keep the lower-right corner clear of key text; some stores overlay a badge there. The current design already does.
+- The JPG declares 72 dpi in its header (fixed in the final sanity check; it used to declare no unit).
+
+## Store metadata
+
+Enter these exactly, on ACX/Audible and on Author's Republic.
+
+| Field | Value |
+|---|---|
+| Title | The Good As\*hole's Playbook |
+| Subtitle | Scripts and Strategies for Workplace Survival |
+| Author | D. J. Kearney |
+| Narrator | To be confirmed. Must match the closing credits word for word. |
+| Companion PDF | `production/companion.md` followed by `manuscript/references.md`, as one PDF |

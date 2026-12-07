@@ -110,7 +110,7 @@ One crucial legal caveat on those receipts: your decision log and work artifacts
 
 ## Section 9.6: Scripts
 
-Six scripts, each followed by its Calibration Check in the fixed order. No multi-round scripts this chapter. The first two are spoken in the moment, and are worth saying out loud once, alone, before you need them for real, the same discipline this book has asked of every live script since Chapter 6. The rest are written, so they can carry a bit more structure, since a keyboard buys you time a room does not.
+Six scripts, each followed by its Calibration Check in the fixed order. No multi-round scripts this chapter. Three of them, the second through the fourth, are spoken in the moment, and are worth saying out loud once, alone, before you need them for real, the same discipline this book has asked of every live script since Chapter 6. The other three are written, so they can carry a bit more structure, since a keyboard buys you time a room does not.
 
 One. The standard recap. For every consequential exchange, sent the same way regardless of who it goes to.
 

@@ -382,7 +382,7 @@ The ask that arrives already promised. “I told them you’d handle it.”
 
 Ryan did a version of this in Chapter 3, in a channel with twenty-six people in it, framed as a kindness. Chapter 4 priced it at Setting 3 from a manager, and it costs the same from a peer: a commitment was made using your time, and your time was not consulted.
 
-Privately, once, and short. “I need you to check with me before committing my time. Ask me first and the answer will usually be yes.” The second half is not softening. It is the actual position, and it makes the first half land as a process correction instead of an accusation.
+A short written note, sent privately, once. “I need you to check with me before committing my time. Ask me first and the answer will usually be yes.” The second half is not softening. It is the actual position, and it makes the first half land as a process correction instead of an accusation.
 
 ### Failure modes
 

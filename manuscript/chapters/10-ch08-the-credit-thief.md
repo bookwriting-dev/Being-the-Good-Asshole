@@ -42,7 +42,7 @@ It compounds worse than anything in Part 2. In 1968 the sociologist Robert Merto
 
 Grant’s framework from Chapter 1 says who this chapter is for. Selfless givers are the people credit theft gets run against, because matchers notice when reciprocity breaks and takers expect to be watched. Nobody runs this play against somebody keeping score. The reader who most needs a timestamp is the one who has never thought to make one, on the reasonable and mistaken assumption that good work is its own record.
 
-Run credit theft through the three-question test from Chapter 3 and it almost always scores three for three. Does it repeat? Ask anyone who has watched it happen once whether they expect it to happen again, and the honest answer is usually yes. Does it compound? See Merton, above. Does anyone see it? By definition, since the whole mechanism depends on an audience watching the wrong name attach to the right work. Three for three is why this chapter opens at Setting 2 and moves fast, rather than starting at Setting 1 the way most of Part 2 did.
+Run credit theft through the three-question test from Chapter 3 and it almost always scores three for three. Does it repeat? Ask anyone who has watched it happen once whether they expect it to happen again, and the honest answer is usually yes. Does it compound? Remember Merton. Does anyone see it? By definition, since the whole mechanism depends on an audience watching the wrong name attach to the right work. Three for three is why this chapter opens at Setting 2 and moves fast, rather than starting at Setting 1 the way most of Part 2 did.
 
 That score is why this chapter is a ladder rather than a single move. A three-for-three problem does not resolve in one conversation, and treating it as though it might is how you overcorrect on a first offense that never repeats, or underreact to a pattern that is already nine months old. What follows climbs Chapter 3’s ladder in order, starting with the room you are standing in.
 
@@ -62,9 +62,9 @@ Fix collaboration hygiene before the work starts, not after. “Let’s combine 
 
 Here is the honest limit. None of these four habits would have stopped Ryan’s takeover of the reporting workstream. It happened in writing, in a channel, with Sarah’s name plainly on the original assignment. He did not need to blur who owned it. He only needed the standing to reassign it, and reassignment beats a timestamp whenever somebody senior enough signs off. Prevention defends against absorption and opportunism. It does not defend against somebody with the standing to simply take the thing, which is why this chapter needs a ladder. Keep the habits anyway. They will handle most of what happens to you.
 
-## Section 8.4: Rung One to Rung Two: Real-Time Reclamation
+## Section 8.4: Rung One: Real-Time Reclamation
 
-Rungs one and two happen almost on top of each other here. A private word rarely fits something that just happened in front of eight people, so real-time reclamation works as both at once: the private word, delivered in public because the theft was.
+A private word rarely fits something that just happened in front of eight people, so real-time reclamation happens in the room. It is still Rung 1: one response, in good faith, delivered in public because the theft was. The written record is Rung 2, and that comes next.
 
 The move itself has two parts, and the whole point is that neither one accuses anybody of anything. Attach yourself to the idea rather than correcting the record. Do not say Ryan is wrong, or that the slide is actually hers, or anything that requires the room to adjudicate a dispute it did not know it was having. Instead, extend the point with one detail specific enough that only the person who actually built the thing could produce it on the spot.
 
@@ -78,7 +78,7 @@ Some readers will freeze, and the room will move on before the nerve arrives. Th
 
 And if you face a sharp backlash penalty for speaking up in the room, the written follow-up is not just the fallback. It can be the main path: a factual line in the meeting chat or the recap thread claims the ground without the spoken confrontation.
 
-## Section 8.5: Rung Two to Rung Three: The Private Warning and the Paper Trail
+## Section 8.5: Rung Two: The Private Warning and the Paper Trail
 
 Most credit theft never needs anything past the last section. Ryan’s case does, because the room correction handles what happened in the meeting and does nothing about what happens the next time nobody is watching.
 
@@ -96,7 +96,7 @@ Making sure nobody gets a second free theft was.
 
 By the standard this chapter is actually being held to, that is winning. A year from now, the room remembers who corrected the record calmly, and the file backs her up if anyone checks.
 
-## Section 8.6: Rung Three to Rung Four: The Repeat Offender
+## Section 8.6: Rung Three: The Repeat Offender
 
 Ryan does it again.
 

@@ -202,7 +202,7 @@ Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who 
 
 Setting 1, Rung 1. Dial up, still Setting 1, fuller: every claim carries a link, and every number its source and range. Keep this version in the six months before a promotion cycle. Dial down, still Setting 1: two lines, shipped and declined, on a week with no fifteen minutes to spare.
 
-Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
+Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q1 planning input. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
 
 Sent on a schedule, with no preamble asking whether it is useful and no apology for the length. If it goes to the skip-level too, it goes to both at once and openly, because a version your manager discovers later is a very different document from one he was copied on. It is a named, visible claim, so Setting 2, and it escalates nothing, so Rung 1. Whatever the cadence, keep the number.
 
@@ -212,7 +212,7 @@ Setting 2, Rung 1. Dial up, Setting 3: the same five bullets, with the blocked l
 
 Three. The review prep memo. Sent a week before the review, unrequested.
 
-“Ahead of next week, I pulled together what I’ve got from this year so it’s in one place. Four things I’d point at: the handoff proposal, which came out of the exceptions-queue reversal and is now on the steering agenda for Q4; the deadline tracker three departments run on, about three and a half hours a week since March; the migration cleanup work, with the ops estimate on what the reconciliation fix saved them; and the things I declined this year and why, since a couple of those were the harder calls. Links to everything below. Happy to talk through any of it, and equally happy if it’s more useful to you as raw material.”
+“Ahead of next week, I pulled together what I’ve got from this year so it’s in one place. Four things I’d point at: the handoff proposal, which came out of the exceptions-queue reversal and is now on next quarter’s steering agenda; the deadline tracker three departments run on, about three and a half hours a week since March; the migration cleanup work, with the ops estimate on what the reconciliation fix saved them; and the things I declined this year and why, since a couple of those were the harder calls. Links to everything below. Happy to talk through any of it, and equally happy if it’s more useful to you as raw material.”
 
 The last clause does real work. This is not a demand about how you are assessed. It is source material for somebody who would otherwise write about you from memory, and framing it that way is both accurate and the reason it gets used. As written it is Setting 2. It becomes Setting 3 only when you send it into a cycle you already know will be contested, or after a review that erased a year of your work.
 
@@ -258,6 +258,6 @@ Visibility without boundaries. Repeated here because it is the failure that undo
 
 ### What this is for
 
-Sarah’s document has six weeks in it. One monthly update has gone out, to Marcus, five bullets with a number in the last one, and he replied with a single line saying this was useful and to keep sending it. That is roughly what the visible result is supposed to be at six weeks. Her next review is eleven months away, which is a long time to run a habit on faith. But that is not what the file is for. A record of what you are worth is inert until somebody uses it in a conversation where money is on the table, and Sarah has not asked for four years running. The document does not fix that. It means that when she walks into that conversation, the case is already built, dated, checkable, and sitting in a file she has kept since November.
+Sarah’s document has two weeks in it. One monthly update has gone out, to Marcus, five bullets with a number in the last one, and he replied with a single line saying this was useful and to keep sending it. That is roughly what the visible result is supposed to be at two weeks. Her next review is eleven months away, which is a long time to run a habit on faith. But that is not what the file is for. A record of what you are worth is inert until somebody uses it in a conversation where money is on the table, and Sarah has not asked for four years running. The document does not fix that. It means that when she walks into that conversation, the case is already built, dated, checkable, and sitting in a file she has kept since November.
 
 The conversation itself is a different skill, and it is the next chapter.

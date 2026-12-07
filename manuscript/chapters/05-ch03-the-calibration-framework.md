@@ -10,7 +10,7 @@ Tuesday, 11:20 in the morning. The message lands in a channel with twenty-six pe
 
 “Talked to Priya. We’re going to pull the reporting workstream over to my side so Sarah isn’t blocked on it, she’s got a ton on her plate right now. Will circle back with a plan by Friday.”
 
-Read it again and notice how much work it’s doing.
+Hear it again, and notice how much work it’s doing.
 
 The reporting workstream is the only piece of the migration anyone above the VP will ever see. It’s the part with charts in it. And as of 11:20 it is being taken from her, framed as a kindness, in front of twenty-six witnesses, with a note in the permanent record that Sarah has a ton on her plate.
 
@@ -278,7 +278,7 @@ The dial is about how hard. The ladder is about order, and it’s a separate ski
 
 Four rungs.
 
-Rung one: the private word, assuming good faith. One conversation, one on one, in which you take it as given that the other person didn’t intend the effect. You are not pretending. You genuinely don’t know yet, and most of the time you’ll be right.
+Rung one: the private word, assuming good faith. One conversation, one-on-one, in which you take it as given that the other person didn’t intend the effect. You are not pretending. You genuinely don’t know yet, and most of the time you’ll be right.
 
 Rung two: the written record. It continues, so it goes in writing. Still just between you, still perfectly civil, now permanent.
 

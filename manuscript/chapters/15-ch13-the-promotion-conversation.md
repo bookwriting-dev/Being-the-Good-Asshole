@@ -6,7 +6,7 @@ Chapter promise: You’ll run a promotion campaign the way the people who get pr
 
 ## Section 13.1: The Sentence He Heard in the Room
 
-Sarah sits down across from Marcus on a Tuesday afternoon in March, at 3:20, four months after the December conversation about her raise, and the first thing that happens is the good thing.
+Sarah sits down across from Marcus on a Tuesday afternoon in March, at 3:20, three months after the December conversation about her raise, and the first thing that happens is the good thing.
 
 He turns his laptop a few degrees toward her, the same gesture from her November review, and this time the screen shows not two adjectives in a box but a compensation change form, already filled in and routed. A hundred and twelve, effective in March: the number he named in December, on the date he named, without her having to ask again.
 
@@ -22,7 +22,7 @@ Marcus is quiet for a second longer than the question seems to need, and when he
 
 That is a different room, he says. It is not one he can adjust from where he sits. It is the room where levels get decided, once a year, and the honest thing to tell her is that he has been in that room for her once before and it did not go well.
 
-Last year, he says. Before any of this. He took her title change into calibration, made the case and lost, and the loss came back the way losses in that room do: warm, generous about her work, and without specifics. “Not ready yet.” He told her at the time that he had lost, rather than letting it quietly disappear. What he never told her, because there was nothing useful in it, was what the sentence in the room had sounded like.
+Two Novembers ago, he says. Before any of this. He took her title change into calibration, made the case and lost, and the loss came back the way losses in that room do: warm, generous about her work, and without specifics. “Not ready yet.” He told her at the time that he had lost, rather than letting it quietly disappear. What he never told her, because there was nothing useful in it, was what the sentence in the room had sounded like.
 
 Now she is asking, so he tells her. It sounded like someone who liked what they read on paper and could not point to a single specific thing that crossed a line the current title does not already cover.
 
@@ -118,7 +118,7 @@ A promotion conversation you have to win in the room is a promotion conversation
 
 Five things, in order, across roughly a year. The criteria in writing. A gap plan agreed with your manager, informally. Quarterly evidence check-ins, so the file is current rather than reconstructed. A case memo, sent before the cycle closes. And then the conversation itself, which by then should be confirming something rather than deciding it.
 
-Sarah’s April conversation with Marcus sets the criteria and the gap plan. He tells her plainly what the room said last year: nothing on the record, no rubric anyone had written down. This time they build one, four items, agreed and dated: ownership of work that crosses team boundaries, a consequential decision she owns end to end, visibility above Marcus, and a colleague or two willing to say she already operates at the next level. She writes it down that evening and logs it, because a gap plan nobody wrote down is Chapter 12’s silent-no on a different calendar.
+Sarah’s April conversation with Marcus sets the criteria and the gap plan. He tells her plainly what the room said the first time: nothing on the record, no rubric anyone had written down. This time they build one, four items, agreed and dated: ownership of work that crosses team boundaries, a consequential decision she owns end to end, visibility above Marcus, and a colleague or two willing to say she already operates at the next level. She writes it down that evening and logs it, because a gap plan nobody wrote down is Chapter 12’s silent-no on a different calendar.
 
 The quarterly check-ins, June and then September, are short. Fifteen minutes each, built from whatever the brag document already has in it that quarter. The second one is simply the first one with more evidence in it, which is most of the point of running check-ins at all rather than saving the whole case for October.
 
@@ -162,13 +162,13 @@ Sarah runs the five questions anyway. “What was the gap?” gets a partial ans
 
 She does not get angry, and this chapter will not be angry on her behalf. Nobody in the room did anything to her specifically. A structure moved, and she was standing in front of it.
 
-What she notices, walking out, is how different this deferral feels from last year’s. Last year she had nothing to hold up against the sentence, and it took the rest of that winter to stop turning it over. This time she has a memo met in full, a manager who argued it and can say how, a senior colleague who spoke for her, and a written reason that names a decision she can watch unfold. The disappointment is real. For the first time, she can see its shape.
+What she notices, walking out, is how different this deferral feels from the first one. The first time she had nothing to hold up against the sentence, and it took the rest of that winter to stop turning it over. This time she has a memo met in full, a manager who argued it and can say how, a senior colleague who spoke for her, and a written reason that names a decision she can watch unfold. The disappointment is real. For the first time, she can see its shape.
 
 A reason that was not on the list is not a reason. It is a decision that has already been made, explained to you afterward.
 
 ### The second warm vagueness
 
-Twice now. Last year, undocumented, no criteria, no specifics, nothing to hold anyone to. This year, every item on a documented list met, and a deferral for a reason that came from outside the list entirely.
+Twice now. The first time, undocumented, no criteria, no specifics, nothing to hold anyone to. This year, every item on a documented list met, and a deferral for a reason that came from outside the list entirely.
 
 A documented roadmap that gets met and then overridden by something that was never on the list is no longer information about your file. It is information about the organization, and that is the next chapter’s question.
 
@@ -210,7 +210,7 @@ Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask for it in the same 
 
 Five. The second-vague-no response.
 
-“I want to name something directly. This is the second consecutive cycle where promotion stalled: last cycle without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
+“I want to name something directly. This is the second cycle where promotion stalled: the first time without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
 
 Name the pattern like this only if three things hold. You are prepared to leave if the answer is more deflection. You have outside options or enough runway. And you have checked that this is a barrier in your organization rather than a company-wide freeze. Without all three, naming it can cost you the relationship with your manager before your runway is built. If you face a steeper backlash penalty, send it in writing as a career-planning question rather than saying it across a table.
 

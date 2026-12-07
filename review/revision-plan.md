@@ -1,6 +1,6 @@
 # Revision Plan: *The Good As\*hole's Playbook*
 
-Status: **approved by Dustin on 6 Dec 2026, as written.** The recommended answers to D2–D5 are adopted. D1 (title spelling) stays open until Phase 6. D5: no editable original has been provided, so the per-chapter Markdown files are the working text.
+Status: **approved by Dustin on 6 Dec 2026, as written.** The recommended answers to D2–D5 are adopted. D1 was decided on 6 Dec 2026: "As\*hole" with the asterisk in all printed text; the narrator says the full word. **All six phases are done** (PRs 2–9). The final pre-republish check is in [`sanity-check-plan.md`](sanity-check-plan.md) and [`sanity-check-report.md`](sanity-check-report.md). D5: no editable original has been provided, so the per-chapter Markdown files are the working text.
 The findings behind each item are in [`editorial-review.md`](editorial-review.md); section numbers (S1–S10) refer to it.
 
 ## Guiding principles

@@ -1,6 +1,6 @@
 # Story Bible
 
-The single source of truth for the Sarah storyline. When the manuscript and this file disagree, **this file wins** and the manuscript gets fixed in a revision pass. Each decision that changes existing text is marked **[FIX]** with the chapter it touches.
+The single source of truth for the Sarah storyline. When the manuscript and this file disagree, **this file wins** and the manuscript gets fixed in a revision pass. Each decision that changes existing text is marked **[FIX]** with the chapter it touches. All [FIX] items have been applied or their passages were cut (confirmed in the final sanity check, Dec 2026).
 
 Year labels: **Y0** is the year before the book opens, **Y1** is the main story year (Chapters 1–12), **Y2** is Chapters 13–14, and **Y3** is the exit.
 

@@ -34,7 +34,7 @@ Start with the incentive, because the incentive explains everything downstream o
 
 So nobody has to be thoughtless for your week to fill. The person who scheduled your Tuesday stand-up is inside the same trap you are, paying a price they cannot see any more clearly than you can see the price you are charging whoever you invite to something of your own.
 
-Then why does nothing get canceled? Because everyone believes their own meetings are the exception. Steven Rogelberg surveyed more than thirteen hundred employees at a large company and found they rated meetings they personally called as productive at seventy-nine percent, and meetings someone else called at fifty-six. Twenty-three points, running in the same direction every time: your own meeting looks fine from the inside and somebody else’s looks fine from the inside too, and nobody ever tells a meeting owner otherwise, because nobody tells meeting owners anything.
+Then why does nothing get canceled? Because everyone believes their own meetings are the exception. Steven Rogelberg reports a survey of more than thirteen hundred employees at a large company, who rated meetings they personally called as productive at seventy-nine percent, and meetings someone else called at fifty-six. Twenty-three points, running in the same direction every time: your own meeting looks fine from the inside and somebody else’s looks fine from the inside too, and nobody ever tells a meeting owner otherwise, because nobody tells meeting owners anything.
 
 This is the same blind spot Chapter 3 found with assertiveness, where people had no way to see how their own behavior landed on the other person. Same shape, different domain. The owner of your worst recurring meeting is not being stubborn. He has never once received evidence that it is bad.
 
@@ -79,8 +79,6 @@ Three. Recurring-meeting divestment. Leaving a standing meeting you have sat in 
 “I’ve gone through my recurring meetings this quarter and this is one I don’t think I need weekly anymore. I’ll watch the notes and jump back in for anything that touches my scope.”
 
 The Monday alignment call with no traceable owner, the one from the top of this chapter, is the obvious candidate for most readers. Naming the exit as an audit rather than as a verdict is what keeps it from reading as a judgment on the meeting itself, or on the person who has been running it for a year without anyone asking whether it still earns its slot.
-
-This is Setting 2, Rung 1.
 
 **Calibration Check**
 
@@ -183,8 +181,6 @@ Setting 1, Rung 1. Dial up, Setting 2: say who benefits and why, so it reads as 
 Four. The recurring-meeting exit. For the standing series you have sat in for a year out of habit rather than out of any decision anyone can point to.
 
 “I’ve gone through my recurring meetings this quarter and this is one I don’t think I need weekly anymore. I’ll watch the notes and jump back in for anything that touches my scope.”
-
-Setting 2, Rung 1.
 
 **Calibration Check**
 

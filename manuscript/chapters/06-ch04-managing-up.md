@@ -308,7 +308,7 @@ Both of those are true at once. The second one does not contaminate the first. A
 
 Setting 3, Rung 2. Dial up, Setting 3, Rung 3: copy the person downstream of the deliverable that moves. Dial down, Setting 2: say it at the end of your next one-on-one instead of writing it.
 
-Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put “urgent” in it and I’ll jump.”
+Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put ‘urgent’ in it and I’ll jump.”
 
 It is framed on performance, it describes behavior already in place, and it hands back a mechanism. If the evening messages keep coming after this conversation, that is a pattern, and it goes in your one-on-one notes.
 
@@ -334,7 +334,7 @@ The third occurrence. Chapter 3’s question one, applied upward. Two is coincid
 
 Asks that contradict your manager’s own stated priorities. When the doorway request cuts across the thing he told the team was most important in January, you are not pushing back on him. You are handing him a contradiction he set up himself. That is the safest possible place to spend a setting.
 
-Anything that arrives already promised. “I told Finance you’d have it Thursday.” The commitment was made using your time, without your time being consulted. That is a Setting 3 conversation about how commitments get made, held privately, once.
+Anything that arrives already promised. “I told Finance you’d have it Thursday.” The commitment was made using your time, without your time being consulted. That is a Setting 3 note about how commitments get made, sent privately, once.
 
 ### Failure modes
 
@@ -356,7 +356,7 @@ This is Chapter 3’s first self-audit signal, Setting 3 on one-off situations, 
 
 Monday again. Not the same Monday, and it takes Sarah six weeks to get here, which is worth knowing because you are going to want it to take one.
 
-Marcus in the doorway. Something about a customer deck that Sales needs. “Yes, I can do that. I’ve got the forecast Thursday and the vendor follow-up Friday. If the deck’s ahead of the follow-up, I’d move the follow-up to Tuesday. Want me to do that?” Marcus thinks about it for maybe three seconds and says yes, move the follow-up, and thanks, and goes.
+Marcus in the doorway. Something about a customer deck that Sales needs. “Yes, I can do that. I’ve got the June forecast refresh Thursday and the vendor follow-up Friday. If the deck’s ahead of the follow-up, I’d move the follow-up to Tuesday. Want me to do that?” Marcus thinks about it for maybe three seconds and says yes, move the follow-up, and thanks, and goes.
 
 That’s it. That’s the whole event. Nobody’s voice changed, nobody was difficult, and the entire transaction took nineteen seconds and a message afterward that took forty more.
 

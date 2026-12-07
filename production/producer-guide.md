@@ -5,7 +5,7 @@
 **The Good As\*hole's Playbook: Scripts and Strategies for Workplace Survival**
 Written by D. J. Kearney. Unabridged.
 
-**Total words: 78,492. Estimated finished audio: about 8 hours 26 minutes** at 155 words per minute.
+**Total words: 78,201. Estimated finished audio: about 8 hours 25 minutes** at 155 words per minute.
 
 > Title spelling (D1, decided by Dustin on 6 Dec 2026): **As\*hole** with the asterisk on the cover, the store title, the credits text and the companion PDF. The narrator says the full word, "Asshole's".
 
@@ -18,7 +18,7 @@ Written by D. J. Kearney. Unabridged.
 - Noise floor: -60 dB RMS or quieter.
 - Room tone: 0.5 to 1 second at the head of each track, 1 to 5 seconds at the tail.
 - One chapter per file, matching the track list below. Opening and closing credits are their own tracks.
-- A retail sample of 1 to 5 minutes, with no explicit language in the first lines.
+- A retail sample of 1 to 5 minutes, with no explicit language in the first lines. Use Track 03, Section 1.1, "The Tale of Two Employees": from "Sarah is the most capable person on her team" to the end of the section (about 520 words, roughly 3.5 minutes). It has no explicit language anywhere and introduces both lead characters. Do not include the chapter heading, which contains the full title word.
 
 ## Voice and pace
 
@@ -31,7 +31,7 @@ The manuscript is written for the ear. Read everything on the page in order, inc
 - **Section headings.** Read as written, numbers in words: "Section One Point One: The Tale of Two Employees."
 - **Calibration Check.** Read the heading "Calibration Check," then the line as written, with numbers in words: "Setting Two, Rung One. Dial up, Setting Three: ..." "Dial up: none" is read as written.
 - **Scripts.** The lines in quotation marks after "One.", "Two." and so on are the exact words a listener will say. Voice them crisply, with no rising inflection and no hesitation, and leave about half a second before and after.
-- **Corporate Translation.** Read the heading, then the quoted phrase in a light, recognisable office voice, then "Translation:" and the rest in your normal voice.
+- **Corporate Translation.** Read the heading, then the quoted phrase in a light, recognizable office voice, then "Translation:" and the rest in your normal voice.
 - **Exercise.** Read "Exercise:" and its name, then the instructions at a slightly slower pace.
 - **Sidebar.** Read "Sidebar:" and its title. The sidebar ends where the next section heading begins.
 - **Spoken Script** (one, in Chapter 3). Read the heading as written.
@@ -40,7 +40,7 @@ The manuscript is written for the ear. Read everything on the page in order, inc
 
 ## Pronunciation glossary
 
-Where no pronunciation is given, say the name as spelled. Three entries are marked "confirm with the author". Check those with the author or the researcher's own recorded talks before the session.
+Where no pronunciation is given, say the name as spelled. Four entries are marked "confirm with the author". Check those with the author or the researcher's own recorded talks before the session.
 
 | Name | Say it | Notes |
 |---|---|---|
@@ -79,16 +79,21 @@ Where no pronunciation is given, say the name as spelled. Three entries are mark
 | Francis Flynn | (as spelled) | Help-seeking; with Ames and with Lake. |
 | Vanessa Lake | (as spelled) | With Flynn. |
 | Jonathan Freedman, Scott Fraser | (as spelled) | Foot-in-the-door study. |
+| Sophie Leroy | luh-ROY | Attention residue (Ch2). |
+| Jack Brehm | BREM | Reactance (Ch2); confirm with the author. |
+| Dennis Regan | (as spelled) | Favors and obligation (Ch5). |
 | Ethan Burris | BUR-iss | Challenging versus supportive voice. |
 | Roger Buehler | BYOO-ler | Planning fallacy; confirm with the author. |
 | Dale Griffin, Michael Ross | (as spelled) | With Buehler. |
 | William Becker, Liuba Belkin | LYOO-buh BEL-kin | After-hours email. |
 | Samantha Conroy, Sarah Tuskey | TUS-kee | With Becker. |
+| Steven Rogelberg | ROH-gul-burg | Meeting science (Ch6). |
 | Leslie Perlow | PER-loh | Meetings survey. |
 | Constance Noonan Hadley | (as spelled) | With Perlow. |
 | Eunice Eun | YOO-nis UN | With Perlow. |
 | Tonja Jacobi | TON-yuh juh-KOH-bee | Supreme Court interruptions. |
 | Dylan Schweers | SHWEERZ | With Jacobi. |
+| Manuel Smith | (as spelled) | Broken-record technique (Ch7). |
 | Christine Porath | POR-uth | Incivility. |
 | Christine Pearson | (as spelled) | With Porath. |
 | Robert Cialdini | chal-DEE-nee | Scarcity and persuasion. |
@@ -120,29 +125,29 @@ Where no pronunciation is given, say the name as spelled. Three entries are mark
 
 | Track | Contents | Words | Est. duration |
 |---|---|---|---|
-| 01 | Opening Credits | 38 | 0:15 |
-| 02 | Introduction and front matter | 1,570 | 10:08 |
-| 03 | Part One. Chapter 1: The Nice Employee Trap | 4,369 | 28:11 |
-| 04 | Chapter 2: The Psychology of Professional Self-Defense | 3,659 | 23:36 |
-| 05 | Chapter 3: The Calibration Framework | 6,890 | 44:27 |
-| 06 | Part Two. Chapter 4: Managing Up | 5,592 | 36:05 |
-| 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,345 | 40:56 |
-| 08 | Chapter 6: The Meeting Wars | 5,517 | 35:36 |
-| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,319 | 34:19 |
-| 10 | Part Three. Chapter 8: The Credit Thief | 4,775 | 30:48 |
-| 11 | Chapter 9: The Underminer and the Gaslighter | 4,984 | 32:09 |
-| 12 | Chapter 10: Going Over Heads and Around Walls | 5,628 | 36:19 |
-| 13 | Part Four. Chapter 11: Documenting Your Value | 5,549 | 35:48 |
-| 14 | Chapter 12: The Money Conversations | 6,505 | 41:58 |
-| 15 | Chapter 13: The Promotion Conversation | 5,040 | 32:31 |
-| 16 | Chapter 14: Knowing When to Walk | 6,054 | 39:03 |
-| 17 | Afterword | 444 | 2:52 |
-| 18 | Acknowledgments | 154 | 1:00 |
-| 19 | Closing Credits | 60 | 0:23 |
-| **Total** | | **78,492** | **about 8 h 26 min** |
+| 01 | Opening Credits | 21 | 0:08 |
+| 02 | Introduction and front matter | 1,565 | 10:06 |
+| 03 | Part One. Chapter 1: The Nice Employee Trap | 4,362 | 28:09 |
+| 04 | Chapter 2: The Psychology of Professional Self-Defense | 3,651 | 23:33 |
+| 05 | Chapter 3: The Calibration Framework | 6,874 | 44:21 |
+| 06 | Part Two. Chapter 4: Managing Up | 5,569 | 35:56 |
+| 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,318 | 40:46 |
+| 08 | Chapter 6: The Meeting Wars | 5,497 | 35:28 |
+| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,299 | 34:11 |
+| 10 | Part Three. Chapter 8: The Credit Thief | 4,756 | 30:41 |
+| 11 | Chapter 9: The Underminer and the Gaslighter | 4,979 | 32:07 |
+| 12 | Chapter 10: Going Over Heads and Around Walls | 5,620 | 36:15 |
+| 13 | Part Four. Chapter 11: Documenting Your Value | 5,529 | 35:40 |
+| 14 | Chapter 12: The Money Conversations | 6,478 | 41:48 |
+| 15 | Chapter 13: The Promotion Conversation | 5,020 | 32:23 |
+| 16 | Chapter 14: Knowing When to Walk | 6,022 | 38:51 |
+| 17 | Afterword | 445 | 2:52 |
+| 18 | Acknowledgments | 155 | 1:00 |
+| 19 | Closing Credits | 41 | 0:16 |
+| **Total** | | **78,201** | **about 8 h 25 min** |
 
-Word counts exclude the track markers. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
+Word counts are whitespace-separated words containing a letter or digit, excluding the track markers and the `[Narrator: ...]` stage directions (so heading marks, bold marks and dashes are not counted). Recounted in the final sanity check, Dec 2026. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
 
 ## Companion PDF
 
-ACX accepts one PDF companion. The source is `production/companion.md`: the script library, the worksheets and the framework card. The Afterword tells listeners it exists.
+ACX accepts one PDF companion. The source is `production/companion.md` (the framework card, the worksheets and the script library) followed by `manuscript/references.md` as the notes section. Export the two as one PDF, companion first. The Afterword tells listeners it exists.

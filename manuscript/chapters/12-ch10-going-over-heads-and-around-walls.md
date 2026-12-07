@@ -88,7 +88,7 @@ How large that price gets depends on the frame this chapter opened with: escalat
 
 Tell Marcus first, when it is safe to, and mean it rather than treating the notice as a formality. The exception is Chapter 9’s undermining boss, for whom advance warning creates a real risk of retaliation or a scrubbed record. That boss needs counsel from an ally or HR before any of this applies. Marcus is not that boss.
 
-Wednesday, the same week as the cold open, a short conversation before their next one-on-one rather than during it, because this deserves its own five minutes. “I want to raise this with the VP directly, since it’s been agreed on and stuck for a while now. Wanted you to hear it from me before I did, not after.” No accusation anywhere in it. Marcus’s answer is closer to relief than defensiveness. “Honestly, that’s probably the right move,” he says. “I’ve been meaning to get it in front of them and just haven’t found the slot.” He offers to walk it over himself first. Sarah gives that offer a clear window: if Marcus can get it onto the steering agenda by Friday afternoon, he carries it. If not, she takes the Thursday 9:45 slot with the VP herself.
+The next morning, in a short conversation of its own rather than tacked onto a one-on-one, because this deserves its own five minutes. “I want to raise this with the VP directly, since it’s been agreed on and stuck for a while now. Wanted you to hear it from me before I did, not after.” No accusation anywhere in it. Marcus’s answer is closer to relief than defensiveness. “Honestly, that’s probably the right move,” he says. “I’ve been meaning to get it in front of them and just haven’t found the slot.” He offers to walk it over himself first. Sarah gives that offer a clear window: if Marcus can get it onto the steering agenda by Friday afternoon, he carries it. If not, she takes the Thursday 9:45 slot with the VP herself.
 
 Friday passes with no agenda slot, because of the same overloaded week that blocked the proposal in the first place, not any bad faith. The following Thursday, Sarah walks into the VP meeting with the pre-escalation notice already given. That deadline is a small, deliberate choice: this is Sarah’s proposal, not a favor Marcus is finally doing her by finding time, and the distinction matters for the reason Chapter 8 taught you: credit and ownership are not decorative details.
 
@@ -120,7 +120,7 @@ Setting 5 with the Code intact is a formal complaint. Setting 5 without it is a 
 
 ## Section 10.7: Scripts
 
-Six scripts, each followed by its Calibration Check in the fixed order. The first two are spoken, worth saying out loud once, alone, before either conversation happens for real, the same discipline this book has asked of every live script since Chapter 6. The rest are written, and can carry a little more structure since a keyboard buys you time a room does not.
+Six scripts, each followed by its Calibration Check in the fixed order. Five of them are spoken, worth saying out loud once, alone, before any of those conversations happens for real, the same discipline this book has asked of every live script since Chapter 6. The fifth, the formal-complaint framing, is written, and can carry a little more structure since a keyboard buys you time a room does not.
 
 One. The pre-escalation notice. For telling your boss before you go over his head, when it is safe to.
 
@@ -216,4 +216,4 @@ You can now defend your time and your standing. What’s left is turning both in
 
 That is not a small distinction. Defense keeps what is already yours from being taken. It does not get you the raise, the title, the next room, or the freedom to leave a bad one on your own terms. Those are acquisitions, and they run on a different logic, because nobody hands out a promotion in response to a well-executed boundary.
 
-Sarah’s proposal makes it onto next quarter’s steering agenda. It is not, on its own, the thing that gets her the sentence about scope and judgment her November review is still missing. That sentence gets written somewhere else, by somebody who has to actually see the case made for it, and making that case deliberately, in your own words instead of somebody else’s summary of them, is where this book goes next.
+Sarah’s proposal makes it onto next quarter’s steering agenda. It is not, on its own, the thing that gets her the sentence about scope and judgment her November review is on course to be missing. That sentence gets written somewhere else, by somebody who has to actually see the case made for it, and making that case deliberately, in your own words instead of somebody else’s summary of them, is where this book goes next.

@@ -52,6 +52,7 @@ No research citations. The composite disclosure for Sarah, Scott, Nadia and the 
 | Thesis predictions: 33.9 days predicted, 55.5 actual, worst case 48.6; about 30% finished by their predicted date | Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy." *Journal of Personality and Social Psychology*, 67(3), 366–381. | Corrected in Phase 3. The text had attached "about 30%" to a 99%-confidence date; 30% is the share finishing by their *predicted* date. |
 | 99%-confidence dates met by fewer than half (45%) | Buehler, R., Griffin, D., & Ross, M. (1995). It's about time: Optimistic predictions in work and love. *European Review of Social Psychology*, 6(1), 1–32. | Added in Phase 3 as "a later study". |
 | Observers are less optimistic and use past records | Buehler, Griffin & Ross (1994), Study 5. | Confirmed. |
+| After-hours email: the expectation of availability, not the volume, predicts anxiety, health and family conflict; three studies, one including partners | Becker, W. J., Belkin, L. Y., Conroy, S. A., & Tuskey, S. (2019, online first). Killing me softly: Organizational e-mail monitoring expectations' impact on employee and significant other well-being. *Journal of Management*. doi:10.1177/0149206319890655 | Added in the final sanity check (cited in the text but missing here). Samples of 108, 138 employee–partner pairs and 162, about four hundred working adults in all. |
 
 ## Chapter 5: Scope Creep and the Quick Favor Economy
 
@@ -101,6 +102,7 @@ No research citations. The composite disclosure for Sarah, Scott, Nadia and the 
 |---|---|---|
 | Political skill as a measurable construct | Ferris, G. R., Treadway, D. C., Kolodinsky, R. W., et al. (2005). Development and validation of the Political Skill Inventory. *Journal of Management*, 31(1), 126–152. | Confirmed. |
 | Sponsorship as a career function | Kram, K. E. (1983). Phases of the mentor relationship. *Academy of Management Journal*, 26(4), 608–625; and Kram, K. E. (1985). *Mentoring at Work*. Scott, Foresman. | Confirmed. |
+| Career support tracks pay and promotion; psychosocial support near zero; modest effects, one large study carries much of the result | Allen, T. D., Eby, L. T., Poteet, M. L., Lentz, E., & Lima, L. (2004). Career benefits associated with mentoring for protégés: A meta-analysis. *Journal of Applied Psychology*, 89(1), 127–136. | Added in the final sanity check (cited in the text but missing here). The authors describe effects on objective outcomes as small; the text says so. |
 | The sponsor effect | Hewlett, S. A. (2013). *Forget a Mentor, Find a Sponsor*. Harvard Business Review Press. | Confirmed. The limits are stated in the text. |
 | Challenging voice is penalized | Burris (2012), as Ch4. | Made consistent with Ch4 in Phase 2. |
 

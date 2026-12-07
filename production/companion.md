@@ -188,6 +188,16 @@ ______________________________________________
 
 ## 3. Script library
 
+### Chapter 3: The Calibration Framework
+
+**Spoken Script: Nadia’s Meeting Boundary, from Chapter 1**
+
+“I can take it. Which of the two things you gave me last month should I drop?”
+
+**Calibration Check**
+
+Setting 2, Rung 1. Dial up, Setting 3: put the trade in writing after the meeting: “Following up on Thursday: I’m taking the migration cleanup, and to make room, the audit moves to next month. Tell me if you’d rather drop the other one.” Dial down, Setting 1: “Can’t take that on this month.”
+
 ### Chapter 4: Managing Up
 
 Verbatim, in the order you will need them, most frequent first. Every one of these is written to be copied into a message box at nine in the morning by somebody whose hands are slightly unsteady.
@@ -228,7 +238,7 @@ Both of those are true at once. The second one does not contaminate the first. A
 
 Setting 3, Rung 2. Dial up, Setting 3, Rung 3: copy the person downstream of the deliverable that moves. Dial down, Setting 2: say it at the end of your next one-on-one instead of writing it.
 
-Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put “urgent” in it and I’ll jump.”
+Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put ‘urgent’ in it and I’ll jump.”
 
 It is framed on performance, it describes behavior already in place, and it hands back a mechanism. If the evening messages keep coming after this conversation, that is a pattern, and it goes in your one-on-one notes.
 
@@ -326,8 +336,6 @@ Four. The recurring-meeting exit. For the standing series you have sat in for a 
 
 “I’ve gone through my recurring meetings this quarter and this is one I don’t think I need weekly anymore. I’ll watch the notes and jump back in for anything that touches my scope.”
 
-Setting 2, Rung 1.
-
 **Calibration Check**
 
 Setting 2, Rung 1. Dial up, still Setting 2, in writing: confirm it after the conversation. “Confirming I’m stepping back from the weekly, and I’ll flag anything that needs my input directly.” Dial down, still Setting 2, lighter: reduce the cadence instead of leaving. “I’ll join monthly instead of weekly.”
@@ -368,7 +376,7 @@ Round three: “Third time asking. The answer’s still Marketing, and I won’t
 
 **Calibration Check**
 
-Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, and send your manager a two-line note confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
+Setting 1, rising to Setting 2 by round three, Rung 1. Dial up, Setting 3, Rung 2: put round three in writing after the conversation, confirming you declined. Dial down, Setting 1 only: stop after round two if you have been heard, and skip the stated consequence.
 
 Two. The guilt trip response, agree and hold. For “I guess I’ll just have to figure it out on my own.”
 
@@ -468,7 +476,7 @@ Setting 4, Rung 3. Dial up, still Setting 4: bring the artifacts attached rather
 
 ### Chapter 9: The Underminer and the Gaslighter
 
-Six scripts, each followed by its Calibration Check in the fixed order. No multi-round scripts this chapter. The first two are spoken in the moment, and are worth saying out loud once, alone, before you need them for real, the same discipline this book has asked of every live script since Chapter 6. The rest are written, so they can carry a bit more structure, since a keyboard buys you time a room does not.
+Six scripts, each followed by its Calibration Check in the fixed order. No multi-round scripts this chapter. Three of them, the second through the fourth, are spoken in the moment, and are worth saying out loud once, alone, before you need them for real, the same discipline this book has asked of every live script since Chapter 6. The other three are written, so they can carry a bit more structure, since a keyboard buys you time a room does not.
 
 One. The standard recap. For every consequential exchange, sent the same way regardless of who it goes to.
 
@@ -520,7 +528,7 @@ Setting 5, Rung 4, held in reserve. Dial up, still Setting 5: cross-reference ev
 
 ### Chapter 10: Going Over Heads and Around Walls
 
-Six scripts, each followed by its Calibration Check in the fixed order. The first two are spoken, worth saying out loud once, alone, before either conversation happens for real, the same discipline this book has asked of every live script since Chapter 6. The rest are written, and can carry a little more structure since a keyboard buys you time a room does not.
+Six scripts, each followed by its Calibration Check in the fixed order. Five of them are spoken, worth saying out loud once, alone, before any of those conversations happens for real, the same discipline this book has asked of every live script since Chapter 6. The fifth, the formal-complaint framing, is written, and can carry a little more structure since a keyboard buys you time a room does not.
 
 One. The pre-escalation notice. For telling your boss before you go over his head, when it is safe to.
 
@@ -584,7 +592,7 @@ Shipped: [thing], [link]. Moved: [metric, with a range and an attribution]. Who 
 
 Setting 1, Rung 1. Dial up, still Setting 1, fuller: every claim carries a link, and every number its source and range. Keep this version in the six months before a promotion cycle. Dial down, still Setting 1: two lines, shipped and declined, on a week with no fifteen minutes to spare.
 
-Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q4 forecast build. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
+Two. The monthly update. “Monthly summary for [month]. Shipped: the exceptions-queue ownership rule, live across both teams since the fourth. Moving: reporting consolidation, on track for the end of the quarter. Blocked: still waiting on access to the billing extract, flagged twice. Next: Q1 planning input. One number: exceptions queue rework is down from about three and a half hours a week to under one since ownership moved.”
 
 Sent on a schedule, with no preamble asking whether it is useful and no apology for the length. If it goes to the skip-level too, it goes to both at once and openly, because a version your manager discovers later is a very different document from one he was copied on. It is a named, visible claim, so Setting 2, and it escalates nothing, so Rung 1. Whatever the cadence, keep the number.
 
@@ -594,7 +602,7 @@ Setting 2, Rung 1. Dial up, Setting 3: the same five bullets, with the blocked l
 
 Three. The review prep memo. Sent a week before the review, unrequested.
 
-“Ahead of next week, I pulled together what I’ve got from this year so it’s in one place. Four things I’d point at: the handoff proposal, which came out of the exceptions-queue reversal and is now on the steering agenda for Q4; the deadline tracker three departments run on, about three and a half hours a week since March; the migration cleanup work, with the ops estimate on what the reconciliation fix saved them; and the things I declined this year and why, since a couple of those were the harder calls. Links to everything below. Happy to talk through any of it, and equally happy if it’s more useful to you as raw material.”
+“Ahead of next week, I pulled together what I’ve got from this year so it’s in one place. Four things I’d point at: the handoff proposal, which came out of the exceptions-queue reversal and is now on next quarter’s steering agenda; the deadline tracker three departments run on, about three and a half hours a week since March; the migration cleanup work, with the ops estimate on what the reconciliation fix saved them; and the things I declined this year and why, since a couple of those were the harder calls. Links to everything below. Happy to talk through any of it, and equally happy if it’s more useful to you as raw material.”
 
 The last clause does real work. This is not a demand about how you are assessed. It is source material for somebody who would otherwise write about you from memory, and framing it that way is both accurate and the reason it gets used. As written it is Setting 2. It becomes Setting 3 only when you send it into a cycle you already know will be contested, or after a review that erased a year of your work.
 
@@ -722,7 +730,7 @@ Setting 2, Rung 1. Dial up, still Setting 2, in writing: ask for it in the same 
 
 Five. The second-vague-no response.
 
-“I want to name something directly. This is the second consecutive cycle where promotion stalled: last cycle without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
+“I want to name something directly. This is the second cycle where promotion stalled: the first time without specific criteria, and this cycle after every milestone on our agreed plan was met, deferred for reasons outside the plan. I’m not looking for reassurance. I’m looking for whether there is a version of this that has firm criteria and a committed date, or whether I should be planning around the answer being no indefinitely.”
 
 Name the pattern like this only if three things hold. You are prepared to leave if the answer is more deflection. You have outside options or enough runway. And you have checked that this is a barrier in your organization rather than a company-wide freeze. Without all three, naming it can cost you the relationship with your manager before your runway is built. If you face a steeper backlash penalty, send it in writing as a career-planning question rather than saying it across a table.
 

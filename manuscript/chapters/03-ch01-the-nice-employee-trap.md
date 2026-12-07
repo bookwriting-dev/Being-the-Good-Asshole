@@ -157,7 +157,7 @@ They also engaged in fewer communal behaviors. Less generosity, less trust-build
 
 The two effects were roughly equal, so they canceled. Net zero. A decade or more of being difficult, for nothing.
 
-Read that again. This is a story about assholes running a strategy that genuinely works, and then handing the entire gain back through a second behavior they never had to bundle with it.
+Let that land. This is a story about assholes running a strategy that genuinely works, and then handing the entire gain back through a second behavior they never had to bundle with it.
 
 The asshole is winning despite being an asshole, and only up to the exact line where the cost of being unbearable eats the benefit of being formidable.
 
