@@ -188,6 +188,16 @@ ______________________________________________
 
 ## 3. Script library
 
+### Chapter 3: The Calibration Framework
+
+**Spoken Script: Nadia’s Meeting Boundary, from Chapter 1**
+
+“I can take it. Which of the two things you gave me last month should I drop?”
+
+**Calibration Check**
+
+Setting 2, Rung 1. Dial up, Setting 3: put the trade in writing after the meeting: “Following up on Thursday: I’m taking the migration cleanup, and to make room, the audit moves to next month. Tell me if you’d rather drop the other one.” Dial down, Setting 1: “Can’t take that on this month.”
+
 ### Chapter 4: Managing Up
 
 Verbatim, in the order you will need them, most frequent first. Every one of these is written to be copied into a message box at nine in the morning by somebody whose hands are slightly unsteady.
@@ -228,7 +238,7 @@ Both of those are true at once. The second one does not contaminate the first. A
 
 Setting 3, Rung 2. Dial up, Setting 3, Rung 3: copy the person downstream of the deliverable that moves. Dial down, Setting 2: say it at the end of your next one-on-one instead of writing it.
 
-Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put “urgent” in it and I’ll jump.”
+Five. The after-hours conversation. “One thing I wanted to flag. I’ve been picking up evening messages first thing the next morning rather than that night, because I do better work when I’ve actually switched off. If something’s genuinely urgent, put ‘urgent’ in it and I’ll jump.”
 
 It is framed on performance, it describes behavior already in place, and it hands back a mechanism. If the evening messages keep coming after this conversation, that is a pattern, and it goes in your one-on-one notes.
 
@@ -325,8 +335,6 @@ Setting 1, Rung 1. Dial up, Setting 2: say who benefits and why, so it reads as 
 Four. The recurring-meeting exit. For the standing series you have sat in for a year out of habit rather than out of any decision anyone can point to.
 
 “I’ve gone through my recurring meetings this quarter and this is one I don’t think I need weekly anymore. I’ll watch the notes and jump back in for anything that touches my scope.”
-
-Setting 2, Rung 1.
 
 **Calibration Check**
 
@@ -594,7 +602,7 @@ Setting 2, Rung 1. Dial up, Setting 3: the same five bullets, with the blocked l
 
 Three. The review prep memo. Sent a week before the review, unrequested.
 
-“Ahead of next week, I pulled together what I’ve got from this year so it’s in one place. Four things I’d point at: the handoff proposal, which came out of the exceptions-queue reversal and is now on the steering agenda for Q4; the deadline tracker three departments run on, about three and a half hours a week since March; the migration cleanup work, with the ops estimate on what the reconciliation fix saved them; and the things I declined this year and why, since a couple of those were the harder calls. Links to everything below. Happy to talk through any of it, and equally happy if it’s more useful to you as raw material.”
+“Ahead of next week, I pulled together what I’ve got from this year so it’s in one place. Four things I’d point at: the handoff proposal, which came out of the exceptions-queue reversal and is now on next quarter’s steering agenda; the deadline tracker three departments run on, about three and a half hours a week since March; the migration cleanup work, with the ops estimate on what the reconciliation fix saved them; and the things I declined this year and why, since a couple of those were the harder calls. Links to everything below. Happy to talk through any of it, and equally happy if it’s more useful to you as raw material.”
 
 The last clause does real work. This is not a demand about how you are assessed. It is source material for somebody who would otherwise write about you from memory, and framing it that way is both accurate and the reason it gets used. As written it is Setting 2. It becomes Setting 3 only when you send it into a cycle you already know will be contested, or after a review that erased a year of your work.
 

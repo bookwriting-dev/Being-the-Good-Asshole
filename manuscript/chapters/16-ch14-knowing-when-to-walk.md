@@ -288,7 +288,7 @@ Punch sideways or up, never down. Attack behavior, never people. Minimum force r
 
 Three things, this week, not someday.
 
-Write the one-paragraph charter from Chapter 5, if you have not already. Start the brag document from Chapter 11, if you have not already. And pick the one script in this entire book you have been avoiding, the one you have read twice and not yet said out loud to anyone, and run it before the week is out.
+Write the one-paragraph charter from Chapter 5, if you have not already. Start the brag document from Chapter 11, if you have not already. And pick the one script in this entire book you have been avoiding, the one you have heard twice and not yet said out loud to anyone, and run it before the week is out.
 
 That is the whole system this book leaves you with. A charter, a brag document, a decision log, and a habit of asking three questions before you decide what something is worth. Four things, kept lightly, in exchange for a career you no longer have to guess at.
 

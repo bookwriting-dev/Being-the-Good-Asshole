@@ -6,7 +6,7 @@ Chapter promise: You’ll run a promotion campaign the way the people who get pr
 
 ## Section 13.1: The Sentence He Heard in the Room
 
-Sarah sits down across from Marcus on a Tuesday afternoon in March, at 3:20, four months after the December conversation about her raise, and the first thing that happens is the good thing.
+Sarah sits down across from Marcus on a Tuesday afternoon in March, at 3:20, three months after the December conversation about her raise, and the first thing that happens is the good thing.
 
 He turns his laptop a few degrees toward her, the same gesture from her November review, and this time the screen shows not two adjectives in a box but a compensation change form, already filled in and routed. A hundred and twelve, effective in March: the number he named in December, on the date he named, without her having to ask again.
 

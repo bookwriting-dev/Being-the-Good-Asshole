@@ -120,7 +120,7 @@ Setting 5 with the Code intact is a formal complaint. Setting 5 without it is a 
 
 ## Section 10.7: Scripts
 
-Six scripts, each followed by its Calibration Check in the fixed order. The first two are spoken, worth saying out loud once, alone, before either conversation happens for real, the same discipline this book has asked of every live script since Chapter 6. The rest are written, and can carry a little more structure since a keyboard buys you time a room does not.
+Six scripts, each followed by its Calibration Check in the fixed order. Five of them are spoken, worth saying out loud once, alone, before any of those conversations happens for real, the same discipline this book has asked of every live script since Chapter 6. The fifth, the formal-complaint framing, is written, and can carry a little more structure since a keyboard buys you time a room does not.
 
 One. The pre-escalation notice. For telling your boss before you go over his head, when it is safe to.
 

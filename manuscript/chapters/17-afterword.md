@@ -12,6 +12,6 @@ One more thing, plainly, before you go. Everything in this book is slower than y
 
 Your decency was what an unpriced system was consuming for free. You do not need to become someone else to use any of this. You need your agreeableness priced correctly, not amputated. Keep every ounce of the decency that got you this far. Spend it on purpose from here.
 
-If somebody came to mind while you were reading, somebody still fixing everyone else’s slides on a Friday evening without knowing there was a name for what was happening to them, hand them the book. That was always allowed. It was, in fact, the point.
+If somebody came to mind while you were listening, somebody still fixing everyone else’s slides on a Friday evening without knowing there was a name for what was happening to them, hand them the book. That was always allowed. It was, in fact, the point.
 
 D. J. Kearney

@@ -278,7 +278,7 @@ The dial is about how hard. The ladder is about order, and it’s a separate ski
 
 Four rungs.
 
-Rung one: the private word, assuming good faith. One conversation, one on one, in which you take it as given that the other person didn’t intend the effect. You are not pretending. You genuinely don’t know yet, and most of the time you’ll be right.
+Rung one: the private word, assuming good faith. One conversation, one-on-one, in which you take it as given that the other person didn’t intend the effect. You are not pretending. You genuinely don’t know yet, and most of the time you’ll be right.
 
 Rung two: the written record. It continues, so it goes in writing. Still just between you, still perfectly civil, now permanent.
 
