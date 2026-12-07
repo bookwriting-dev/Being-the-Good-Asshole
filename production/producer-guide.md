@@ -5,7 +5,7 @@
 **The Good As\*hole's Playbook: Scripts and Strategies for Workplace Survival**
 Written by D. J. Kearney. Unabridged.
 
-**Total words: 78,492. Estimated finished audio: about 8 hours 26 minutes** at 155 words per minute.
+**Total words: 78,203. Estimated finished audio: about 8 hours 25 minutes** at 155 words per minute.
 
 > Title spelling (D1, decided by Dustin on 6 Dec 2026): **As\*hole** with the asterisk on the cover, the store title, the credits text and the companion PDF. The narrator says the full word, "Asshole's".
 
@@ -125,28 +125,28 @@ Where no pronunciation is given, say the name as spelled. Four entries are marke
 
 | Track | Contents | Words | Est. duration |
 |---|---|---|---|
-| 01 | Opening Credits | 38 | 0:15 |
-| 02 | Introduction and front matter | 1,570 | 10:08 |
-| 03 | Part One. Chapter 1: The Nice Employee Trap | 4,369 | 28:11 |
-| 04 | Chapter 2: The Psychology of Professional Self-Defense | 3,659 | 23:36 |
-| 05 | Chapter 3: The Calibration Framework | 6,890 | 44:27 |
-| 06 | Part Two. Chapter 4: Managing Up | 5,592 | 36:05 |
-| 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,345 | 40:56 |
-| 08 | Chapter 6: The Meeting Wars | 5,517 | 35:36 |
-| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,319 | 34:19 |
-| 10 | Part Three. Chapter 8: The Credit Thief | 4,775 | 30:48 |
-| 11 | Chapter 9: The Underminer and the Gaslighter | 4,984 | 32:09 |
-| 12 | Chapter 10: Going Over Heads and Around Walls | 5,628 | 36:19 |
-| 13 | Part Four. Chapter 11: Documenting Your Value | 5,549 | 35:48 |
-| 14 | Chapter 12: The Money Conversations | 6,505 | 41:58 |
-| 15 | Chapter 13: The Promotion Conversation | 5,040 | 32:31 |
-| 16 | Chapter 14: Knowing When to Walk | 6,054 | 39:03 |
-| 17 | Afterword | 444 | 2:52 |
-| 18 | Acknowledgments | 154 | 1:00 |
-| 19 | Closing Credits | 60 | 0:23 |
-| **Total** | | **78,492** | **about 8 h 26 min** |
+| 01 | Opening Credits | 21 | 0:08 |
+| 02 | Introduction and front matter | 1,565 | 10:06 |
+| 03 | Part One. Chapter 1: The Nice Employee Trap | 4,362 | 28:09 |
+| 04 | Chapter 2: The Psychology of Professional Self-Defense | 3,651 | 23:33 |
+| 05 | Chapter 3: The Calibration Framework | 6,874 | 44:21 |
+| 06 | Part Two. Chapter 4: Managing Up | 5,567 | 35:55 |
+| 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,315 | 40:45 |
+| 08 | Chapter 6: The Meeting Wars | 5,497 | 35:28 |
+| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,306 | 34:14 |
+| 10 | Part Three. Chapter 8: The Credit Thief | 4,761 | 30:43 |
+| 11 | Chapter 9: The Underminer and the Gaslighter | 4,979 | 32:07 |
+| 12 | Chapter 10: Going Over Heads and Around Walls | 5,620 | 36:15 |
+| 13 | Part Four. Chapter 11: Documenting Your Value | 5,529 | 35:40 |
+| 14 | Chapter 12: The Money Conversations | 6,478 | 41:48 |
+| 15 | Chapter 13: The Promotion Conversation | 5,015 | 32:21 |
+| 16 | Chapter 14: Knowing When to Walk | 6,022 | 38:51 |
+| 17 | Afterword | 445 | 2:52 |
+| 18 | Acknowledgments | 155 | 1:00 |
+| 19 | Closing Credits | 41 | 0:16 |
+| **Total** | | **78,203** | **about 8 h 25 min** |
 
-Word counts exclude the track markers. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
+Word counts are whitespace-separated words containing a letter or digit, excluding the track markers and the `[Narrator: ...]` stage directions (so heading marks, bold marks and dashes are not counted). Recounted in the final sanity check, Dec 2026. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
 
 ## Companion PDF
 
