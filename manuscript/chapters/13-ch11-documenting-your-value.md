@@ -146,8 +146,6 @@ These are cheap in a way that is easy to miss. The work already exists, so the c
 
 Ambient visibility is what makes high-stakes conversations low-stakes. Review season is frightening because it is the one moment when all the evidence has to arrive at once, in front of somebody who has to weigh it immediately, with a rating attached. If your evidence has been arriving monthly for a year, the meeting is not a trial, because there is nothing left to establish. It will not dissolve budget caps, pay freezes or politics. It raises the floor: if a decision goes against you, nobody can pretend it happened because your work was invisible.
 
-Ten minutes a month, and the person writing your review never has to work from memory again.
-
 ## Section 11.5: Boundaries as Capacity Management, and the Modesty Tax
 
 Here Part 2 and Part 4 turn out to be the same project. Every calibrated no since Chapter 4 is evidence. Not that you are difficult, but that you can prioritize under constraint, which is what separates a senior individual contributor from a capable one. It belongs in the document, stated in exactly those terms.

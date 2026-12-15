@@ -180,7 +180,7 @@ What would need to be true? He tells her: the tracker and the exceptions-queue o
 
 What’s the number? This is the one she nearly does not ask, and the answer is more useful than the number. The band for her level tops out at a hundred and twelve. He can take her to the top of it in March and he will. The remaining six thousand does not exist at her level at any budget, because it sits on the other side of a line the compensation structure draws.
 
-There it is: a budget-no on the outside with a level-no inside it, and the second is the real answer. The market pays about a hundred and thirty for the work she does. Her employer permits a hundred and twelve for what she is called. She has spent four years asking the compensation system for something only the job architecture can give, and she has found that out in December rather than next November.
+So the answer is a budget-no on the outside with a level-no inside it, and the second is the real answer. The market pays about a hundred and thirty for the work she does. Her employer permits a hundred and twelve for what she is called. She has spent four years asking the compensation system for something only the job architecture can give, and she has found that out in December rather than next November.
 
 Can we put it in writing? He says, “Send me what we just said and I’ll confirm it.” She sends it within the hour, short and dated, he confirms it that evening, and she puts one line in her decision log. The roadmap is not a new thing to maintain. It is an email and a log entry.
 

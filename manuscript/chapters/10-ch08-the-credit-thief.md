@@ -16,7 +16,7 @@ She knew the slide was coming. It was in the pre-read that went around the eveni
 
 “I.” Not “we.” Not “the workstream,” not “the team,” not even a passive sentence that quietly leaves the builder out of it entirely. “I rebuilt this.”
 
-Something in Sarah goes very still for about half a second. It is not anger yet. It is closer to vertigo, the kind that comes from watching a plain fact rearrange itself in a room that has no way of knowing it happened. She remembers the night. A Wednesday, throwing out the old pivot table because it had been quietly double-counting one region since the migration, rebuilding it from the raw export, finishing close to midnight and mentioning it to no one, because nobody had asked. Ryan has just told eight people, accurately in every detail except the one that matters, that this was his.
+Sarah goes very still for about half a second. The anger comes later. What arrives first is vertigo, the kind that comes from watching a plain fact rearrange itself in a room that has no way of knowing it happened. She remembers the night. A Wednesday, throwing out the old pivot table because it had been quietly double-counting one region since the migration, rebuilding it from the raw export, finishing close to midnight and mentioning it to no one, because nobody had asked. Ryan has just told eight people, accurately in every detail except the one that matters, that this was his.
 
 Nobody else in the room reacts, because nothing has visibly happened. A stolen slide announces itself. A stolen pronoun does not. It quietly moves a fact from one column of the ledger to another, and by the time anyone notices, there is a small, tedious argument available about whether anything happened at all, which is exactly the kind of argument a reasonable person learns not to start. Ryan clicks to the fifth slide. The VP makes a note. A theft this quiet leaves you holding the whole fact by yourself, and every second it sits unspoken is a second closer to it becoming simply true.
 
@@ -193,7 +193,5 @@ Letting one slide because it is review season and you do not have the bandwidth.
 Ryan did not fold at the private warning. He folded at Marcus, because his kind of theft, premeditated but not malicious in the way the word usually implies, depends on nobody with authority looking at it.
 
 He wanted the credit. He did not want the fight once someone senior was looking.
-
-Once the choice was put to him by somebody who could make it cost him, there was no version of the fight worth having.
 
 Not every pattern is that legible. Some people rewrite what actually happened rather than simply claiming credit for it. They agree to something in a hallway on Monday and remember the opposite by Friday, with no visible seam between the two. That is not the same problem as a slide with the wrong pronoun in it, and the tools in this chapter, built for a theft you can point to, will not touch it. Diagnosing which one you are dealing with, whether incompetence, politics, or something considerably harder to name, is where this book goes next.

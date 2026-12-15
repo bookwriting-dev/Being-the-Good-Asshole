@@ -114,7 +114,7 @@ Chapter 12 already built the entire mechanics of an offer: the window, the three
 
 If you already have an offer and you are not sure you want to leave, you can use it honestly where you already work, exactly the way Chapter 12 taught you to reference a real number rather than invent one. The rule that makes this safe rather than reckless is simple and absolute: play the card only if you would be genuinely happy with either outcome.
 
-A card you are not willing to honor is a resignation you have not decided to give, and you find that out in the room, a beat too late. If your employer says, “Take it,” and you meant it, you leave well, with your file and reputation. If they say, “Take it,” and you did not mean it, you have told them permanently what your threats are worth, and every future ask will be priced against that afternoon.
+A card you are not willing to honor is a resignation you have not decided to give, and you find that out in the room, too late to take it back. If your employer says, “Take it,” and you meant it, you leave well, with your file and reputation. If they say, “Take it,” and you did not mean it, you have told them permanently what your threats are worth, and every future ask will be priced against that afternoon.
 
 Sarah never plays this card. She has an offer by the time she has a real decision to make, and by then the card and the door are the same thing.
 
@@ -129,8 +129,6 @@ There are narrow cases where taking the counter is right. If the new terms inclu
 If you decline, decline once, warmly, and completely. Gratitude for the counter, firmness about the decision, and nothing relitigated.
 
 This is the hardest instruction in the chapter, because you are declining at the moment you have the most leverage to deliver every grievance you have been sitting on. Do not. The decline is not the place for the case you never got to make. It is the door closing cleanly, the way the Code’s rule about leaving exits open always meant.
-
-Play the card only if you would be happy with either answer. A bluff you will not honor is a resignation you have not decided to give.
 
 ## Section 14.5: The Good Asshole’s Exit
 
@@ -162,9 +160,9 @@ Review your signed agreements before giving notice, not after. Employment contra
 
 She writes the document nobody asked her to write.
 
-What the tracker does and why the official version has been wrong since March. Where the exceptions queue lives now and who owns it. The cross-team relationships from her map, with a note on each, so her successor does not have to rebuild it from nothing. Her successor, the junior colleague she traded the vendor-comparison work to in April, inherits a document that took her most of an afternoon and would have taken him a quarter to reconstruct.
+What the tracker does and why the official version has been wrong for two years. Where the exceptions queue lives now and who owns it. The cross-team relationships from her map, with a note on each, so her successor does not have to rebuild it from nothing. Her successor, the junior colleague she traded the vendor-comparison work to in April, inherits a document that took her most of an afternoon and would have taken him a quarter to reconstruct.
 
-He asks her, on her second-to-last day, why she is bothering, since none of it will come back to her. She tells him it is not for her. It is for the next person standing where he is, and for the version of herself who six years ago would have given almost anything for a map like this instead of a quietly broken tracker nobody had explained.
+He asks her, on her second-to-last day, why she is bothering, since none of it will come back to her. She tells him it is not for her. It is for the next person standing where he is, and for the version of herself who six years ago would have given almost anything for a map like this instead of a tracker nobody had explained.
 
 Your last two weeks are the only part of the job nobody is paying you for anymore, and they are also the first paragraph of every reference check you will ever have. The clean handover costs the same discipline the brag document always cost, spent one last time on work you will never benefit from, which makes it the purest version of it in this book.
 
@@ -240,7 +238,7 @@ Any decision made in the anger window, the days right after a bad conversation, 
 
 The biggest constraint on walking away belongs here, not in a caveat. For many readers, leaving is not currently available at all. Visa sponsorship tied to the job. Health coverage that cannot be replaced on a search’s timeline. A sole income supporting other people. Caregiving that constrains geography and hours. A local market with one employer for your work. None of that is a failure of nerve.
 
-No script, reframe, or calibration turns an unavailable exit into an available one, and a chapter that implied otherwise would be lying to the reader with the least room to absorb a bad plan. For that reader, building exit leverage while employed is not the preamble to leaving. It is the whole chapter. A plan measured in years rather than months is still a plan. The yearly market check, the current resume, the warm network all still change how you show up in every conversation while you wait, and none of it requires you to leave to be worth doing. What changes is not the destination but the horizon, and a longer horizon is still a horizon rather than a wall.
+No script, reframe, or calibration turns an unavailable exit into an available one, and a chapter that implied otherwise would be lying to the reader with the least room to absorb a bad plan. For that reader, building exit leverage while employed is not the preamble to leaving. It is the whole chapter. A plan measured in years rather than months is still a plan. The yearly market check, the current resume, the warm network all still change how you show up in every conversation while you wait, and none of it requires you to leave to be worth doing.
 
 ### Dial up for
 
@@ -270,7 +268,7 @@ This is not a better company than the last one. It is a different board, and the
 
 There was a woman in Chapter 1 who kept a four-line note of what she had declined and why, and brought it to her own review because her manager expected it, and said once, in a staff meeting, “I can take it. Which of the two things you gave me last month should I drop?” Eight seconds. Nobody in this book ever called her the doormat or the villain. She was simply someone whose yes meant something, and it is worth noticing, now, without saying her name, who the last five chapters have quietly turned Sarah into.
 
-Not feared. Not a beloved doormat. Respected, which was always the actual goal this book had, stated plainly for the first time at the end rather than at the start. Her yes means something. Her no is priced. Her file is unanswerable. Her exits, now proven once, are open.
+Respected, neither feared nor a beloved doormat, which was always the actual goal this book had, stated plainly for the first time at the end rather than at the start. Her yes means something. Her no is priced. Her file is unanswerable. Her exits, now proven once, are open.
 
 **Exercise: The Recount**
 

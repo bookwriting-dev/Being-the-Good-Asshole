@@ -5,7 +5,7 @@
 **The Good As\*hole's Playbook: Scripts and Strategies for Workplace Survival**
 Written by D. J. Kearney. Unabridged.
 
-**Total words: 78,201. Estimated finished audio: about 8 hours 25 minutes** at 155 words per minute.
+**Total words: 77,912. Estimated finished audio: about 8 hours 23 minutes** at 155 words per minute.
 
 > Title spelling (D1, decided by Dustin on 6 Dec 2026): **As\*hole** with the asterisk on the cover, the store title, the credits text and the companion PDF. The narrator says the full word, "Asshole's".
 
@@ -36,7 +36,8 @@ The manuscript is written for the ear. Read everything on the page in order, inc
 - **Sidebar.** Read "Sidebar:" and its title. The sidebar ends where the next section heading begins.
 - **Spoken Script** (one, in Chapter 3). Read the heading as written.
 - **Standalone short lines.** A one-sentence paragraph is a thesis line, not a duplicate. Give it a beat before and after.
-- **Stage directions** in square brackets (credits only) are not read.
+- **Stage directions** in square brackets that begin "Narrator:" (credits only) are not read.
+- **Fill-in blanks** in square brackets inside scripts and templates (Chapters 11, 13 and 14), such as [date], [month], [Names] or [named person or team], *are* read: say the words inside the brackets plainly, with a slight pause either side so they sound like blanks to fill. Read a slash inside them as "or": "[the level question / the criteria met and overridden]" becomes "the level question, or the criteria met and overridden".
 
 ## Pronunciation glossary
 
@@ -132,21 +133,21 @@ Where no pronunciation is given, say the name as spelled. Four entries are marke
 | 05 | Chapter 3: The Calibration Framework | 6,874 | 44:21 |
 | 06 | Part Two. Chapter 4: Managing Up | 5,569 | 35:56 |
 | 07 | Chapter 5: Scope Creep and the Quick Favor Economy | 6,318 | 40:46 |
-| 08 | Chapter 6: The Meeting Wars | 5,497 | 35:28 |
-| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,299 | 34:11 |
-| 10 | Part Three. Chapter 8: The Credit Thief | 4,756 | 30:41 |
-| 11 | Chapter 9: The Underminer and the Gaslighter | 4,979 | 32:07 |
-| 12 | Chapter 10: Going Over Heads and Around Walls | 5,620 | 36:15 |
-| 13 | Part Four. Chapter 11: Documenting Your Value | 5,529 | 35:40 |
-| 14 | Chapter 12: The Money Conversations | 6,478 | 41:48 |
-| 15 | Chapter 13: The Promotion Conversation | 5,020 | 32:23 |
-| 16 | Chapter 14: Knowing When to Walk | 6,022 | 38:51 |
-| 17 | Afterword | 445 | 2:52 |
+| 08 | Chapter 6: The Meeting Wars | 5,447 | 35:09 |
+| 09 | Chapter 7: Emotional Pressure and the Guilt Campaign | 5,297 | 34:10 |
+| 10 | Part Three. Chapter 8: The Credit Thief | 4,729 | 30:31 |
+| 11 | Chapter 9: The Underminer and the Gaslighter | 4,951 | 31:57 |
+| 12 | Chapter 10: Going Over Heads and Around Walls | 5,587 | 36:03 |
+| 13 | Part Four. Chapter 11: Documenting Your Value | 5,512 | 35:34 |
+| 14 | Chapter 12: The Money Conversations | 6,479 | 41:48 |
+| 15 | Chapter 13: The Promotion Conversation | 4,945 | 31:54 |
+| 16 | Chapter 14: Knowing When to Walk | 5,975 | 38:33 |
+| 17 | Afterword | 434 | 2:48 |
 | 18 | Acknowledgments | 155 | 1:00 |
 | 19 | Closing Credits | 41 | 0:16 |
-| **Total** | | **78,201** | **about 8 h 25 min** |
+| **Total** | | **77,912** | **about 8 h 23 min** |
 
-Word counts are whitespace-separated words containing a letter or digit, excluding the track markers and the `[Narrator: ...]` stage directions (so heading marks, bold marks and dashes are not counted). Recounted in the final sanity check, Dec 2026. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
+Word counts are whitespace-separated words containing a letter or digit, excluding the track markers and the `[Narrator: ...]` stage directions (so heading marks, bold marks and dashes are not counted). Recounted in the second sanity check, 15 Dec 2026. Durations are estimates at 155 words per minute. Finished audio usually runs 3 to 8 percent longer because of pauses.
 
 ## Companion PDF
 

@@ -12,15 +12,13 @@ Wednesday, 4:10 in the afternoon, near the end of a one-on-one that has already 
 
 The proposal is short on purpose. Under it, any cross-team scope handoff gets a named owner and a one-line written confirmation before it takes effect. It is aimed at exactly the kind of quiet Monday call that let the exceptions queue bounce back onto Sarah’s desk for a few weeks, with nobody outside the call able to say which version of the agreement was true. One sentence, sent to both teams, the day the handoff happens. Marcus called it “obviously right” the first time he read it. He has called some version of that every time since, and the proposal has advanced exactly as far each time, which is to say nowhere.
 
-He is not stalling it. He is running four workstreams, a headcount requisition that has been open two months, and the migration he inherited long before this book found either of them. A good document with nobody more senior than Sarah’s own manager behind it does not get onto an agenda by being agreed with. It gets there because somebody with more reach decides it belongs there, and this quarter Marcus is not that somebody. It is not unwillingness. His calendar has no room left to make the case anywhere it would count.
+He is not stalling it. He is running four workstreams, a headcount requisition that has been open two months, and the migration he inherited long before this book found either of them. A good document with nobody more senior than Sarah’s own manager behind it does not get onto an agenda by being agreed with. It gets there because somebody with more reach decides it belongs there, and this quarter Marcus is not that somebody. His calendar has no room left to make the case anywhere it would count.
 
 He flips to the next item on his own list, of which there are visibly several more. “I’ll try to get this in front of the steering group soon,” he says, the same sentence in a different week, and Sarah can no longer tell whether “soon” describes a plan or the shape a sentence takes when somebody genuinely means to get to something and has eleven other things in front of it.
 
 This is different from every wall so far. Chapter 8 gave you a theft you could point at. Chapter 9 gave you a contradicted memory and, eventually, a pattern with a reason underneath it. This has neither. Nobody has stolen anything or contradicted anything. Marcus answers her messages the same day, reads what she sends, agrees with her out loud and apparently in earnest, and has never once said no. And nothing moves.
 
 There is no confrontation available for a blockage with no bad faith inside it, no version of events to litigate, nobody to catch in anything.
-
-Every official channel stayed technically open while every practical one quietly closed.
 
 That is a considerably harder problem to solve than a villain, because a villain at least gives you somewhere to aim.
 
@@ -60,8 +58,6 @@ Deposits come before withdrawals, the same ally-echo economy from Chapters 6 and
 
 Nadia demonstrates this unprompted, three weeks before Sarah needs anything. In a cross-team planning session Sarah is not part of, somebody summarizing the exceptions-queue mess starts describing the documentation that settled it as though it had appeared on its own. “Worth saying, that’s Sarah’s doc,” Nadia says, one sentence, no elaboration. Sarah hears about it days later, secondhand, which is the point. An ally echo in a room you are not in is worth more than one in front of you, because it cannot be mistaken for anything except somebody choosing to spend a little of their own standing on yours.
 
-The relationship map is nearly blank beyond one box, and that blank space is the actual risk this chapter exists to fix.
-
 The skip-level relationship gets built the same unglamorous way, in peacetime, using contact that already exists. The VP reads a shared status document every week ahead of her staff meeting, and Sarah’s line in it has been two sentences of accurate, forgettable status. Starting in September, Sarah adds one sentence most weeks, specific enough to be worth reading and short enough that nobody could call it self-promotion: the actual reason a number moved, or the trade-off behind a decision. None of it asks for anything. It builds the one thing a skip-level meeting depends on, which is a person across the table who already has an independent read of your work. A first conversation with a skip-level during a crisis is already compromised, because it has to introduce you and ask for something in the same fifteen minutes.
 
 Mentors, sponsors, and allies are not the same relationship wearing three names. A mentor speaks to you: feedback, advice, a place to think out loud, valuable and private. An ally speaks with you: in the room, in real time, backing a point. A sponsor speaks for you, in rooms you are never in, spending their own credibility on your behalf. A mentor can tell you what to do, and an ally can back you up when you are there. Only a sponsor gets your name said in rooms neither of you controls.
@@ -90,7 +86,7 @@ Tell Marcus first, when it is safe to, and mean it rather than treating the noti
 
 The next morning, in a short conversation of its own rather than tacked onto a one-on-one, because this deserves its own five minutes. “I want to raise this with the VP directly, since it’s been agreed on and stuck for a while now. Wanted you to hear it from me before I did, not after.” No accusation anywhere in it. Marcus’s answer is closer to relief than defensiveness. “Honestly, that’s probably the right move,” he says. “I’ve been meaning to get it in front of them and just haven’t found the slot.” He offers to walk it over himself first. Sarah gives that offer a clear window: if Marcus can get it onto the steering agenda by Friday afternoon, he carries it. If not, she takes the Thursday 9:45 slot with the VP herself.
 
-Friday passes with no agenda slot, because of the same overloaded week that blocked the proposal in the first place, not any bad faith. The following Thursday, Sarah walks into the VP meeting with the pre-escalation notice already given. That deadline is a small, deliberate choice: this is Sarah’s proposal, not a favor Marcus is finally doing her by finding time, and the distinction matters for the reason Chapter 8 taught you: credit and ownership are not decorative details.
+Friday passes with no agenda slot, because of the same overloaded week that blocked the proposal in the first place, not any bad faith. The following Thursday, Sarah walks into the VP meeting with the pre-escalation notice already given. That deadline is a small, deliberate choice: this is Sarah’s proposal, not a favor Marcus is finally doing her by finding time, and the distinction matters for the reason Chapter 8 taught you, that credit and ownership are not decorative details.
 
 The room with the VP is short on purpose. Thursday, 9:45, fifteen minutes before the regular staff meeting rather than during it, because a request buried in somebody else’s agenda item gets somebody else’s amount of attention. Problem, impact, attempts made, specific ask, in under five minutes, with no adjectives spent on Marcus.
 
@@ -120,7 +116,7 @@ Setting 5 with the Code intact is a formal complaint. Setting 5 without it is a 
 
 ## Section 10.7: Scripts
 
-Six scripts, each followed by its Calibration Check in the fixed order. Five of them are spoken, worth saying out loud once, alone, before any of those conversations happens for real, the same discipline this book has asked of every live script since Chapter 6. The fifth, the formal-complaint framing, is written, and can carry a little more structure since a keyboard buys you time a room does not.
+Six scripts, each followed by its Calibration Check in the fixed order. Five of them are spoken, worth saying out loud once, alone, before any of those conversations happens for real, the same discipline this book has asked of every live script since Chapter 6. The exception is Script Five, the formal-complaint framing, which is written and can carry a little more structure since a keyboard buys you time a room does not.
 
 One. The pre-escalation notice. For telling your boss before you go over his head, when it is safe to.
 
