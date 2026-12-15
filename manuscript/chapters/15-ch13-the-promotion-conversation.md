@@ -12,7 +12,7 @@ He turns his laptop a few degrees toward her, the same gesture from her November
 
 She reads it twice before she says anything, because she is checking for a catch that is not there.
 
-In four years of not asking and one chapter of asking, this is the first time anyone has told Sarah they would do a specific thing by a specific date and then simply done it. Not softened, not slow-walked, not left in a queue for months like the proposal in Chapter 10. Done.
+In four years of not asking and one chapter of asking, this is the first time anyone has told Sarah they would do a specific thing by a specific date and then simply done it.
 
 She thanks him, and then she asks the question she has been carrying since the confirmation email arrived in December, the one about the six thousand dollars the band cannot reach.
 
@@ -26,7 +26,7 @@ Two Novembers ago, he says. Before any of this. He took her title change into ca
 
 Now she is asking, so he tells her. It sounded like someone who liked what they read on paper and could not point to a single specific thing that crossed a line the current title does not already cover.
 
-Second time in her career. First time she has heard what the sentence actually was. Nobody in that room was against her. That takes the longest to accept, because it removes the person you were planning to be angry at and replaces him with a process that has no face.
+Second time the level line has stopped her. First time she has heard what the sentence actually was. Nobody in that room was against her. That takes the longest to accept, because it removes the person you were planning to be angry at and replaces him with a process that has no face.
 
 Somewhere between December and this Tuesday, the question stopped being whether she would ask for money and became a colder one: what does it take, on paper, to get someone to say yes in a room she will never be allowed into? Every tool she has assumes a counterpart across a table. There is no table here. There is a process, and a process does not soften when you find the right words, and it does not fold the way Ryan folded or hold out the way Elena did. It moves, if it moves at all, on the strength of a case it never hears you deliver.
 
@@ -134,8 +134,6 @@ The page holds four things and nothing else. The criteria, restated in the room�
 
 Sarah’s memo goes to Marcus in the first week of October, built almost entirely from material that already existed: the tracker formalized into her role description in January, the cross-team ownership from April, the VP’s willingness to speak, the delta the brag document has been logging. It takes most of a Saturday morning.
 
-A case memo is written for a person who will be in a room you are not in, holding a document you cannot annotate. Everything about how you write it follows from that one fact.
-
 ## Section 13.5: When the Answer Is “Not Ready Yet”
 
 ### The specifics extraction
@@ -163,8 +161,6 @@ Sarah runs the five questions anyway. “What was the gap?” gets a partial ans
 She does not get angry, and this chapter will not be angry on her behalf. Nobody in the room did anything to her specifically. A structure moved, and she was standing in front of it.
 
 What she notices, walking out, is how different this deferral feels from the first one. The first time she had nothing to hold up against the sentence, and it took the rest of that winter to stop turning it over. This time she has a memo met in full, a manager who argued it and can say how, a senior colleague who spoke for her, and a written reason that names a decision she can watch unfold. The disappointment is real. For the first time, she can see its shape.
-
-A reason that was not on the list is not a reason. It is a decision that has already been made, explained to you afterward.
 
 ### The second warm vagueness
 

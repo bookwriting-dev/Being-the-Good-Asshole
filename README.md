@@ -16,7 +16,7 @@ This repository holds the book's source files and the review and revision work o
 | `production/producer-guide.md` | Producer and narrator guide, pronunciation glossary, retail sample, track timings (not narrated). |
 | `production/companion.md` | Source for the companion PDF: framework card, worksheets, script library. |
 | `cover/` | Cover art. **`audiobook-cover-2400.jpg` is the file to upload** (2400 x 2400). `cover/README.md` has the cover text, store metadata and upload checklist. `cover.svg` is the original ebook-shaped design. |
-| `review/` | Editorial review, the approved revision plan, and the final sanity-check plan and report. |
+| `review/` | Editorial review, the approved revision plan, the sanity-check plan and report, and the second sanity-check report. |
 | `tools/` | `split_manuscript.py`, which produced `manuscript/chapters/` from the v1 text. |
 
 **About the chapter files.** The PDF extraction lost paragraph breaks and subheadings, so `tools/split_manuscript.py` rebuilt them. It also restored the 34 hyphens the PDF stored as control characters (e.g. "color-coded") and removed page headers. A word-level comparison against v1 shows no narrated words lost or changed. Paragraphing is reconstructed, so if an editable original (Word or Google Doc) exists, it should replace these files.

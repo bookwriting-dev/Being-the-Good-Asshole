@@ -46,8 +46,6 @@ Scarcity is the mechanism. A calendar that anyone in the building can book, with
 
 That application is this book’s own extension, not the original researchers’, and the distinction matters: busyness signals value only when access to your time requires a gate.
 
-A full calendar is not evidence that you are needed. It is evidence that you are available.
-
 The rest of this chapter is public in a way the last two were not. A quick favor absorbed quietly is between you and one other person. A decline is visible to everyone on the invite list, and holding the floor happens in front of everyone in the room. There is no private version of anything from here forward.
 
 One lens, not an instrument, and it takes about two seconds per invitation: decide, contribute, learn, or appear.
@@ -64,7 +62,7 @@ One. The single decline. State that you are not needed, offer something async, l
 
 “I don’t think I’m needed for this one. I’ll read the notes and flag anything from my side by end of day, and add me back if that changes.”
 
-The offer is the entire move. A decline with nothing attached to it is not a decline. It is an absence, and an absence is precisely the thing this chapter exists to keep you from producing.
+The offer is the entire move. For a meeting, a decline with nothing attached reads as an absence, and an absence is precisely the thing this chapter exists to keep you from producing.
 
 This works because it treats your attendance as a genuine question rather than as a default nobody thought to check. Most invitees never test whether an invitation was load-bearing, because testing it feels like an accusation aimed at whoever sent it. It almost never is. Most invitations are defaults: a template that included you once, a series nobody has pruned, a distribution list somebody copied from an older meeting rather than building fresh. Asking the question out loud usually surprises the person who sent it as much as it relieves you.
 
@@ -96,7 +94,7 @@ The honest reading is that the word works. It costs him nothing. Nobody has ever
 
 What it costs him is everything the meeting was carrying that was never on the agenda, which is most of what a meeting actually carries. He does not know who is annoyed with whom. He does not know which project is quietly slipping two weeks behind. He does not know who just got handed the thing he wanted. He has bought himself time and sold his own information, and he does not know the price, because the invoice never arrives itemized. It arrives, eventually, as a promotion that went to somebody else and a room where his name did not come up.
 
-The forty noes across five years are not spread evenly across every kind of ask. A meeting is the cheapest thing in the building to decline and the cheapest thing to defend having declined, so a disproportionate share of Scott’s declines are meetings, and this is very likely where most of his eight-a-year total actually lives. That is the twenty percent of Scott’s playbook you should leave alone, stated in its cleanest form. The word works exactly as advertised and it is still buying something he cannot see.
+The forty noes across five years are not spread evenly across every kind of ask. A meeting is the cheapest thing in the building to decline and the cheapest thing to defend having declined, so a disproportionate share of Scott’s declines are meetings, and this is very likely where most of his eight-a-year total actually lives. That is the part of Scott’s playbook to leave alone, stated in its cleanest form. The word works exactly as advertised and it is still buying something he cannot see.
 
 ## Section 6.4: Async First
 
@@ -109,8 +107,6 @@ Volunteer to write the first summary. The person who offers to do the work is no
 Volunteering to write the summary, rather than simply proposing that somebody write one, closes off the one objection a meeting owner can raise without sounding defensive, which is that async only works if somebody actually does the work. You have answered that before it gets asked.
 
 The phrase “two weeks” is doing real work in that sentence too. A permanent proposal asks somebody to defend a change forever, in public, the first time it goes wrong. A two-week pilot only asks them to withhold judgment twice. Almost anybody will grant that much, and by the time the two weeks are up, nobody is missing the meeting, which is now a fact rather than something you have to argue for.
-
-A reversible proposal gets agreed to by people who would refuse a permanent one, and after two weeks almost nobody bothers to bring back a meeting nobody missed.
 
 What has to stay synchronous, and this is the section’s credibility, not an afterthought. Real conflict, which a comment thread only lets people avoid saying to each other’s faces. Genuine ambiguity, where nobody yet knows what the actual question is, and a document assumes a question has already been framed. Relationship repair, which a document cannot do at all. And true brainstorms, which are rarer than the calendar suggests and mostly mislabeled status updates wearing a creative hat. A reader who cannot tell these apart will run the async pitch into the ground and become an example of pushing a good tool past where it works, which is a failure mode this chapter comes back to at the end.
 

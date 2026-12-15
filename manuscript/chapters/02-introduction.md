@@ -10,7 +10,7 @@ Epigraph
 
 I am not going to teach you to be cruel. I am going to teach you to stop paying for the privilege of being used.
 
-You know the feeling before you know the reason for it. Someone asks for five minutes and takes forty. A request lands on your calendar for a project that was never yours, phrased as a favor, and you have agreed to it before you finish reading the message. Later, on the drive home or lying awake with the lights off, a specific and familiar anger arrives: the anger of a person who keeps discovering, always a beat too late, that they agreed to something they did not want.
+You know the feeling before you know the reason for it. Someone asks for five minutes and takes forty. A request lands on your calendar for a project that was never yours, phrased as a favor, and you have agreed to it before you finish reading the message. Later, on the drive home or lying awake with the lights off, a specific and familiar anger arrives: the anger of a person who keeps discovering, always a moment too late, that they agreed to something they did not want.
 
 That feeling is not a personality flaw. It is a system working exactly as designed, and you are the part of the system built to absorb the cost. This book exists to change your position inside it.
 

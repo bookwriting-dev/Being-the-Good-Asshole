@@ -528,7 +528,7 @@ Setting 5, Rung 4, held in reserve. Dial up, still Setting 5: cross-reference ev
 
 ### Chapter 10: Going Over Heads and Around Walls
 
-Six scripts, each followed by its Calibration Check in the fixed order. Five of them are spoken, worth saying out loud once, alone, before any of those conversations happens for real, the same discipline this book has asked of every live script since Chapter 6. The fifth, the formal-complaint framing, is written, and can carry a little more structure since a keyboard buys you time a room does not.
+Six scripts, each followed by its Calibration Check in the fixed order. Five of them are spoken, worth saying out loud once, alone, before any of those conversations happens for real, the same discipline this book has asked of every live script since Chapter 6. The exception is Script Five, the formal-complaint framing, which is written and can carry a little more structure since a keyboard buys you time a room does not.
 
 One. The pre-escalation notice. For telling your boss before you go over his head, when it is safe to.
 
