@@ -66,4 +66,4 @@ One more thing about the people you are about to meet. Sarah, Scott, Nadia, and 
 
 Sarah is up first.
 
-D. J. Kearney
+Dustin J. Kearney

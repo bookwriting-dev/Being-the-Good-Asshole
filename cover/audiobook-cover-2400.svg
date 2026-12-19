@@ -37,7 +37,7 @@
 <text x="1200" y="640" font-family="Oswald" font-weight="700" font-size="330" text-anchor="middle" fill="#f5f0e6">AS*HOLE'S</text>
 <text x="1200" y="950" font-family="Oswald" font-weight="700" font-size="330" text-anchor="middle" fill="#f5f0e6">PLAYBOOK</text>
 <text x="1200" y="1060" font-family="Oswald" font-weight="500" font-size="62" fill="#d5cfc4" text-anchor="middle" letter-spacing="12">SCRIPTS AND STRATEGIES FOR WORKPLACE SURVIVAL</text>
-<g transform="translate(560.0,195.6) scale(0.8)">
+<g transform="translate(640.0,310.7) scale(0.7)">
 <g id="gauge">
   <circle cx="800" cy="1868" r="660" fill="none" stroke="url(#bezelGrad)" stroke-width="18"/>
   <circle cx="800" cy="1868" r="646" fill="none" stroke="#101216" stroke-width="7"/>
@@ -78,5 +78,6 @@
   <circle cx="800" cy="1868" r="14" fill="#2a2f3a"/>
 </g>
 </g>
-<text x="1200" y="2310" font-family="Oswald" font-weight="500" font-size="76" fill="#f5f0e6" text-anchor="middle" letter-spacing="24">D. J. KEARNEY</text>
+<text x="1200" y="2205" font-family="Oswald" font-weight="500" font-size="76" fill="#f5f0e6" text-anchor="middle" letter-spacing="20">DUSTIN J. KEARNEY</text>
+<text x="1200" y="2300" font-family="Oswald" font-weight="500" font-size="50" fill="#d5cfc4" text-anchor="middle" letter-spacing="12">NARRATED BY CHASE JOHNER</text>
 </svg>

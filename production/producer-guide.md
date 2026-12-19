@@ -3,7 +3,7 @@
 *Not narrated. Updated in Phase 5 (December 2026) to match the revised manuscript in `manuscript/chapters/`.*
 
 **The Good As\*hole's Playbook: Scripts and Strategies for Workplace Survival**
-Written by D. J. Kearney. Unabridged.
+Written by Dustin J. Kearney. Unabridged.
 
 **Total words: 78,201. Estimated finished audio: about 8 hours 25 minutes** at 155 words per minute.
 

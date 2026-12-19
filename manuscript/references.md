@@ -1,6 +1,6 @@
 # Notes and References
 
-*Companion to* The Good As\*hole's Playbook *by D. J. Kearney. This file is the source for the notes section of the PDF companion that goes with the audiobook. Entries are listed by chapter, in the order the book cites them. "Book's inference" marks places where the book extends a finding beyond what the study itself tested; the chapter text says so at the same point.*
+*Companion to* The Good As\*hole's Playbook *by Dustin J. Kearney. This file is the source for the notes section of the PDF companion that goes with the audiobook. Entries are listed by chapter, in the order the book cites them. "Book's inference" marks places where the book extends a finding beyond what the study itself tested; the chapter text says so at the same point.*
 
 *Status: compiled in Phase 3 (December 2026). Each figure quoted in the book was checked against the source or a reliable summary of it. The "Checked" column records what was confirmed and any correction made to the text.*
 

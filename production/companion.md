@@ -1,6 +1,6 @@
 # The Good As\*hole's Playbook: Companion PDF
 
-*The companion to the audiobook by D. J. Kearney. This file is the source for the PDF. It collects the framework card, the worksheets and every script with its Calibration Check, in chapter order. Research notes follow in `manuscript/references.md`.*
+*The companion to the audiobook by Dustin J. Kearney. This file is the source for the PDF. It collects the framework card, the worksheets and every script with its Calibration Check, in chapter order. Research notes follow in `manuscript/references.md`.*
 
 ## 1. The framework on one card
 
