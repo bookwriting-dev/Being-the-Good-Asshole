@@ -110,6 +110,6 @@ The story runs from Thanksgiving of one year to the next.
 
 ## Open questions for Dustin
 
-1. **Lead character:** Sarah again (recommended, carries Playbook readers over) or a new character so the book stands alone?
+1. ~~**Lead character:**~~ **Decided (Dustin, 19 Dec 2026): Sarah stays the lead.**
 2. **Subtitle:** "Scripts and Strategies for Family, Friends and Love" (recommended) or "…for Surviving Family, Friends and Everyone You Love".
 3. **Dating chapter:** keep it (broader audience) or cut it to stay with family and friends.
