@@ -1,6 +1,6 @@
 # The Good As*hole's Playbook
 
-*Scripts and Strategies for Workplace Survival* by D. J. Kearney.
+*Scripts and Strategies for Workplace Survival* by Dustin J. Kearney.
 
 This repository holds the book's source files and the review and revision work on it.
 
